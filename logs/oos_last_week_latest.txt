@@ -10,15 +10,15 @@ $ARVA.CA: possibly delisted; no timezone found
 $POCO.CA: possibly delisted; no timezone found
 $HDST.CA: possibly delisted; no timezone found
 $GEOS.CA: possibly delisted; no timezone found
-$EGS72XL1C014.CA: possibly delisted; no price data found  (1d 2025-01-01 -> 2026-11-22)
+$EGS72XL1C014.CA: possibly delisted; no price data found  (1d 2025-01-01 -> 2026-11-29)
 $FCMD.CA: possibly delisted; no timezone found
 $UTOP.CA: possibly delisted; no timezone found
 $GGRN.CA: possibly delisted; no timezone found
 $APPC.CA: possibly delisted; no timezone found
-$EGS385S1C012.CA: possibly delisted; no price data found  (1d 2025-01-01 -> 2026-11-22)
+$EGS385S1C012.CA: possibly delisted; no price data found  (1d 2025-01-01 -> 2026-11-29)
 $GPIM.CA: possibly delisted; no timezone found
 $EEP.CA: possibly delisted; no timezone found
-$EGS370O1C013.CA: possibly delisted; no price data found  (1d 2025-01-01 -> 2026-11-22)
+$EGS370O1C013.CA: possibly delisted; no price data found  (1d 2025-01-01 -> 2026-11-29)
 $DGTZ.CA: possibly delisted; no timezone found
 $ACTF.CA: possibly delisted; no timezone found
 $TORA.CA: possibly delisted; no timezone found
@@ -49,52 +49,52 @@ $ACAP.CA: possibly delisted; no timezone found
 
 ================================================================================
 OUT-OF-SAMPLE WALK-FORWARD
-  Training cutoff: 2026-11-12 (Thu)   — model sees only data ≤ this date
-  Test window:     2026-11-12+1 → 2026-11-19  (last week's 5 EGX sessions)
+  Training cutoff: 2026-11-19 (Thu)   — model sees only data ≤ this date
+  Test window:     2026-11-19+1 → 2026-11-26  (last week's 5 EGX sessions)
 ================================================================================
 
 Loading price history for validated EGX universe...
 Universe size: 249  (quality set ROE>=10%: 175)
 
-Model would have picked these top 5 on 2026-11-12:
+Model would have picked these top 5 on 2026-11-19:
 
 Rank Tic    Score   Forecast    Actual    P(>2%)   In 90% CI
 ------------------------------------------------------------------------
-1    AMES   51.5      -7.74%    -25.65%  26%      ✗
-2    BIOC   43.7      -2.12%     -6.86%  41%      ✓
-3    DTPP   43.2      -2.57%    -10.56%  37%      ✓
-4    PRMH   35.6      -0.57%     -4.64%  40%      ✓
-5    GTWL   34.5      -1.52%    -10.62%  41%      ✓
+1    INFI   33.8      -0.16%     -9.61%  40%      ✓
+2    MENA   28.0      -0.27%     -7.12%  34%      ✓
+3    EFID   13.2      -0.97%     +1.43%  33%      ✓
+4    ATLC   10.6      -0.30%     -2.96%  42%      ✓
+5    SAUD   10.5      -0.19%     -7.20%  35%      ✗
 
 ========================================================================
-AGGREGATE RESULTS — week of 2026-11-12 → 2026-11-19
+AGGREGATE RESULTS — week of 2026-11-19 → 2026-11-26
 ========================================================================
-  Top-5 portfolio return:    -11.67%
-  EGX synthetic basket (n=200):  -4.57%
+  Top-5 portfolio return:    -5.09%
+  EGX synthetic basket (n=200):  -3.13%
   EGP T-bill weekly:           +0.444%
-  Active vs basket:            -7.10 pp
-  Active vs T-bills:           -12.11 pp
+  Active vs basket:            -1.97 pp
+  Active vs T-bills:           -5.54 pp
 
-  Picks that beat basket: 0 / 5
-  Picks with positive return: 0 / 5
+  Picks that beat basket: 2 / 5
+  Picks with positive return: 1 / 5
 
   Bootstrap MC across 200 names:
-    Mean absolute error: 4.54pp (predicted vs actual)
-    Mean error (bias):   -3.54pp
-    Actual within 90% CI: 91% of names
+    Mean absolute error: 3.34pp (predicted vs actual)
+    Mean error (bias):   -1.66pp
+    Actual within 90% CI: 95% of names
     (Calibrated would be 80%; below = overconfident, above = underconfident)
 
-Model would have AVOIDED these bottom 5 on 2026-11-12:
+Model would have AVOIDED these bottom 5 on 2026-11-19:
 
 Rank   Tic    Score   Forecast    Actual    
 --------------------------------------------------
-113    SCEM   -1.5      +0.04%     -2.52%
-114    MAAL   -3.9      -0.61%     -8.37%
-115    CICH   -4.8      -0.93%     -3.86%
-116    AMIA   -9.1      +0.62%     -2.31%
-117    ABUK   -9.1      +0.01%     -1.47%
+75     MTIE   -18.3     -1.92%     +1.07%
+76     NINH   -19.7     -3.72%     -2.45%
+77     UNIT   -28.6     -2.74%     +1.91%
+78     AMES   -38.6    -10.87%     -4.33%
+79     POUL   -40.8     -1.05%     -9.89%
 
-  Bottom-5 actual return: -3.71%
-  Long top / short bottom spread: -7.96 pp
+  Bottom-5 actual return: -2.74%
+  Long top / short bottom spread: -2.35 pp
 
 Appended result to /home/runner/work/egx-mcp/egx-mcp/logs/oos_weekly_log.jsonl
