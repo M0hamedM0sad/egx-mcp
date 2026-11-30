@@ -1,0 +1,84 @@
+=== EGX PRE-MARKET BRIEFING — Monday 2026-11-30 21:49 ===
+
+--- MACRO ---
+  EGX 30:  50,747 pts (—)
+  USD/EGP: 54.33 (-0.80%)
+  Brent:   $88.02 (-4.11%)
+  Gold 24K: 6,390.83 EGP/g  |  21K: 5,591.98  |  18K: 4,793.13
+  Egyptian gold pound: 44,736 EGP (8 g of 21K — local dealer ≈ +5-15%)
+  Regime:  BEAR — Index falling or in 15%+ drawdown — quality and value defensible, fade momentum.
+
+--- MARKET STANCE: DEFENSIVE ---
+  Bear regime — cut gross exposure; T-bills compete hard. Buy-side picks need exceptional justification.
+  Recommended holding horizon: 21 sessions.
+
+--- TODAY'S W1 PICKS (satellite ideas — see stance above, eligible: 69) ---
+  1. UNIT   score=24.38  price=17.2  5d=+19.9% RSI=45  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-UNIT/
+  2. DTPP   score=21.52  price=59.56  5d=+14.6% RSI=64  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-DTPP/
+  3. MICH   score=20.36  price=46.55  5d=+10.9% RSI=67  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-MICH/
+  4. ORHD   score=20.03  price=10.88  5d=+10.9% RSI=58  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-ORHD/
+  5. ARAB   score=19.61  price=0.271  5d=+12.0% RSI=67  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-ARAB/
+
+--- TRADE PLANS ---
+  NAV 500,000 EGP | risk 1.0%/trade | hold up to 5d
+  UNIT: trade plan error - Too Many Requests. Rate limited. Try after a while.
+  DTPP: trade plan error - Too Many Requests. Rate limited. Try after a while.
+  MICH: trade plan error - Too Many Requests. Rate limited. Try after a while.
+  ORHD: trade plan error - Too Many Requests. Rate limited. Try after a while.
+  ARAB: trade plan error - Too Many Requests. Rate limited. Try after a while.
+  EXIT RULES: at scale-out → sell half + stop to BE | at target → sell rest OR trail by 1×ATR on new highs
+              stop hit → exit | time stop applies only if scale-out never triggered
+
+--- ACTION RECOMMENDATIONS ---
+  5-day = W1 weekly trading rank. 1-month = Chairman synthesis (news-aware).
+  Actions are position-aware: held -> ADD/HOLD/TRIM/EXIT, unheld -> BUY/WATCH/SKIP.
+
+  UNIT   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: neutral
+  DTPP   FRESH  5d: BUY (5d)    1mo: SKIP   (REDUCE)  tone: neutral
+  MICH   FRESH  5d: BUY (5d)    1mo: BUY    (ACCUMULATE)  tone: neutral
+  ORHD   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: neutral
+  ARAB   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: neutral
+
+  News-driven divergences (V8b vs Chairman, monthly horizon) — INFORMATIONAL:
+  Tracked for forward grading. Does NOT gate W1 trade plans.
+    UNIT: V8b says REDUCE but chairman says HOLD — Bull and bear cases are roughly balanced.
+    MICH: V8b says ABSTAIN but chairman says ACCUMULATE — Bull case modestly stronger; build position gradually.
+
+  Key: ADD/HOLD/TRIM/EXIT for held names, BUY/WATCH/SKIP for unheld.
+  Trade plan executes the 5-day BUY. If 1-month says SKIP/WATCH,
+  treat as short-horizon only — exit by the time stop, don't roll into a long hold.
+
+--- PER-PICK ANALYST READ ---
+  UNIT:
+    Technicals:    unavailable (Too Many Requests. Rate limited. Try after a while.)
+    Fundamentals:  P/E 10.6 — fair; P/B 1.60; ROE 15.0% — adequate; D/E 0.37; Yield 1.0%
+    News tone:     neutral (+0.00, 0 hdl)
+  DTPP:
+    Technicals:    unavailable (Too Many Requests. Rate limited. Try after a while.)
+    Fundamentals:  P/E 2.4 — cheap; P/B 0.96; ROE 40.3% — strong; Yield 5.0%
+    News tone:     neutral (+0.00, 0 hdl)
+  MICH:
+    Technicals:    unavailable (Too Many Requests. Rate limited. Try after a while.)
+    Fundamentals:  P/E 6.6 — cheap; P/B 2.08; ROE 31.5% — strong; Margin 49.0%; D/E 0.13; Yield 10.7%
+    News tone:     neutral (+0.00, 0 hdl)
+  ORHD:
+    Technicals:    unavailable (Too Many Requests. Rate limited. Try after a while.)
+    Fundamentals:  P/E 2.2 — cheap; P/B 0.84; ROE 37.9% — strong; Margin 20.9%; D/E 0.69; Yield 1.0%
+    News tone:     neutral (+0.00, 0 hdl)
+  ARAB:
+    Technicals:    unavailable (Too Many Requests. Rate limited. Try after a while.)
+    Fundamentals:  P/E 6.2 — cheap; P/B 1.05; ROE 14.3% — adequate
+    News tone:     neutral (+0.00, 0 hdl)
+
+--- MARKET NEWS — WATCHLIST IMPACT (flat portfolio) ---
+  No positions; filtering against W1 candidates: UNIT, DTPP, MICH, ORHD, ARAB
+  Filtered: kept 0 of 23 headlines.
+  Tone: neutral (score +0.00)
+  (no relevant headlines today)
+
+Disclaimer: Research only, not investment advice.
