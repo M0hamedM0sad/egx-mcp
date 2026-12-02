@@ -1,0 +1,84 @@
+=== EGX PRE-MARKET BRIEFING — Wednesday 2026-12-02 05:46 ===
+
+--- MACRO ---
+  EGX 30:  51,152 pts (—)
+  USD/EGP: 53.89 (—)
+  Brent:   $92.39 (+3.39%)
+  Gold 24K: 6,235.12 EGP/g  |  21K: 5,455.73  |  18K: 4,676.34
+  Egyptian gold pound: 43,646 EGP (8 g of 21K — local dealer ≈ +5-15%)
+  Regime:  BEAR — Index falling or in 15%+ drawdown — quality and value defensible, fade momentum.
+
+--- MARKET STANCE: DEFENSIVE ---
+  Bear regime — cut gross exposure; T-bills compete hard. Buy-side picks need exceptional justification.
+  Recommended holding horizon: 21 sessions.
+
+--- TODAY'S W1 PICKS (satellite ideas — see stance above, eligible: 113) ---
+  1. ASCM   score=30.49  price=40.68  5d=+25.9% RSI=66  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-ASCM/
+  2. PRDC   score=23.18  price=3.11  5d=+14.0% RSI=59  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-PRDC/
+  3. UNIT   score=22.99  price=6.16  5d=+13.9% RSI=38  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-UNIT/
+  4. RAYA   score=20.58  price=2.08  5d=+11.5% RSI=60  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-RAYA/
+  5. ISMA   score=19.68  price=8.52  5d=+12.5% RSI=53  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-ISMA/
+
+--- TRADE PLANS ---
+  NAV 500,000 EGP | risk 1.0%/trade | hold up to 5d
+  ASCM: ENTRY 40.88 | STOP 35.98 | SCALE-OUT 45.38 (531 sh) | TARGET 47.73 (532 sh) | 1063 total (8.65% NAV) | R:R 1:1.5 | time stop 2026-12-09
+  PRDC: ENTRY 3.13 | STOP 2.41 | SCALE-OUT 3.81 (3592 sh) | TARGET 4.15 (3593 sh) | 7185 total (4.47% NAV) | R:R 1:1.5 | time stop 2026-12-09
+  UNIT: ENTRY 6.19 | STOP 3.92 | SCALE-OUT 8.4 (1116 sh) | TARGET 9.52 (1116 sh) | 2232 total (2.75% NAV) | R:R 1:1.5 | time stop 2026-12-09
+  RAYA: ENTRY 2.09 | STOP 1.39 | SCALE-OUT 2.77 (3645 sh) | TARGET 3.11 (3645 sh) | 7290 total (3.03% NAV) | R:R 1:1.5 | time stop 2026-12-09
+  ISMA: ENTRY 8.56 | STOP 5.77 | SCALE-OUT 11.27 (910 sh) | TARGET 12.64 (910 sh) | 1820 total (3.1% NAV) | R:R 1:1.5 | time stop 2026-12-09
+  EXIT RULES: at scale-out → sell half + stop to BE | at target → sell rest OR trail by 1×ATR on new highs
+              stop hit → exit | time stop applies only if scale-out never triggered
+
+--- ACTION RECOMMENDATIONS ---
+  5-day = W1 weekly trading rank. 1-month = Chairman synthesis (news-aware).
+  Actions are position-aware: held -> ADD/HOLD/TRIM/EXIT, unheld -> BUY/WATCH/SKIP.
+
+  ASCM   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: neutral
+  PRDC   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: neutral
+  UNIT   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: neutral
+  RAYA   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: neutral
+  ISMA   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: neutral
+
+  News-driven divergences (V8b vs Chairman, monthly horizon) — INFORMATIONAL:
+  Tracked for forward grading. Does NOT gate W1 trade plans.
+    PRDC: V8b says REDUCE but chairman says HOLD — Bull and bear cases are roughly balanced.
+    ISMA: V8b says REDUCE but chairman says HOLD — Bull and bear cases are roughly balanced.
+
+  Key: ADD/HOLD/TRIM/EXIT for held names, BUY/WATCH/SKIP for unheld.
+  Trade plan executes the 5-day BUY. If 1-month says SKIP/WATCH,
+  treat as short-horizon only — exit by the time stop, don't roll into a long hold.
+
+--- PER-PICK ANALYST READ ---
+  ASCM:
+    Technicals:    RSI 68 — healthy uptrend; MACD bullish (+0.898); MA50 < MA200 — death-cross regime; Riding upper Bollinger — extended; ATR 2.35 (4.3% of px) — sizing input
+    Fundamentals:  P/E 3.0 — cheap; P/B 0.77; ROE 25.5% — strong
+    News tone:     neutral (+0.00, 0 hdl)
+  PRDC:
+    Technicals:    RSI 57 — healthy uptrend; MACD bullish (+0.058); MA50 > MA200 — golden-cross regime; ATR 0.35 (5.0% of px) — sizing input
+    Fundamentals:  P/E 4.0 — cheap; P/B 0.46; ROE 11.5% — adequate
+    News tone:     neutral (+0.00, 0 hdl)
+  UNIT:
+    Technicals:    RSI 44 — soft / mean-revert zone; MACD bullish (+0.008); MA50 > MA200 — golden-cross regime; ATR 1.12 (6.6% of px) — sizing input
+    Fundamentals:  P/E 10.6 — fair; P/B 1.60; ROE 15.0% — adequate; D/E 0.37; Yield 1.0%
+    News tone:     neutral (+0.00, 0 hdl)
+  RAYA:
+    Technicals:    RSI 60 — healthy uptrend; MACD bullish (+0.080); MA50 < MA200 — death-cross regime; Riding upper Bollinger — extended; ATR 0.34 (5.3% of px) — sizing input
+    Fundamentals:  P/E 5.8 — cheap; P/B 1.41; ROE 24.4% — strong
+    News tone:     neutral (+0.00, 0 hdl)
+  ISMA:
+    Technicals:    RSI 57 — healthy uptrend; MACD bullish (+0.268); MA50 < MA200 — death-cross regime; ATR 1.37 (6.2% of px) — sizing input
+    Fundamentals:  P/E 18.1 — premium; P/B 3.87; ROE 21.5% — strong; D/E 0.00
+    News tone:     neutral (+0.00, 0 hdl)
+
+--- MARKET NEWS — WATCHLIST IMPACT (flat portfolio) ---
+  No positions; filtering against W1 candidates: ASCM, PRDC, UNIT, RAYA, ISMA
+  Filtered: kept 0 of 23 headlines.
+  Tone: neutral (score +0.00)
+  (no relevant headlines today)
+
+Disclaimer: Research only, not investment advice.

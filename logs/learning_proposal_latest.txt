@@ -1,17 +1,17 @@
 {
   "status": "blocked_by_reliability",
-  "graded_v8b_calls": 9955,
+  "graded_v8b_calls": 10157,
   "reliability_gate": {
     "passed": false,
     "mode": "research_only",
     "primary_horizon_days": 21,
-    "directional_calls": 1682,
-    "independent_briefing_dates": 81,
-    "directional_accuracy_pct": 38.0,
-    "mean_signed_edge_pct": -12.288,
-    "mean_date_signed_edge_pct": -15.012,
-    "latest_evidence_date": "2026-10-28",
-    "evidence_age_days": 33,
+    "directional_calls": 1735,
+    "independent_briefing_dates": 82,
+    "directional_accuracy_pct": 36.8,
+    "mean_signed_edge_pct": -13.217,
+    "mean_date_signed_edge_pct": -15.344,
+    "latest_evidence_date": "2026-10-29",
+    "evidence_age_days": 34,
     "calibration": {
       "high": {
         "n": 0,
@@ -19,8 +19,8 @@
         "usable": false
       },
       "medium": {
-        "n": 1682,
-        "accuracy_pct": 38.0,
+        "n": 1735,
+        "accuracy_pct": 36.8,
         "usable": true
       },
       "low": {
