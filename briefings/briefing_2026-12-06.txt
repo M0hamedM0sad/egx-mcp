@@ -1,0 +1,83 @@
+=== EGX PRE-MARKET BRIEFING — Sunday 2026-12-06 18:01 ===
+
+--- MACRO ---
+  EGX 30:  50,635 pts (—)
+  USD/EGP: 53.88 (+0.20%)
+  Brent:   $91.63 (+2.55%)
+  Gold 24K: 6,553.74 EGP/g  |  21K: 5,734.53  |  18K: 4,915.31
+  Egyptian gold pound: 45,876 EGP (8 g of 21K — local dealer ≈ +5-15%)
+  Regime:  BEAR — Index falling or in 15%+ drawdown — quality and value defensible, fade momentum.
+
+--- MARKET STANCE: DEFENSIVE ---
+  Bear regime — cut gross exposure; T-bills compete hard. Buy-side picks need exceptional justification.
+  Recommended holding horizon: 21 sessions.
+
+--- TODAY'S W1 PICKS (satellite ideas — see stance above, eligible: 69) ---
+  1. ASCM   score=40.22  price=56.3  5d=+27.9% RSI=64  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-ASCM/
+  2. AMER   score=28.92  price=4.13  5d=+19.7% RSI=44  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-AMER/
+  3. SCTS   score=26.46  price=523.47  5d=+16.2% RSI=57  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-SCTS/
+  4. TMGH   score=20.4  price=87.5  5d=+10.4% RSI=59  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-TMGH/
+  5. MOED   score=19.08  price=0.512  5d=+11.1% RSI=48  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-MOED/
+
+--- TRADE PLANS ---
+  NAV 500,000 EGP | risk 1.0%/trade | hold up to 5d
+  ASCM: trade plan error - Too Many Requests. Rate limited. Try after a while.
+  AMER: trade plan error - Too Many Requests. Rate limited. Try after a while.
+  SCTS: trade plan error - Too Many Requests. Rate limited. Try after a while.
+  TMGH: trade plan error - Too Many Requests. Rate limited. Try after a while.
+  MOED: trade plan error - Too Many Requests. Rate limited. Try after a while.
+  EXIT RULES: at scale-out → sell half + stop to BE | at target → sell rest OR trail by 1×ATR on new highs
+              stop hit → exit | time stop applies only if scale-out never triggered
+
+--- ACTION RECOMMENDATIONS ---
+  5-day = W1 weekly trading rank. 1-month = Chairman synthesis (news-aware).
+  Actions are position-aware: held -> ADD/HOLD/TRIM/EXIT, unheld -> BUY/WATCH/SKIP.
+
+  ASCM   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: neutral
+  AMER   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: neutral
+  SCTS   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: neutral
+  TMGH   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: neutral
+  MOED   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: neutral
+
+  News-driven divergences (V8b vs Chairman, monthly horizon) — INFORMATIONAL:
+  Tracked for forward grading. Does NOT gate W1 trade plans.
+    MOED: V8b says REDUCE but chairman says HOLD — Bull and bear cases are roughly balanced.
+
+  Key: ADD/HOLD/TRIM/EXIT for held names, BUY/WATCH/SKIP for unheld.
+  Trade plan executes the 5-day BUY. If 1-month says SKIP/WATCH,
+  treat as short-horizon only — exit by the time stop, don't roll into a long hold.
+
+--- PER-PICK ANALYST READ ---
+  ASCM:
+    Technicals:    unavailable (Too Many Requests. Rate limited. Try after a while.)
+    Fundamentals:  P/E 3.5 — cheap; P/B 0.90; ROE 25.5% — strong
+    News tone:     neutral (+0.00, 0 hdl)
+  AMER:
+    Technicals:    unavailable (Too Many Requests. Rate limited. Try after a while.)
+    Fundamentals:  P/E 10.7 — fair; P/B 1.29; ROE 12.1% — adequate; D/E 0.88
+    News tone:     neutral (+0.00, 0 hdl)
+  SCTS:
+    Technicals:    unavailable (Too Many Requests. Rate limited. Try after a while.)
+    Fundamentals:  P/E 17.7 — premium; P/B 9.07; ROE 23.8% — strong; D/E 0.02; Yield 2.2%
+    News tone:     neutral (+0.00, 0 hdl)
+  TMGH:
+    Technicals:    unavailable (Too Many Requests. Rate limited. Try after a while.)
+    Fundamentals:  P/E 7.2 — cheap; P/B 1.25; ROE 17.4% — adequate; Margin 21.1%; D/E 0.80; Yield 0.3%
+    News tone:     neutral (+0.00, 0 hdl)
+  MOED:
+    Technicals:    unavailable (Too Many Requests. Rate limited. Try after a while.)
+    Fundamentals:  P/E 56.8 — premium; P/B 6.99; ROE 10.4% — adequate; D/E 0.00
+    News tone:     neutral (+0.00, 0 hdl)
+
+--- MARKET NEWS — WATCHLIST IMPACT (flat portfolio) ---
+  No positions; filtering against W1 candidates: ASCM, AMER, SCTS, TMGH, MOED
+  Filtered: kept 0 of 8 headlines.
+  Tone: neutral (score +0.00)
+  (no relevant headlines today)
+
+Disclaimer: Research only, not investment advice.
