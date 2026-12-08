@@ -1,0 +1,4413 @@
+{
+  "as_of_utc": "2026-12-08T19:12:36.295329Z",
+  "cairo_local": "Tuesday 2026-12-08 21:12",
+  "is_trading_day": true,
+  "macro": {
+    "as_of": "2026-12-08T19:12:38.167478Z",
+    "egp_usd": {
+      "value": 53.85,
+      "change_pct": -0.19
+    },
+    "brent_usd": {
+      "value": 90.45,
+      "change_pct": 0.97
+    },
+    "gold_usd": {
+      "value": 3791.6001,
+      "change_pct": -0.21
+    },
+    "cbe_rates": {
+      "deposit_rate_pct": null,
+      "lending_rate_pct": null,
+      "midpoint_pct": null,
+      "source": "https://www.cbe.org.eg/en/economic-research/statistics/cbe-rates"
+    },
+    "regime_flags": [],
+    "note": "EGP/USD and Brent from Yahoo (delayed). CBE rates scraped \u2014 verify against cbe.org.eg before acting on rate-sensitive trades."
+  },
+  "egx30_spot": {
+    "value": 51429.7,
+    "change_pct": null,
+    "source": "tradingview.com",
+    "chart_url": "https://www.tradingview.com/symbols/EGX-EGX30/"
+  },
+  "egx70_spot": {
+    "error": "EGX 70 unavailable from any source today",
+    "source": "yfinance (failed)"
+  },
+  "egx_index_sources": [
+    "tradingview.com (EGX 30)"
+  ],
+  "gold_egp": {
+    "as_of": "2026-12-08T19:12:40.538107Z",
+    "gold_oz_usd": 3791.6,
+    "usdegp": 53.85,
+    "egp_per_gram_24k": 6564.46,
+    "egp_per_gram_21k": 5743.91,
+    "egp_per_gram_18k": 4923.35,
+    "egyptian_gold_pound_egp": 45951.25,
+    "method": "Computed from international spot: (USD/oz \u00d7 USDEGP) / 31.1035 for 24K, then \u00d7 21/24 and 18/24 for the standard alloys. Local dealer prices typically 5-15% above this \u2014 verify against sigma-egy / iSagha before acting.",
+    "note": "Egyptian gold pound (\u0627\u0644\u062c\u0646\u064a\u0647 \u0627\u0644\u0630\u0647\u0628) = 8g of 21K gold by convention \u2014 that's the math here, regardless of any local premium for handmade pieces."
+  },
+  "regime": {
+    "regime": "BEAR",
+    "description": "Index falling or in 15%+ drawdown \u2014 quality and value defensible, fade momentum.",
+    "weight_override": {
+      "valuation": 1.3,
+      "quality": 1.4,
+      "momentum": 0.7,
+      "risk": 1.1
+    },
+    "metrics": {
+      "egx30_last": 143.2,
+      "ret_60d_pct": -9.63,
+      "annualized_vol_pct": 26.2,
+      "sma_200": 137.0,
+      "above_ma200": true,
+      "drawdown_1y_pct": -11.33
+    },
+    "source_symbol": "synthetic_basket(13_names)",
+    "as_of": "2026-12-08T19:12:43.334245Z"
+  },
+  "market_stance": {
+    "stance": "DEFENSIVE",
+    "note": "Bear regime \u2014 cut gross exposure; T-bills compete hard. Buy-side picks need exceptional justification.",
+    "regime": "BEAR",
+    "holding_horizon_sessions": 21
+  },
+  "rf_rate": {
+    "rate_pct": 25.0,
+    "source": "fallback:hardcoded_stale",
+    "is_stale": true,
+    "daily_rate_pct": 0.08859,
+    "as_of": "2026-12-08T19:12:45.751148Z",
+    "note": "Used as the baseline for excess-return calculations across the scoring engine, decision tool, and backtest harness. Override with EGX_TBILL_RATE_PCT env var when CBE source is stale."
+  },
+  "w1_picks": {
+    "as_of": "2026-12-08",
+    "horizon_days": 5,
+    "n_universe": 249,
+    "n_with_features": 200,
+    "n_passes_quality": 150,
+    "n_eligible": 78,
+    "volume_filter_relaxed": false,
+    "config": {
+      "w_mom5": 1.5,
+      "w_mom20": 0.0,
+      "w_mr1": 0.5,
+      "w_breakout": 3.0,
+      "w_trend": 3.0,
+      "min_roe_pct": 10.0,
+      "top_n": 5
+    },
+    "top_picks": [
+      {
+        "ticker": "MBEG",
+        "score": 31.23,
+        "passes_quality_filter": true,
+        "passes_volume_filter": true,
+        "price": 1.36,
+        "mom_1d_pct": 19.05,
+        "mom_5d_pct": 26.46,
+        "mom_20d_pct": 16.7,
+        "above_ma20": true,
+        "vol_ratio_today": 5.27,
+        "breakout_signal": 1.0,
+        "high_20d": 6.5,
+        "low_20d": 4.69,
+        "rsi_14": 76.6,
+        "macd_slope_pos": true,
+        "adjusted_close_egp": 6.5,
+        "split_warning": "Live tape 1.36 differs from adjusted close 6.5 \u2014 likely recent split. Use trade plan."
+      },
+      {
+        "ticker": "SUGR",
+        "score": 18.84,
+        "passes_quality_filter": true,
+        "passes_volume_filter": true,
+        "price": 63.31,
+        "mom_1d_pct": 0.13,
+        "mom_5d_pct": 8.6,
+        "mom_20d_pct": 14.79,
+        "above_ma20": true,
+        "vol_ratio_today": 1.97,
+        "breakout_signal": 1.0,
+        "high_20d": 54.42,
+        "low_20d": 47.24,
+        "rsi_14": 63.0,
+        "macd_slope_pos": true
+      },
+      {
+        "ticker": "MPCO",
+        "score": 16.81,
+        "passes_quality_filter": true,
+        "passes_volume_filter": true,
+        "price": 1.26,
+        "mom_1d_pct": 1.92,
+        "mom_5d_pct": 9.84,
+        "mom_20d_pct": 12.17,
+        "above_ma20": true,
+        "vol_ratio_today": 1.35,
+        "breakout_signal": 0.0,
+        "high_20d": 2.23,
+        "low_20d": 1.85,
+        "rsi_14": 63.8,
+        "macd_slope_pos": true,
+        "adjusted_close_egp": 2.12,
+        "split_warning": "Live tape 1.26 differs from adjusted close 2.12 \u2014 likely recent split. Use trade plan."
+      },
+      {
+        "ticker": "SCTS",
+        "score": 15.98,
+        "passes_quality_filter": true,
+        "passes_volume_filter": true,
+        "price": 76.56,
+        "mom_1d_pct": -3.25,
+        "mom_5d_pct": 7.57,
+        "mom_20d_pct": -5.12,
+        "above_ma20": true,
+        "vol_ratio_today": 0.66,
+        "breakout_signal": 0.0,
+        "high_20d": 534.83,
+        "low_20d": 450.62,
+        "rsi_14": 55.3,
+        "macd_slope_pos": false,
+        "adjusted_close_egp": 494.91,
+        "split_warning": "Live tape 76.56 differs from adjusted close 494.91 \u2014 likely recent split. Use trade plan."
+      },
+      {
+        "ticker": "TMGH",
+        "score": 11.3,
+        "passes_quality_filter": true,
+        "passes_volume_filter": true,
+        "price": 58.0,
+        "mom_1d_pct": 2.97,
+        "mom_5d_pct": 4.52,
+        "mom_20d_pct": 8.37,
+        "above_ma20": true,
+        "vol_ratio_today": 1.31,
+        "breakout_signal": 1.0,
+        "high_20d": 89.89,
+        "low_20d": 78.06,
+        "rsi_14": 68.1,
+        "macd_slope_pos": true,
+        "adjusted_close_egp": 89.89,
+        "split_warning": "Live tape 58.0 differs from adjusted close 89.89 \u2014 likely recent split. Use trade plan."
+      }
+    ],
+    "runners_up": [
+      {
+        "ticker": "HRHO",
+        "score": 10.39,
+        "passes_quality_filter": true,
+        "passes_volume_filter": true,
+        "price": 27.3,
+        "mom_1d_pct": 2.63,
+        "mom_5d_pct": 3.8,
+        "mom_20d_pct": 16.17,
+        "above_ma20": true,
+        "vol_ratio_today": 1.88,
+        "breakout_signal": 1.0,
+        "high_20d": 27.3,
+        "low_20d": 23.99,
+        "rsi_14": 81.2,
+        "macd_slope_pos": true
+      },
+      {
+        "ticker": "ORHD",
+        "score": 9.93,
+        "passes_quality_filter": true,
+        "passes_volume_filter": true,
+        "price": 11.2,
+        "mom_1d_pct": 1.82,
+        "mom_5d_pct": 3.23,
+        "mom_20d_pct": 6.67,
+        "above_ma20": true,
+        "vol_ratio_today": 1.79,
+        "breakout_signal": 1.0,
+        "high_20d": 11.2,
+        "low_20d": 9.81,
+        "rsi_14": 69.7,
+        "macd_slope_pos": false
+      },
+      {
+        "ticker": "OCDI",
+        "score": 8.21,
+        "passes_quality_filter": true,
+        "passes_volume_filter": true,
+        "price": 25.47,
+        "mom_1d_pct": 0.95,
+        "mom_5d_pct": 3.79,
+        "mom_20d_pct": 2.83,
+        "above_ma20": true,
+        "vol_ratio_today": 0.51,
+        "breakout_signal": 0.0,
+        "high_20d": 26.39,
+        "low_20d": 22.56,
+        "rsi_14": 50.5,
+        "macd_slope_pos": false
+      },
+      {
+        "ticker": "ICFC",
+        "score": 7.89,
+        "passes_quality_filter": true,
+        "passes_volume_filter": true,
+        "price": 29.98,
+        "mom_1d_pct": 9.94,
+        "mom_5d_pct": 4.57,
+        "mom_20d_pct": 15.31,
+        "above_ma20": true,
+        "vol_ratio_today": 3.03,
+        "breakout_signal": 1.0,
+        "high_20d": 29.98,
+        "low_20d": 23.74,
+        "rsi_14": 61.3,
+        "macd_slope_pos": true
+      },
+      {
+        "ticker": "FWRY",
+        "score": 7.49,
+        "passes_quality_filter": true,
+        "passes_volume_filter": true,
+        "price": 18.5,
+        "mom_1d_pct": -0.64,
+        "mom_5d_pct": 2.78,
+        "mom_20d_pct": 7.5,
+        "above_ma20": true,
+        "vol_ratio_today": 1.65,
+        "breakout_signal": 0.0,
+        "high_20d": 18.62,
+        "low_20d": 16.91,
+        "rsi_14": 70.0,
+        "macd_slope_pos": true
+      }
+    ],
+    "skipped_count": 3,
+    "validation_summary": "Backtested 28 months. Full window: +107.8% CAGR, Sharpe 1.64, -24.9% MaxDD vs market +40.8% / 0.65 / -23.5%. Holdout 10mo OOS: +131% CAGR, Sharpe 2.78, -8.9% MaxDD vs market +50% / 1.32 / -5.6%.",
+    "disclaimer": "Algorithmic ranking for the next ~5 trading days. Not investment advice. The model has positive expected alpha vs a passive EGX weekly buy-hold; individual weeks can still lose. Verify against the EGX official tape before acting."
+  },
+  "exdiv_filtered": [],
+  "v8b_verdicts": [
+    {
+      "ticker": "MBEG",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 44.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 50.0,
+        "momentum": 71.9,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "SUGR",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 49.0,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 37.0,
+        "momentum": 82.0,
+        "risk": 40.0
+      }
+    },
+    {
+      "ticker": "MPCO",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 53.9,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 82.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "SCTS",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 53.2,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 80.0,
+        "momentum": 42.0,
+        "risk": 25.0
+      }
+    },
+    {
+      "ticker": "TMGH",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 56.4,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 74.0,
+        "momentum": 37.0,
+        "risk": 55.0
+      }
+    },
+    {
+      "ticker": "AALR",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 43.6,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 50.0,
+        "momentum": 65.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "ABUK",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 60.0,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 44.0,
+        "quality": 87.0,
+        "momentum": 67.0,
+        "risk": 40.0
+      }
+    },
+    {
+      "ticker": "ACAMD",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 58.4,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 92.0,
+        "momentum": 27.0,
+        "risk": 45.0
+      }
+    },
+    {
+      "ticker": "ACAP",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 59.6,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 81.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "ACGC",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 55.4,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 50.0,
+        "momentum": 85.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "ACTF",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 59.1,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 54.0,
+        "quality": 75.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "ADCI",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 59.9,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 81.0,
+        "momentum": 65.0,
+        "risk": 40.0
+      }
+    },
+    {
+      "ticker": "ADIB",
+      "v8b_verdict": "ABSTAIN",
+      "v8b_score": 65.5,
+      "v8b_conviction": "none",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 87.0,
+        "momentum": 70.0,
+        "risk": 55.0
+      }
+    },
+    {
+      "ticker": "ADPC",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 47.8,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 62.0,
+        "momentum": 37.0,
+        "risk": 30.0
+      }
+    },
+    {
+      "ticker": "ADRI",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 45.4,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 35.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "AFDI",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 41.2,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 35.0,
+        "momentum": 67.0,
+        "risk": 15.0
+      }
+    },
+    {
+      "ticker": "AFMC",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 55.1,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 86.0,
+        "momentum": 67.4,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "AIDC",
+      "v8b_verdict": "ABSTAIN",
+      "v8b_score": 50.0,
+      "v8b_conviction": "none",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 50.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "AIFI",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 59.8,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 95.0,
+        "risk": 25.0
+      }
+    },
+    {
+      "ticker": "AIH",
+      "v8b_verdict": "ABSTAIN",
+      "v8b_score": 42.3,
+      "v8b_conviction": "none",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 25.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "AJWA",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 49.5,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 50.0,
+        "momentum": 46.7,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "ALCN",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 64.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 92.0,
+        "momentum": 55.0,
+        "risk": 55.0
+      }
+    },
+    {
+      "ticker": "ALEX",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 57.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "ALUM",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 35.5,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 35.0,
+        "momentum": 30.0,
+        "risk": 15.0
+      }
+    },
+    {
+      "ticker": "AMER",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 51.1,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 62.0,
+        "momentum": 90.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "AMES",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 41.1,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 62.0,
+        "momentum": 25.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "AMIA",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 54.5,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 69.0,
+        "momentum": 72.6,
+        "risk": 25.0
+      }
+    },
+    {
+      "ticker": "AMOC",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 62.8,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 54.0,
+        "quality": 67.0,
+        "momentum": 90.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "AMPI",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 54.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 37.0,
+        "risk": 45.0
+      }
+    },
+    {
+      "ticker": "APPC",
+      "v8b_verdict": "ABSTAIN",
+      "v8b_score": 50.0,
+      "v8b_conviction": "none",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 50.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "APSW",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 50.5,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 55.0,
+        "momentum": 37.0,
+        "risk": 55.0
+      }
+    },
+    {
+      "ticker": "ARAB",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 56.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 62.0,
+        "momentum": 82.0,
+        "risk": 40.0
+      }
+    },
+    {
+      "ticker": "ARCC",
+      "v8b_verdict": "ABSTAIN",
+      "v8b_score": 65.0,
+      "v8b_conviction": "none",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 58.0,
+        "quality": 92.0,
+        "momentum": 77.0,
+        "risk": 25.0
+      }
+    },
+    {
+      "ticker": "AREH",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 37.0,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 40.0,
+        "momentum": 30.0,
+        "risk": 15.0
+      }
+    },
+    {
+      "ticker": "ARVA",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 45.4,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 35.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "ASCM",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 49.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 42.0,
+        "risk": 15.0
+      }
+    },
+    {
+      "ticker": "ASPI",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 40.0,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 50.0,
+        "momentum": 42.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "ATLC",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 45.3,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 54.0,
+        "quality": 56.0,
+        "momentum": 55.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "ATQA",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 43.8,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 35.0,
+        "momentum": 65.0,
+        "risk": 30.0
+      }
+    },
+    {
+      "ticker": "AXPH",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 61.5,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 80.0,
+        "momentum": 77.0,
+        "risk": 40.0
+      }
+    },
+    {
+      "ticker": "BIDI",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 60.4,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 62.0,
+        "momentum": 68.1,
+        "risk": 70.0
+      }
+    },
+    {
+      "ticker": "BIGP",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 45.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 62.0,
+        "momentum": 55.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "BINV",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 63.9,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 79.0,
+        "momentum": 82.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "BIOC",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 37.3,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 62.0,
+        "momentum": 0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "BONY",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 58.9,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 79.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "BTFH",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 45.2,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 50.0,
+        "momentum": 25.0,
+        "risk": 45.0
+      }
+    },
+    {
+      "ticker": "CAED",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 57.5,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 80.0,
+        "momentum": 95.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "CANA",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 51.5,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 87.0,
+        "momentum": 42.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "CCAP",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 57.0,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 62.0,
+        "momentum": 65.0,
+        "risk": 55.0
+      }
+    },
+    {
+      "ticker": "CCRS",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 40.8,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 55.0,
+        "momentum": 37.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "CEFM",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 58.4,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 54.0,
+        "quality": 80.0,
+        "momentum": 67.0,
+        "risk": 25.0
+      }
+    },
+    {
+      "ticker": "CERA",
+      "v8b_verdict": "AVOID",
+      "v8b_score": 30.9,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 23.0,
+        "momentum": 37.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "CFGH",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 55.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 63.0,
+        "momentum": 55.0,
+        "risk": 55.0
+      }
+    },
+    {
+      "ticker": "CICH",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 56.2,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 54.0,
+        "quality": 69.0,
+        "momentum": 37.0,
+        "risk": 55.0
+      }
+    },
+    {
+      "ticker": "CID",
+      "v8b_verdict": null,
+      "v8b_score": null,
+      "v8b_conviction": null,
+      "blocking_catalysts": [],
+      "v8b_subscores": null
+    },
+    {
+      "ticker": "CIEB",
+      "v8b_verdict": "ABSTAIN",
+      "v8b_score": 66.7,
+      "v8b_conviction": "none",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 58.0,
+        "quality": 92.0,
+        "momentum": 50.0,
+        "risk": 55.0
+      }
+    },
+    {
+      "ticker": "CIRA",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 60.2,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 63.0,
+        "momentum": 90.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "CLHO",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 42.3,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 30.0,
+        "quality": 62.0,
+        "momentum": 27.0,
+        "risk": 45.0
+      }
+    },
+    {
+      "ticker": "CNFN",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 54.5,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 42.0,
+        "risk": 40.0
+      }
+    },
+    {
+      "ticker": "COMI",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 64.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 54.0,
+        "quality": 92.0,
+        "momentum": 27.0,
+        "risk": 70.0
+      }
+    },
+    {
+      "ticker": "COPR",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 46.3,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 40.0,
+        "momentum": 90.0,
+        "risk": 15.0
+      }
+    },
+    {
+      "ticker": "COSG",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 51.8,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 37.0,
+        "risk": 30.0
+      }
+    },
+    {
+      "ticker": "CPCI",
+      "v8b_verdict": "ABSTAIN",
+      "v8b_score": 67.8,
+      "v8b_conviction": "none",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 54.0,
+        "quality": 80.0,
+        "momentum": 90.0,
+        "risk": 55.0
+      }
+    },
+    {
+      "ticker": "CPME",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 50.0,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 50.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "CRST",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 57.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "CSAG",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 62.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 58.0,
+        "quality": 80.0,
+        "momentum": 67.0,
+        "risk": 40.0
+      }
+    },
+    {
+      "ticker": "DAPH",
+      "v8b_verdict": "AVOID",
+      "v8b_score": 28.9,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 10.0,
+        "momentum": 50.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "DGTZ",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 53.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 62.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "DOMT",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 53.5,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 60.0,
+        "quality": 65.0,
+        "momentum": 27.0,
+        "risk": 45.0
+      }
+    },
+    {
+      "ticker": "DSCW",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 50.9,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 25.0,
+        "risk": 35.0
+      }
+    },
+    {
+      "ticker": "DTPP",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 46.5,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 54.0,
+        "quality": 75.0,
+        "momentum": 25.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "EALR",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 39.3,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 50.0,
+        "momentum": 37.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "EASB",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 47.0,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 55.0,
+        "momentum": 77.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "EAST",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 51.6,
+      "v8b_conviction": "low",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 30.0,
+        "quality": 92.0,
+        "momentum": 27.0,
+        "risk": 45.0
+      }
+    },
+    {
+      "ticker": "EBSC",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 41.6,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 55.0,
+        "momentum": 42.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "ECAP",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 50.3,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 27.0,
+        "risk": 30.0
+      }
+    },
+    {
+      "ticker": "EDFM",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 63.9,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 54.0,
+        "quality": 80.0,
+        "momentum": 65.0,
+        "risk": 55.0
+      }
+    },
+    {
+      "ticker": "EEII",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 35.4,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 35.0,
+        "momentum": 42.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "EEP",
+      "v8b_verdict": null,
+      "v8b_score": null,
+      "v8b_conviction": null,
+      "blocking_catalysts": [],
+      "v8b_subscores": null
+    },
+    {
+      "ticker": "EFAC",
+      "v8b_verdict": "ABSTAIN",
+      "v8b_score": 50.0,
+      "v8b_conviction": "none",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 50.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "EFIC",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 47.1,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 25.0,
+        "risk": 15.0
+      }
+    },
+    {
+      "ticker": "EFID",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 42.4,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 30.0,
+        "quality": 86.0,
+        "momentum": 30.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "EFIH",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 57.8,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 20.0,
+        "quality": 97.0,
+        "momentum": 67.0,
+        "risk": 55.0
+      }
+    },
+    {
+      "ticker": "EGAL",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 63.1,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 92.0,
+        "momentum": 57.0,
+        "risk": 45.0
+      }
+    },
+    {
+      "ticker": "EGAS",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 50.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 55.0,
+        "momentum": 57.0,
+        "risk": 40.0
+      }
+    },
+    {
+      "ticker": "EGBE",
+      "v8b_verdict": "ABSTAIN",
+      "v8b_score": 67.3,
+      "v8b_conviction": "none",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 87.0,
+        "momentum": 82.0,
+        "risk": 55.0
+      }
+    },
+    {
+      "ticker": "EGCH",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 54.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 81.0,
+        "momentum": 25.0,
+        "risk": 45.0
+      }
+    },
+    {
+      "ticker": "EGREF",
+      "v8b_verdict": "ABSTAIN",
+      "v8b_score": 47.2,
+      "v8b_conviction": "none",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 55.0,
+        "momentum": 78.2,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "EGS370O1C013",
+      "v8b_verdict": "ABSTAIN",
+      "v8b_score": 52.9,
+      "v8b_conviction": "none",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 50.0,
+        "momentum": 50.0,
+        "risk": 65.0
+      }
+    },
+    {
+      "ticker": "EGS385S1C012",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 56.6,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 62.0,
+        "momentum": 50.0,
+        "risk": 65.0
+      }
+    },
+    {
+      "ticker": "EGS72XL1C014",
+      "v8b_verdict": "ABSTAIN",
+      "v8b_score": 52.9,
+      "v8b_conviction": "none",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 50.0,
+        "momentum": 50.0,
+        "risk": 65.0
+      }
+    },
+    {
+      "ticker": "EGSA",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 61.1,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 54.0,
+        "quality": 52.0,
+        "momentum": 65.0,
+        "risk": 85.0
+      }
+    },
+    {
+      "ticker": "EGTS",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 39.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 55.0,
+        "momentum": 30.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "EHDR",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 40.9,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 55.0,
+        "momentum": 25.0,
+        "risk": 15.0
+      }
+    },
+    {
+      "ticker": "EIPI",
+      "v8b_verdict": "ABSTAIN",
+      "v8b_score": 67.0,
+      "v8b_conviction": "none",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 85.0,
+        "quality": 81.0,
+        "momentum": 77.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "ELEC",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 37.6,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 35.0,
+        "momentum": 25.0,
+        "risk": 30.0
+      }
+    },
+    {
+      "ticker": "ELKA",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 41.2,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 35.0,
+        "momentum": 67.0,
+        "risk": 15.0
+      }
+    },
+    {
+      "ticker": "ELNA",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 54.8,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 55.0,
+        "momentum": 65.0,
+        "risk": 55.0
+      }
+    },
+    {
+      "ticker": "ELSH",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 37.8,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 35.0,
+        "momentum": 45.0,
+        "risk": 15.0
+      }
+    },
+    {
+      "ticker": "ELWA",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 38.6,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 35.0,
+        "momentum": 25.0,
+        "risk": 35.0
+      }
+    },
+    {
+      "ticker": "EMFD",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 46.0,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 40.0,
+        "quality": 35.0,
+        "momentum": 70.0,
+        "risk": 55.0
+      }
+    },
+    {
+      "ticker": "ENGC",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 40.9,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 50.0,
+        "momentum": 35.0,
+        "risk": 15.0
+      }
+    },
+    {
+      "ticker": "EOSB",
+      "v8b_verdict": "ABSTAIN",
+      "v8b_score": 67.1,
+      "v8b_conviction": "none",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 67.0,
+        "risk": 85.0
+      }
+    },
+    {
+      "ticker": "EPCO",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 46.5,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 67.0,
+        "momentum": 37.0,
+        "risk": 15.0
+      }
+    },
+    {
+      "ticker": "EPPK",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 52.5,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 35.0,
+        "risk": 35.0
+      }
+    },
+    {
+      "ticker": "ETEL",
+      "v8b_verdict": "ABSTAIN",
+      "v8b_score": 66.0,
+      "v8b_conviction": "none",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 87.0,
+        "momentum": 80.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "ETRS",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 62.6,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 80.0,
+        "momentum": 72.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "EXPA",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 53.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 87.0,
+        "momentum": 25.0,
+        "risk": 30.0
+      }
+    },
+    {
+      "ticker": "FAIT",
+      "v8b_verdict": "ABSTAIN",
+      "v8b_score": 70.8,
+      "v8b_conviction": "none",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 89.0,
+        "quality": 55.0,
+        "momentum": 82.0,
+        "risk": 55.0
+      }
+    },
+    {
+      "ticker": "FAITA",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 62.8,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 54.0,
+        "quality": 55.0,
+        "momentum": 70.0,
+        "risk": 85.0
+      }
+    },
+    {
+      "ticker": "FCMD",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 57.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "FIRE",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 49.6,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 62.0,
+        "momentum": 55.0,
+        "risk": 25.0
+      }
+    },
+    {
+      "ticker": "FNAR",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 39.3,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 40.0,
+        "momentum": 57.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "FTNS",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 39.2,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 35.0,
+        "momentum": 35.0,
+        "risk": 30.0
+      }
+    },
+    {
+      "ticker": "FWRY",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 62.4,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 87.0,
+        "momentum": 50.0,
+        "risk": 55.0
+      }
+    },
+    {
+      "ticker": "GBCO",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 45.1,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 50.0,
+        "momentum": 37.0,
+        "risk": 35.0
+      }
+    },
+    {
+      "ticker": "GDWA",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 37.6,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 35.0,
+        "momentum": 25.0,
+        "risk": 30.0
+      }
+    },
+    {
+      "ticker": "GEOS",
+      "v8b_verdict": null,
+      "v8b_score": null,
+      "v8b_conviction": null,
+      "blocking_catalysts": [],
+      "v8b_subscores": null
+    },
+    {
+      "ticker": "GGCC",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 47.9,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 68.0,
+        "momentum": 57.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "GGRN",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 57.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "GIHD",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 54.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 80.0,
+        "momentum": 77.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "GMCI",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 52.8,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 37.0,
+        "risk": 35.0
+      }
+    },
+    {
+      "ticker": "GOUR",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 50.0,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 50.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "GPIM",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 51.5,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 55.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "GRCA",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 38.8,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 52.0,
+        "momentum": 30.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "GSSC",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 53.8,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 37.0,
+        "risk": 40.0
+      }
+    },
+    {
+      "ticker": "GTEX",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 53.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 62.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "GTHE",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 57.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "GTWL",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 53.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 62.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "HBCO",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 50.0,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 50.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "HDBK",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 41.3,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 64.0,
+        "quality": 52.0,
+        "momentum": 15.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "HDST",
+      "v8b_verdict": null,
+      "v8b_score": null,
+      "v8b_conviction": null,
+      "blocking_catalysts": [],
+      "v8b_subscores": null
+    },
+    {
+      "ticker": "HELI",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 40.2,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 24.0,
+        "quality": 50.0,
+        "momentum": 57.0,
+        "risk": 40.0
+      }
+    },
+    {
+      "ticker": "HRHO",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 62.5,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 85.0,
+        "quality": 56.0,
+        "momentum": 35.0,
+        "risk": 55.0
+      }
+    },
+    {
+      "ticker": "IBCT",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 49.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 42.0,
+        "risk": 15.0
+      }
+    },
+    {
+      "ticker": "ICFC",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 57.1,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 77.7,
+        "risk": 25.0
+      }
+    },
+    {
+      "ticker": "ICID",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 45.3,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 55.0,
+        "momentum": 41.1,
+        "risk": 25.0
+      }
+    },
+    {
+      "ticker": "IDRE",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 48.5,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 80.0,
+        "momentum": 37.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "IEEC",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 49.2,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 55.0,
+        "momentum": 91.5,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "IFAP",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 42.4,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 35.0,
+        "momentum": 37.0,
+        "risk": 45.0
+      }
+    },
+    {
+      "ticker": "INEG",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 36.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 35.0,
+        "momentum": 50.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "INFI",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 57.0,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 86.0,
+        "momentum": 80.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "IRON",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 44.3,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 47.0,
+        "momentum": 25.0,
+        "risk": 45.0
+      }
+    },
+    {
+      "ticker": "ISMA",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 46.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 80.0,
+        "momentum": 25.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "ISMQ",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 54.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 54.0,
+        "quality": 80.0,
+        "momentum": 37.0,
+        "risk": 30.0
+      }
+    },
+    {
+      "ticker": "ISPH",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 50.3,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 70.0,
+        "momentum": 37.0,
+        "risk": 30.0
+      }
+    },
+    {
+      "ticker": "JUFO",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 51.9,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 25.0,
+        "risk": 40.0
+      }
+    },
+    {
+      "ticker": "KABO",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 53.9,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 82.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "KNGC",
+      "v8b_verdict": null,
+      "v8b_score": null,
+      "v8b_conviction": null,
+      "blocking_catalysts": [],
+      "v8b_subscores": null
+    },
+    {
+      "ticker": "KRDI",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 57.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "KWIN",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 37.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 50.0,
+        "momentum": 27.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "KZPC",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 44.1,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 54.0,
+        "quality": 50.0,
+        "momentum": 47.0,
+        "risk": 15.0
+      }
+    },
+    {
+      "ticker": "LCSW",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 54.6,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 50.0,
+        "momentum": 80.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "LUTS",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 50.1,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 57.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "MAAL",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 47.6,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 63.0,
+        "momentum": 65.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "MASR",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 60.6,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 87.0,
+        "momentum": 57.0,
+        "risk": 40.0
+      }
+    },
+    {
+      "ticker": "MBSC",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 55.9,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 58.0,
+        "quality": 80.0,
+        "momentum": 67.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "MCQE",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 49.9,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 54.0,
+        "quality": 80.0,
+        "momentum": 37.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "MCRO",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 48.6,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 35.0,
+        "risk": 15.0
+      }
+    },
+    {
+      "ticker": "MENA",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 57.6,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 80.0,
+        "momentum": 52.0,
+        "risk": 40.0
+      }
+    },
+    {
+      "ticker": "MEPA",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 48.6,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 80.0,
+        "momentum": 25.0,
+        "risk": 15.0
+      }
+    },
+    {
+      "ticker": "MFPC",
+      "v8b_verdict": "ABSTAIN",
+      "v8b_score": 65.7,
+      "v8b_conviction": "none",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 83.0,
+        "quality": 67.0,
+        "momentum": 57.0,
+        "risk": 40.0
+      }
+    },
+    {
+      "ticker": "MFSC",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 50.8,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 54.0,
+        "quality": 80.0,
+        "momentum": 30.0,
+        "risk": 15.0
+      }
+    },
+    {
+      "ticker": "MHOT",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 51.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 54.0,
+        "quality": 92.0,
+        "momentum": 25.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "MICH",
+      "v8b_verdict": "ABSTAIN",
+      "v8b_score": 67.9,
+      "v8b_conviction": "none",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 58.0,
+        "quality": 92.0,
+        "momentum": 77.0,
+        "risk": 40.0
+      }
+    },
+    {
+      "ticker": "MILS",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 51.6,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 80.0,
+        "momentum": 57.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "MIPH",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 46.8,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 35.0,
+        "momentum": 72.0,
+        "risk": 40.0
+      }
+    },
+    {
+      "ticker": "MISR",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 56.6,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 62.0,
+        "momentum": 50.0,
+        "risk": 65.0
+      }
+    },
+    {
+      "ticker": "MITR",
+      "v8b_verdict": null,
+      "v8b_score": null,
+      "v8b_conviction": null,
+      "blocking_catalysts": [],
+      "v8b_subscores": null
+    },
+    {
+      "ticker": "MKIT",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 61.6,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 62.0,
+        "momentum": 57.0,
+        "risk": 85.0
+      }
+    },
+    {
+      "ticker": "MNHD",
+      "v8b_verdict": "ABSTAIN",
+      "v8b_score": 70.0,
+      "v8b_conviction": "none",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 75.0,
+        "quality": 87.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "MOED",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 41.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 55.0,
+        "momentum": 30.0,
+        "risk": 15.0
+      }
+    },
+    {
+      "ticker": "MOIL",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 63.3,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 80.0,
+        "risk": 55.0
+      }
+    },
+    {
+      "ticker": "MOIN",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 55.0,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 86.0,
+        "momentum": 67.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "MOSC",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 53.6,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 80.0,
+        "momentum": 70.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "MPCI",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 60.2,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 54.0,
+        "quality": 92.0,
+        "momentum": 80.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "MPRC",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 61.1,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 92.0,
+        "momentum": 82.0,
+        "risk": 15.0
+      }
+    },
+    {
+      "ticker": "MTIE",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 52.3,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 80.0,
+        "momentum": 30.0,
+        "risk": 30.0
+      }
+    },
+    {
+      "ticker": "NAHO",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 61.9,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 77.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "NARE",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 46.9,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 40.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "NCCW",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 39.3,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 40.0,
+        "momentum": 57.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "NEDA",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 48.8,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 40.0,
+        "momentum": 37.0,
+        "risk": 70.0
+      }
+    },
+    {
+      "ticker": "NFCI",
+      "v8b_verdict": null,
+      "v8b_score": null,
+      "v8b_conviction": null,
+      "blocking_catalysts": [],
+      "v8b_subscores": null
+    },
+    {
+      "ticker": "NHPS",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 44.1,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 54.0,
+        "quality": 55.0,
+        "momentum": 37.0,
+        "risk": 15.0
+      }
+    },
+    {
+      "ticker": "NINH",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 54.2,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 92.0,
+        "momentum": 37.0,
+        "risk": 15.0
+      }
+    },
+    {
+      "ticker": "NIPH",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 56.8,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 81.0,
+        "momentum": 88.6,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "OBRI",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 46.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 80.0,
+        "momentum": 25.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "OCDI",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 51.9,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 62.0,
+        "momentum": 82.0,
+        "risk": 15.0
+      }
+    },
+    {
+      "ticker": "OCPH",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 45.1,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 25.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "ODIN",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 49.8,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 80.0,
+        "momentum": 45.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "OFH",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 57.4,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 80.0,
+        "momentum": 82.0,
+        "risk": 15.0
+      }
+    },
+    {
+      "ticker": "OIH",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 59.9,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 77.0,
+        "risk": 40.0
+      }
+    },
+    {
+      "ticker": "OLFI",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 54.6,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 54.0,
+        "quality": 75.0,
+        "momentum": 27.0,
+        "risk": 45.0
+      }
+    },
+    {
+      "ticker": "ORAS",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 60.6,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 50.0,
+        "risk": 65.0
+      }
+    },
+    {
+      "ticker": "ORHD",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 59.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 75.0,
+        "quality": 92.0,
+        "momentum": 30.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "ORWE",
+      "v8b_verdict": "ABSTAIN",
+      "v8b_score": 69.1,
+      "v8b_conviction": "none",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 89.0,
+        "quality": 62.0,
+        "momentum": 57.0,
+        "risk": 55.0
+      }
+    },
+    {
+      "ticker": "PHAR",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 55.0,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 81.0,
+        "momentum": 77.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "PHDC",
+      "v8b_verdict": "ABSTAIN",
+      "v8b_score": 68.3,
+      "v8b_conviction": "none",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 85.0,
+        "quality": 86.0,
+        "momentum": 25.0,
+        "risk": 45.0
+      }
+    },
+    {
+      "ticker": "PHTV",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 61.1,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 84.7,
+        "risk": 40.0
+      }
+    },
+    {
+      "ticker": "POCO",
+      "v8b_verdict": "ABSTAIN",
+      "v8b_score": 57.7,
+      "v8b_conviction": "none",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "POUL",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 46.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 35.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "PRCL",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 45.9,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 30.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "PRDC",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 44.4,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 50.0,
+        "momentum": 70.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "PRMH",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 42.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 67.0,
+        "momentum": 25.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "QNBE",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 63.0,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 92.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "RACC",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 55.5,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 42.0,
+        "risk": 45.0
+      }
+    },
+    {
+      "ticker": "RAKT",
+      "v8b_verdict": "ABSTAIN",
+      "v8b_score": 49.0,
+      "v8b_conviction": "none",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 50.0,
+        "momentum": 37.0,
+        "risk": 55.0
+      }
+    },
+    {
+      "ticker": "RAYA",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 52.6,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 42.0,
+        "risk": 30.0
+      }
+    },
+    {
+      "ticker": "RKAZ",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 47.6,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 67.0,
+        "momentum": 57.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "RMDA",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 51.3,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 62.0,
+        "momentum": 47.0,
+        "risk": 40.0
+      }
+    },
+    {
+      "ticker": "ROTO",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 48.8,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 81.0,
+        "momentum": 37.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "RREI",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 37.4,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 50.0,
+        "momentum": 25.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "RTVC",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 50.9,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 25.0,
+        "risk": 35.0
+      }
+    },
+    {
+      "ticker": "RUBX",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 45.4,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 50.0,
+        "momentum": 77.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "SAUD",
+      "v8b_verdict": "ABSTAIN",
+      "v8b_score": 66.1,
+      "v8b_conviction": "none",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 54.0,
+        "quality": 92.0,
+        "momentum": 55.0,
+        "risk": 55.0
+      }
+    },
+    {
+      "ticker": "SCEM",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 55.3,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 78.5,
+        "risk": 15.0
+      }
+    },
+    {
+      "ticker": "SCFM",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 48.6,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 80.0,
+        "momentum": 25.0,
+        "risk": 15.0
+      }
+    },
+    {
+      "ticker": "SDTI",
+      "v8b_verdict": "ABSTAIN",
+      "v8b_score": 66.2,
+      "v8b_conviction": "none",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 80.0,
+        "momentum": 76.4,
+        "risk": 65.0
+      }
+    },
+    {
+      "ticker": "SEIG",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 49.1,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 67.0,
+        "momentum": 67.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "SEIGA",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 52.9,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 50.0,
+        "momentum": 50.0,
+        "risk": 65.0
+      }
+    },
+    {
+      "ticker": "SINA",
+      "v8b_verdict": null,
+      "v8b_score": null,
+      "v8b_conviction": null,
+      "blocking_catalysts": [],
+      "v8b_subscores": null
+    },
+    {
+      "ticker": "SIPC",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 53.1,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 80.0,
+        "momentum": 67.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "SKPC",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 56.1,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 54.0,
+        "quality": 75.0,
+        "momentum": 37.0,
+        "risk": 45.0
+      }
+    },
+    {
+      "ticker": "SMFR",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 42.4,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 40.0,
+        "momentum": 77.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "SNFC",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 57.3,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 55.0,
+        "momentum": 62.0,
+        "risk": 70.0
+      }
+    },
+    {
+      "ticker": "SNFI",
+      "v8b_verdict": "ABSTAIN",
+      "v8b_score": 50.0,
+      "v8b_conviction": "none",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 50.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "SODIC",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 45.0,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 30.0,
+        "quality": 62.0,
+        "momentum": 82.0,
+        "risk": 15.0
+      }
+    },
+    {
+      "ticker": "SPIN",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 45.1,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 50.0,
+        "momentum": 62.0,
+        "risk": 15.0
+      }
+    },
+    {
+      "ticker": "SPMD",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 45.1,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 25.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "SVCE",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 53.2,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 65.0,
+        "risk": 15.0
+      }
+    },
+    {
+      "ticker": "SWDY",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 59.4,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 80.0,
+        "risk": 40.0
+      }
+    },
+    {
+      "ticker": "TALM",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 64.0,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 87.0,
+        "momentum": 67.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "TANM",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 55.2,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 67.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "TAQA",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 57.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "TORA",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 57.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "TRTO",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 49.3,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 55.0,
+        "momentum": 79.4,
+        "risk": 15.0
+      }
+    },
+    {
+      "ticker": "TWSA",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 50.0,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 50.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "TYCN",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 57.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "UBEE",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 52.0,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 54.0,
+        "quality": 52.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "UEFM",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 56.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 54.0,
+        "quality": 80.0,
+        "momentum": 37.0,
+        "risk": 40.0
+      }
+    },
+    {
+      "ticker": "UEGC",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 39.3,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 50.0,
+        "momentum": 37.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "UNIP",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 43.2,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 50.0,
+        "momentum": 50.0,
+        "risk": 15.0
+      }
+    },
+    {
+      "ticker": "UNIT",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 51.1,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 62.0,
+        "momentum": 77.0,
+        "risk": 15.0
+      }
+    },
+    {
+      "ticker": "UPMS",
+      "v8b_verdict": "REDUCE",
+      "v8b_score": 45.4,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 35.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "UTOP",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 63.0,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 92.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "VALU",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 55.9,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 69.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "VERT",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 59.3,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 80.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "VLMR",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 60.9,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 54.0,
+        "quality": 81.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "VLMRA",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 60.9,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 54.0,
+        "quality": 81.0,
+        "momentum": 50.0,
+        "risk": 50.0
+      }
+    },
+    {
+      "ticker": "WCDF",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 54.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 54.0,
+        "quality": 75.0,
+        "momentum": 47.0,
+        "risk": 30.0
+      }
+    },
+    {
+      "ticker": "WKOL",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 51.7,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 54.0,
+        "quality": 92.0,
+        "momentum": 25.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "ZEOT",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 55.9,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 75.0,
+        "momentum": 95.0,
+        "risk": 5.0
+      }
+    },
+    {
+      "ticker": "ZMID",
+      "v8b_verdict": "HOLD",
+      "v8b_score": 58.5,
+      "v8b_conviction": "medium",
+      "blocking_catalysts": [],
+      "v8b_subscores": {
+        "valuation": 50.0,
+        "quality": 80.0,
+        "momentum": 70.0,
+        "risk": 30.0
+      }
+    }
+  ],
+  "chairman_per_pick": {
+    "MBEG": {
+      "verdict": "HOLD",
+      "conviction": "low",
+      "edge": 0.047,
+      "rationale": "Bull and bear cases are roughly balanced.",
+      "deciding_factors": [
+        "scoring.momentum: Momentum and trend alignment (w=0.25)",
+        "sentiment: Recent headlines lean bullish (w=0.08)",
+        "scoring.risk: Risk profile is elevated (vol / drawdown) (w=0.20)",
+        "scoring.quality: Quality is weak (low ROE, thin margin, or high leverage) (w=0.08)"
+      ],
+      "sentiment_label": "bullish",
+      "sentiment_score": 0.889
+    },
+    "SUGR": {
+      "verdict": "HOLD",
+      "conviction": "low",
+      "edge": -0.028,
+      "rationale": "Bull and bear cases are roughly balanced.",
+      "deciding_factors": [
+        "scoring.momentum: Momentum and trend alignment (w=0.25)",
+        "sentiment: Recent headlines lean bullish (w=0.08)",
+        "scoring.quality: Quality is weak (low ROE, thin margin, or high leverage) (w=0.19)",
+        "scoring.risk: Risk profile is elevated (vol / drawdown) (w=0.17)"
+      ],
+      "sentiment_label": "bullish",
+      "sentiment_score": 0.714
+    },
+    "MPCO": {
+      "verdict": "HOLD",
+      "conviction": "low",
+      "edge": 0.38,
+      "rationale": "Bull and bear cases are roughly balanced.",
+      "deciding_factors": [
+        "scoring.quality: Quality fundamentals (ROE / margin / leverage) (w=0.25)",
+        "scoring.momentum: Momentum and trend alignment (w=0.25)",
+        "scoring.risk: Risk profile is elevated (vol / drawdown) (w=0.20)"
+      ],
+      "sentiment_label": "bullish",
+      "sentiment_score": 1.0
+    },
+    "SCTS": {
+      "verdict": "HOLD",
+      "conviction": "low",
+      "edge": -0.02,
+      "rationale": "Bull and bear cases are roughly balanced.",
+      "deciding_factors": [
+        "scoring.quality: Quality fundamentals (ROE / margin / leverage) (w=0.25)",
+        "sentiment: Recent headlines lean bullish (w=0.08)",
+        "scoring.risk: Risk profile is elevated (vol / drawdown) (w=0.20)",
+        "scoring.momentum: Momentum is broken or trend down (w=0.15)"
+      ],
+      "sentiment_label": "bullish",
+      "sentiment_score": 1.0
+    },
+    "TMGH": {
+      "verdict": "HOLD",
+      "conviction": "low",
+      "edge": 0.138,
+      "rationale": "Bull and bear cases are roughly balanced.",
+      "deciding_factors": [
+        "scoring.quality: Quality fundamentals (ROE / margin / leverage) (w=0.25)",
+        "sentiment: Recent headlines lean bullish (w=0.08)",
+        "scoring.momentum: Momentum is broken or trend down (w=0.19)"
+      ],
+      "sentiment_label": "bullish",
+      "sentiment_score": 1.0
+    }
+  },
+  "divergences": [
+    {
+      "ticker": "MBEG",
+      "v8b": "REDUCE",
+      "chairman": "HOLD",
+      "rationale": "Bull and bear cases are roughly balanced.",
+      "sentiment": "bullish"
+    },
+    {
+      "ticker": "SUGR",
+      "v8b": "REDUCE",
+      "chairman": "HOLD",
+      "rationale": "Bull and bear cases are roughly balanced.",
+      "sentiment": "bullish"
+    }
+  ],
+  "trade_plans": {
+    "MBEG": {
+      "action": "BUY at open with limit",
+      "entry_limit_egp": 1.37,
+      "last_close_egp": 1.36,
+      "atr_14": 0.3407,
+      "stop_loss_egp": 0.68,
+      "stop_distance_egp": 0.68,
+      "scale_out_egp": 2.04,
+      "scale_out_shares": 3668,
+      "target_egp": 2.38,
+      "runner_shares": 3669,
+      "shares": 7337,
+      "position_cost_egp": 9978.32,
+      "position_pct_of_nav": 2.0,
+      "risk_egp": 5000.0,
+      "reward_to_risk": 1.5,
+      "time_stop_date": "2026-12-15",
+      "expected_hold_days": 5,
+      "sell_when": [
+        "Scale-out: at 2.04 EGP, sell 3668 shares (half) and move stop to breakeven on the rest",
+        "Target: at 2.38 EGP, sell the remaining 3669 shares \u2014 OR trail by 1\u00d7ATR (0.3407) on new highs to let it run",
+        "Stop 0.68 EGP hit \u2014 exit immediately",
+        "Time stop 2026-12-15: applies ONLY if scale-out never triggered (full position still at risk). Once scale-out hits, the runner trails freely.",
+        "If pick re-enters W1 top-5 next Sunday \u2014 extend the trail, otherwise rotate"
+      ],
+      "capped_by_liquidity": false,
+      "capped_by_max_position": false
+    },
+    "SUGR": {
+      "action": "BUY at open with limit",
+      "entry_limit_egp": 63.63,
+      "last_close_egp": 63.31,
+      "atr_14": 2.1264,
+      "stop_loss_egp": 59.06,
+      "stop_distance_egp": 4.25,
+      "scale_out_egp": 67.56,
+      "scale_out_shares": 394,
+      "target_egp": 69.69,
+      "runner_shares": 395,
+      "shares": 789,
+      "position_cost_egp": 49951.59,
+      "position_pct_of_nav": 9.99,
+      "risk_egp": 5000.0,
+      "reward_to_risk": 1.5,
+      "time_stop_date": "2026-12-15",
+      "expected_hold_days": 5,
+      "sell_when": [
+        "Scale-out: at 67.56 EGP, sell 394 shares (half) and move stop to breakeven on the rest",
+        "Target: at 69.69 EGP, sell the remaining 395 shares \u2014 OR trail by 1\u00d7ATR (2.1264) on new highs to let it run",
+        "Stop 59.06 EGP hit \u2014 exit immediately",
+        "Time stop 2026-12-15: applies ONLY if scale-out never triggered (full position still at risk). Once scale-out hits, the runner trails freely.",
+        "If pick re-enters W1 top-5 next Sunday \u2014 extend the trail, otherwise rotate"
+      ],
+      "capped_by_liquidity": false,
+      "capped_by_max_position": true
+    },
+    "MPCO": {
+      "action": "BUY at open with limit",
+      "entry_limit_egp": 1.27,
+      "last_close_egp": 1.26,
+      "atr_14": 0.0857,
+      "stop_loss_egp": 1.09,
+      "stop_distance_egp": 0.17,
+      "scale_out_egp": 1.43,
+      "scale_out_shares": 14585,
+      "target_egp": 1.52,
+      "runner_shares": 14586,
+      "shares": 29171,
+      "position_cost_egp": 36755.46,
+      "position_pct_of_nav": 7.35,
+      "risk_egp": 5000.0,
+      "reward_to_risk": 1.5,
+      "time_stop_date": "2026-12-15",
+      "expected_hold_days": 5,
+      "sell_when": [
+        "Scale-out: at 1.43 EGP, sell 14585 shares (half) and move stop to breakeven on the rest",
+        "Target: at 1.52 EGP, sell the remaining 14586 shares \u2014 OR trail by 1\u00d7ATR (0.0857) on new highs to let it run",
+        "Stop 1.09 EGP hit \u2014 exit immediately",
+        "Time stop 2026-12-15: applies ONLY if scale-out never triggered (full position still at risk). Once scale-out hits, the runner trails freely.",
+        "If pick re-enters W1 top-5 next Sunday \u2014 extend the trail, otherwise rotate"
+      ],
+      "capped_by_liquidity": false,
+      "capped_by_max_position": false
+    },
+    "SCTS": {
+      "action": "BUY at open with limit",
+      "entry_limit_egp": 76.94,
+      "last_close_egp": 76.56,
+      "atr_14": 26.0036,
+      "stop_loss_egp": 24.55,
+      "stop_distance_egp": 52.01,
+      "scale_out_egp": 128.57,
+      "scale_out_shares": 48,
+      "target_egp": 154.57,
+      "runner_shares": 48,
+      "shares": 96,
+      "position_cost_egp": 7349.76,
+      "position_pct_of_nav": 1.47,
+      "risk_egp": 5000.0,
+      "reward_to_risk": 1.5,
+      "time_stop_date": "2026-12-15",
+      "expected_hold_days": 5,
+      "sell_when": [
+        "Scale-out: at 128.57 EGP, sell 48 shares (half) and move stop to breakeven on the rest",
+        "Target: at 154.57 EGP, sell the remaining 48 shares \u2014 OR trail by 1\u00d7ATR (26.0036) on new highs to let it run",
+        "Stop 24.55 EGP hit \u2014 exit immediately",
+        "Time stop 2026-12-15: applies ONLY if scale-out never triggered (full position still at risk). Once scale-out hits, the runner trails freely.",
+        "If pick re-enters W1 top-5 next Sunday \u2014 extend the trail, otherwise rotate"
+      ],
+      "capped_by_liquidity": false,
+      "capped_by_max_position": false
+    },
+    "TMGH": {
+      "action": "BUY at open with limit",
+      "entry_limit_egp": 58.29,
+      "last_close_egp": 58.0,
+      "atr_14": 2.7871,
+      "stop_loss_egp": 52.43,
+      "stop_distance_egp": 5.57,
+      "scale_out_egp": 63.57,
+      "scale_out_shares": 431,
+      "target_egp": 66.36,
+      "runner_shares": 431,
+      "shares": 862,
+      "position_cost_egp": 49996.0,
+      "position_pct_of_nav": 10.0,
+      "risk_egp": 5000.0,
+      "reward_to_risk": 1.5,
+      "time_stop_date": "2026-12-15",
+      "expected_hold_days": 5,
+      "sell_when": [
+        "Scale-out: at 63.57 EGP, sell 431 shares (half) and move stop to breakeven on the rest",
+        "Target: at 66.36 EGP, sell the remaining 431 shares \u2014 OR trail by 1\u00d7ATR (2.7871) on new highs to let it run",
+        "Stop 52.43 EGP hit \u2014 exit immediately",
+        "Time stop 2026-12-15: applies ONLY if scale-out never triggered (full position still at risk). Once scale-out hits, the runner trails freely.",
+        "If pick re-enters W1 top-5 next Sunday \u2014 extend the trail, otherwise rotate"
+      ],
+      "capped_by_liquidity": false,
+      "capped_by_max_position": true
+    }
+  },
+  "technicals_per_pick": {
+    "MBEG": {
+      "rsi_14": 70.3704,
+      "macd_minus_signal": 0.1461,
+      "sma_50": 5.6616,
+      "sma_200": 4.8071,
+      "atr_14": 0.3407,
+      "atr_pct_of_price": 5.24,
+      "bullets": [
+        "RSI 70 \u2014 overbought",
+        "MACD bullish (+0.146)",
+        "MA50 > MA200 \u2014 golden-cross regime",
+        "Riding upper Bollinger \u2014 extended",
+        "ATR 0.34 (5.2% of px) \u2014 sizing input"
+      ],
+      "signals": [
+        "RSI 70.4: overbought",
+        "MACD above signal: bullish momentum",
+        "Golden cross territory (SMA50 > SMA200)",
+        "Price above upper Bollinger Band \u2014 extended"
+      ]
+    },
+    "SUGR": {
+      "rsi_14": 61.5931,
+      "macd_minus_signal": 0.5738,
+      "sma_50": 51.9732,
+      "sma_200": 50.3126,
+      "atr_14": 2.1264,
+      "atr_pct_of_price": 3.91,
+      "bullets": [
+        "RSI 62 \u2014 healthy uptrend",
+        "MACD bullish (+0.574)",
+        "MA50 > MA200 \u2014 golden-cross regime",
+        "Riding upper Bollinger \u2014 extended",
+        "ATR 2.13 (3.9% of px) \u2014 sizing input"
+      ],
+      "signals": [
+        "RSI 61.6: neutral",
+        "MACD above signal: bullish momentum",
+        "Golden cross territory (SMA50 > SMA200)"
+      ]
+    },
+    "MPCO": {
+      "rsi_14": 58.7302,
+      "macd_minus_signal": 0.0251,
+      "sma_50": 2.0594,
+      "sma_200": 1.8802,
+      "atr_14": 0.0857,
+      "atr_pct_of_price": 4.04,
+      "bullets": [
+        "RSI 59 \u2014 healthy uptrend",
+        "MACD bullish (+0.025)",
+        "MA50 > MA200 \u2014 golden-cross regime",
+        "ATR 0.09 (4.0% of px) \u2014 sizing input"
+      ],
+      "signals": [
+        "RSI 58.7: neutral",
+        "MACD above signal: bullish momentum",
+        "Golden cross territory (SMA50 > SMA200)"
+      ]
+    },
+    "SCTS": {
+      "rsi_14": 55.3377,
+      "macd_minus_signal": 6.4975000000000005,
+      "sma_50": 500.0938,
+      "sma_200": 505.4642,
+      "atr_14": 26.0036,
+      "atr_pct_of_price": 5.25,
+      "bullets": [
+        "RSI 55 \u2014 healthy uptrend",
+        "MACD bullish (+6.498)",
+        "MA50 < MA200 \u2014 death-cross regime",
+        "ATR 26.00 (5.3% of px) \u2014 sizing input"
+      ],
+      "signals": [
+        "RSI 55.3: neutral",
+        "MACD above signal: bullish momentum",
+        "Death cross territory (SMA50 < SMA200)"
+      ]
+    },
+    "TMGH": {
+      "rsi_14": 68.1489,
+      "macd_minus_signal": 1.1151,
+      "sma_50": 84.088,
+      "sma_200": 90.3775,
+      "atr_14": 2.7871,
+      "atr_pct_of_price": 3.1,
+      "bullets": [
+        "RSI 68 \u2014 healthy uptrend",
+        "MACD bullish (+1.115)",
+        "MA50 < MA200 \u2014 death-cross regime",
+        "Riding upper Bollinger \u2014 extended",
+        "ATR 2.79 (3.1% of px) \u2014 sizing input"
+      ],
+      "signals": [
+        "RSI 68.1: neutral",
+        "MACD above signal: bullish momentum",
+        "Death cross territory (SMA50 < SMA200)"
+      ]
+    }
+  },
+  "fundamentals_per_pick": {
+    "MBEG": {
+      "pe_ratio": 13.6,
+      "pb_ratio": 1.53,
+      "roe_pct": 11.03,
+      "profit_margin_pct": null,
+      "debt_to_equity": 1.7303,
+      "dividend_yield_pct": null,
+      "bullets": [
+        "P/E 13.6 \u2014 fair",
+        "P/B 1.53",
+        "ROE 11.0% \u2014 adequate",
+        "D/E 1.73 \u2014 highly levered"
+      ],
+      "pe_was_corrected": false
+    },
+    "SUGR": {
+      "pe_ratio": 27.89,
+      "pb_ratio": 4.32,
+      "roe_pct": 15.51,
+      "profit_margin_pct": -8.7741,
+      "debt_to_equity": 1.6601,
+      "dividend_yield_pct": null,
+      "bullets": [
+        "P/E 27.9 \u2014 premium",
+        "P/B 4.32",
+        "ROE 15.5% \u2014 adequate",
+        "Margin -8.8%",
+        "D/E 1.66 \u2014 highly levered"
+      ],
+      "pe_was_corrected": false
+    },
+    "MPCO": {
+      "pe_ratio": 7.41,
+      "pb_ratio": 4.2,
+      "roe_pct": 57.4,
+      "profit_margin_pct": null,
+      "debt_to_equity": 0.3775,
+      "dividend_yield_pct": null,
+      "bullets": [
+        "P/E 7.4 \u2014 cheap",
+        "P/B 4.20",
+        "ROE 57.4% \u2014 strong",
+        "D/E 0.38"
+      ],
+      "pe_was_corrected": false
+    },
+    "SCTS": {
+      "pe_ratio": 6.88,
+      "pb_ratio": 1.64,
+      "roe_pct": 23.83,
+      "profit_margin_pct": null,
+      "debt_to_equity": 0.0245,
+      "dividend_yield_pct": 2.2358,
+      "bullets": [
+        "P/E 6.9 \u2014 cheap",
+        "P/B 1.64",
+        "ROE 23.8% \u2014 strong",
+        "D/E 0.02",
+        "Yield 2.2%"
+      ],
+      "pe_was_corrected": false
+    },
+    "TMGH": {
+      "pe_ratio": 7.19,
+      "pb_ratio": 1.25,
+      "roe_pct": 17.45,
+      "profit_margin_pct": 21.1366,
+      "debt_to_equity": 0.8026,
+      "dividend_yield_pct": 0.3177,
+      "bullets": [
+        "P/E 7.2 \u2014 cheap",
+        "P/B 1.25",
+        "ROE 17.4% \u2014 adequate",
+        "Margin 21.1%",
+        "D/E 0.80",
+        "Yield 0.3%"
+      ],
+      "pe_was_corrected": false
+    }
+  },
+  "news_per_pick": {
+    "MBEG": {
+      "headlines": [
+        {
+          "date": null,
+          "source": "Mubasher",
+          "title": "\"\u0625\u0645 \u0628\u064a\" \u0644\u0644\u0647\u0646\u062f\u0633\u0629 \u062a\u0631\u0641\u0639 \u0625\u064a\u0631\u0627\u062f\u0627\u062a\u0647\u0627 71% \u0648\u0623\u0631\u0628\u0627\u062d \u0627\u0644\u0646\u0634\u0627\u0637 67% \u062e\u0644\u0627\u0644 \u062a\u0633\u0639\u0629 \u0623\u0634\u0647\u0631",
+          "url": "https://www.mubasher.info/news/21589992/%D8%A5%D9%85-%D8%A8%D9%8A-%D9%84%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9-%D8%AA%D8%B1%D9%81%D8%B9-%D8%A5%D9%8A%D8%B1%D8%A7%D8%AF%D8%A7%D8%AA%D9%87%D8%A7-71-%D9%88%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD-%D8%A7%D9%84%D9%86%D8%B4%D8%A7%D8%B7-67-%D8%AE%D9%84%D8%A7%D9%84-%D8%AA%D8%B3%D8%B9%D8%A9-%D8%A3%D8%B4%D9%87%D8%B1",
+          "summary": null,
+          "lang": "ar"
+        },
+        {
+          "date": null,
+          "source": "Mubasher",
+          "title": "\u0625\u064a\u0631\u0627\u062f\u0627\u062a \"\u0625\u0645 \u0628\u064a \u0644\u0644\u0647\u0646\u062f\u0633\u0629\" \u062a\u062a\u062c\u0627\u0648\u0632 727 \u0645\u0644\u064a\u0648\u0646 \u062c\u0646\u064a\u0647 \u0641\u064a 9 \u0623\u0634\u0647\u0631 \u0648\u0627\u0644\u0623\u0631\u0628\u0627\u062d \u062a\u0635\u0639\u062f 13%",
+          "url": "https://www.mubasher.info/news/21589953/%D8%A5%D9%8A%D8%B1%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A5%D9%85-%D8%A8%D9%8A-%D9%84%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9-%D8%AA%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-727-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AC%D9%86%D9%8A%D9%87-%D9%81%D9%8A-9-%D8%A3%D8%B4%D9%87%D8%B1-%D9%88%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD-%D8%AA%D8%B5%D8%B9%D8%AF-13",
+          "summary": null,
+          "lang": "ar"
+        },
+        {
+          "date": null,
+          "source": "Mubasher",
+          "title": "\u0623\u0631\u0628\u0627\u062d \u0625\u0645 \u0628\u064a \u0644\u0644\u0647\u0646\u062f\u0633\u0629 \u062a\u0631\u062a\u0641\u0639 73% \u062e\u0644\u0627\u0644 9 \u0623\u0634\u0647\u0631",
+          "url": "https://www.mubasher.info/news/21587237/%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD-%D8%A5%D9%85-%D8%A8%D9%8A-%D9%84%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9-%D8%AA%D8%B1%D8%AA%D9%81%D8%B9-73-%D8%AE%D9%84%D8%A7%D9%84-9-%D8%A3%D8%B4%D9%87%D8%B1",
+          "summary": null,
+          "lang": "ar"
+        }
+      ],
+      "sentiment": {
+        "ticker": "MBEG",
+        "as_of": "2026-12-08T19:48:28.358769Z",
+        "lang_requested": "both",
+        "headline_count": 3,
+        "scored_count": 1,
+        "coverage_pct": 33.3,
+        "aggregate_score": 1.0,
+        "label": "bullish",
+        "bull_signals": [
+          "\u0623\u0631\u0628\u0627\u062d \u0625\u0645 \u0628\u064a \u0644\u0644\u0647\u0646\u062f\u0633\u0629 \u062a\u0631\u062a\u0641\u0639 73% \u062e\u0644\u0627\u0644 9 \u0623\u0634\u0647\u0631"
+        ],
+        "bear_signals": [],
+        "headlines": [
+          {
+            "lang": "ar",
+            "date": null,
+            "source": "Mubasher",
+            "title": "\"\u0625\u0645 \u0628\u064a\" \u0644\u0644\u0647\u0646\u062f\u0633\u0629 \u062a\u0631\u0641\u0639 \u0625\u064a\u0631\u0627\u062f\u0627\u062a\u0647\u0627 71% \u0648\u0623\u0631\u0628\u0627\u062d \u0627\u0644\u0646\u0634\u0627\u0637 67% \u062e\u0644\u0627\u0644 \u062a\u0633\u0639\u0629 \u0623\u0634\u0647\u0631",
+            "url": "https://www.mubasher.info/news/21589992/%D8%A5%D9%85-%D8%A8%D9%8A-%D9%84%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9-%D8%AA%D8%B1%D9%81%D8%B9-%D8%A5%D9%8A%D8%B1%D8%A7%D8%AF%D8%A7%D8%AA%D9%87%D8%A7-71-%D9%88%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD-%D8%A7%D9%84%D9%86%D8%B4%D8%A7%D8%B7-67-%D8%AE%D9%84%D8%A7%D9%84-%D8%AA%D8%B3%D8%B9%D8%A9-%D8%A3%D8%B4%D9%87%D8%B1",
+            "score": 0.0,
+            "matches": []
+          },
+          {
+            "lang": "ar",
+            "date": null,
+            "source": "Mubasher",
+            "title": "\u0625\u064a\u0631\u0627\u062f\u0627\u062a \"\u0625\u0645 \u0628\u064a \u0644\u0644\u0647\u0646\u062f\u0633\u0629\" \u062a\u062a\u062c\u0627\u0648\u0632 727 \u0645\u0644\u064a\u0648\u0646 \u062c\u0646\u064a\u0647 \u0641\u064a 9 \u0623\u0634\u0647\u0631 \u0648\u0627\u0644\u0623\u0631\u0628\u0627\u062d \u062a\u0635\u0639\u062f 13%",
+            "url": "https://www.mubasher.info/news/21589953/%D8%A5%D9%8A%D8%B1%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A5%D9%85-%D8%A8%D9%8A-%D9%84%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9-%D8%AA%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-727-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AC%D9%86%D9%8A%D9%87-%D9%81%D9%8A-9-%D8%A3%D8%B4%D9%87%D8%B1-%D9%88%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD-%D8%AA%D8%B5%D8%B9%D8%AF-13",
+            "score": 0.0,
+            "matches": []
+          },
+          {
+            "lang": "ar",
+            "date": null,
+            "source": "Mubasher",
+            "title": "\u0623\u0631\u0628\u0627\u062d \u0625\u0645 \u0628\u064a \u0644\u0644\u0647\u0646\u062f\u0633\u0629 \u062a\u0631\u062a\u0641\u0639 73% \u062e\u0644\u0627\u0644 9 \u0623\u0634\u0647\u0631",
+            "url": "https://www.mubasher.info/news/21587237/%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD-%D8%A5%D9%85-%D8%A8%D9%8A-%D9%84%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9-%D8%AA%D8%B1%D8%AA%D9%81%D8%B9-73-%D8%AE%D9%84%D8%A7%D9%84-9-%D8%A3%D8%B4%D9%87%D8%B1",
+            "score": 1.0,
+            "matches": [
+              "+\u0623\u0631\u0628\u0627\u062d",
+              "+\u062a\u0631\u062a\u0641\u0639"
+            ]
+          }
+        ],
+        "backend": {
+          "en": "lexicon",
+          "ar": "lexicon"
+        },
+        "method": "Backend per language: {'en': 'lexicon', 'ar': 'lexicon'}. Per-headline score in [-1, +1]. Aggregate is mean over non-zero headlines. Coverage = share of headlines with tonal content. Lexicon is directionally right; transformer (FinBERT EN / CAMeLBERT-DA AR) is headline-accurate at the cost of model load + inference.",
+        "disclaimer": "Tone reading only. Does not predict price. Combine with fundamentals + technicals before acting."
+      }
+    },
+    "SUGR": {
+      "headlines": [
+        {
+          "date": null,
+          "source": "Mubasher",
+          "title": "\u0623\u0631\u0628\u0627\u062d \u0627\u0644\u062f\u0644\u062a\u0627 \u0644\u0644\u0633\u0643\u0631 \u062a\u062a\u0631\u0627\u062c\u0639 52% \u062e\u0644\u0627\u0644 9 \u0623\u0634\u0647\u0631 \u0631\u063a\u0645 \u0627\u0631\u062a\u0641\u0627\u0639 \u0627\u0644\u0645\u0628\u064a\u0639\u0627\u062a",
+          "url": "https://www.mubasher.info/news/21583604/%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD-%D8%A7%D9%84%D8%AF%D9%84%D8%AA%D8%A7-%D9%84%D9%84%D8%B3%D9%83%D8%B1-%D8%AA%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-52-%D8%AE%D9%84%D8%A7%D9%84-9-%D8%A3%D8%B4%D9%87%D8%B1-%D8%B1%D8%BA%D9%85-%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA",
+          "summary": null,
+          "lang": "ar"
+        },
+        {
+          "date": null,
+          "source": "Mubasher",
+          "title": "\u0627\u0644\u064a\u0648\u0645.. \u0646\u0647\u0627\u064a\u0629 \u0627\u0644\u062d\u0642 \u0641\u064a \u062a\u0648\u0632\u064a\u0639 \u0643\u0648\u0628\u0648\u0646 \u0627\u0644\u062f\u0644\u062a\u0627 \u0644\u0644\u0633\u0643\u0631",
+          "url": "https://www.mubasher.info/news/21582616/%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D9%82-%D9%81%D9%8A-%D8%AA%D9%88%D8%B2%D9%8A%D8%B9-%D9%83%D9%88%D8%A8%D9%88%D9%86-%D8%A7%D9%84%D8%AF%D9%84%D8%AA%D8%A7-%D9%84%D9%84%D8%B3%D9%83%D8%B1",
+          "summary": null,
+          "lang": "ar"
+        },
+        {
+          "date": null,
+          "source": "Mubasher",
+          "title": "\u0627\u0644\u0628\u0648\u0631\u0635\u0629 \u062a\u0639\u0644\u0646 \u0646\u0647\u0627\u064a\u0629 \u062d\u0642 \u0648\u0645\u0648\u0639\u062f \u062a\u0648\u0632\u064a\u0639 \u0643\u0648\u0628\u0648\u0646 \u0627\u0644\u062f\u0644\u062a\u0627 \u0644\u0644\u0633\u0643\u0631",
+          "url": "https://www.mubasher.info/news/21579945/%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%AD%D9%82-%D9%88%D9%85%D9%88%D8%B9%D8%AF-%D8%AA%D9%88%D8%B2%D9%8A%D8%B9-%D9%83%D9%88%D8%A8%D9%88%D9%86-%D8%A7%D9%84%D8%AF%D9%84%D8%AA%D8%A7-%D9%84%D9%84%D8%B3%D9%83%D8%B1",
+          "summary": null,
+          "lang": "ar"
+        }
+      ],
+      "sentiment": {
+        "ticker": "SUGR",
+        "as_of": "2026-12-08T19:48:28.985337Z",
+        "lang_requested": "both",
+        "headline_count": 3,
+        "scored_count": 3,
+        "coverage_pct": 100.0,
+        "aggregate_score": 1.0,
+        "label": "bullish",
+        "bull_signals": [
+          "\u0623\u0631\u0628\u0627\u062d \u0627\u0644\u062f\u0644\u062a\u0627 \u0644\u0644\u0633\u0643\u0631 \u062a\u062a\u0631\u0627\u062c\u0639 52% \u062e\u0644\u0627\u0644 9 \u0623\u0634\u0647\u0631 \u0631\u063a\u0645 \u0627\u0631\u062a\u0641\u0627\u0639 \u0627\u0644\u0645\u0628\u064a\u0639\u0627\u062a",
+          "\u0627\u0644\u064a\u0648\u0645.. \u0646\u0647\u0627\u064a\u0629 \u0627\u0644\u062d\u0642 \u0641\u064a \u062a\u0648\u0632\u064a\u0639 \u0643\u0648\u0628\u0648\u0646 \u0627\u0644\u062f\u0644\u062a\u0627 \u0644\u0644\u0633\u0643\u0631",
+          "\u0627\u0644\u0628\u0648\u0631\u0635\u0629 \u062a\u0639\u0644\u0646 \u0646\u0647\u0627\u064a\u0629 \u062d\u0642 \u0648\u0645\u0648\u0639\u062f \u062a\u0648\u0632\u064a\u0639 \u0643\u0648\u0628\u0648\u0646 \u0627\u0644\u062f\u0644\u062a\u0627 \u0644\u0644\u0633\u0643\u0631"
+        ],
+        "bear_signals": [],
+        "headlines": [
+          {
+            "lang": "ar",
+            "date": null,
+            "source": "Mubasher",
+            "title": "\u0623\u0631\u0628\u0627\u062d \u0627\u0644\u062f\u0644\u062a\u0627 \u0644\u0644\u0633\u0643\u0631 \u062a\u062a\u0631\u0627\u062c\u0639 52% \u062e\u0644\u0627\u0644 9 \u0623\u0634\u0647\u0631 \u0631\u063a\u0645 \u0627\u0631\u062a\u0641\u0627\u0639 \u0627\u0644\u0645\u0628\u064a\u0639\u0627\u062a",
+            "url": "https://www.mubasher.info/news/21583604/%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD-%D8%A7%D9%84%D8%AF%D9%84%D8%AA%D8%A7-%D9%84%D9%84%D8%B3%D9%83%D8%B1-%D8%AA%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-52-%D8%AE%D9%84%D8%A7%D9%84-9-%D8%A3%D8%B4%D9%87%D8%B1-%D8%B1%D8%BA%D9%85-%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA",
+            "score": 1.0,
+            "matches": [
+              "+\u0623\u0631\u0628\u0627\u062d",
+              "+\u0627\u0631\u062a\u0641\u0627\u0639"
+            ]
+          },
+          {
+            "lang": "ar",
+            "date": null,
+            "source": "Mubasher",
+            "title": "\u0627\u0644\u064a\u0648\u0645.. \u0646\u0647\u0627\u064a\u0629 \u0627\u0644\u062d\u0642 \u0641\u064a \u062a\u0648\u0632\u064a\u0639 \u0643\u0648\u0628\u0648\u0646 \u0627\u0644\u062f\u0644\u062a\u0627 \u0644\u0644\u0633\u0643\u0631",
+            "url": "https://www.mubasher.info/news/21582616/%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D9%82-%D9%81%D9%8A-%D8%AA%D9%88%D8%B2%D9%8A%D8%B9-%D9%83%D9%88%D8%A8%D9%88%D9%86-%D8%A7%D9%84%D8%AF%D9%84%D8%AA%D8%A7-%D9%84%D9%84%D8%B3%D9%83%D8%B1",
+            "score": 1.0,
+            "matches": [
+              "+\u062a\u0648\u0632\u064a\u0639",
+              "+\u0643\u0648\u0628\u0648\u0646"
+            ]
+          },
+          {
+            "lang": "ar",
+            "date": null,
+            "source": "Mubasher",
+            "title": "\u0627\u0644\u0628\u0648\u0631\u0635\u0629 \u062a\u0639\u0644\u0646 \u0646\u0647\u0627\u064a\u0629 \u062d\u0642 \u0648\u0645\u0648\u0639\u062f \u062a\u0648\u0632\u064a\u0639 \u0643\u0648\u0628\u0648\u0646 \u0627\u0644\u062f\u0644\u062a\u0627 \u0644\u0644\u0633\u0643\u0631",
+            "url": "https://www.mubasher.info/news/21579945/%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%AD%D9%82-%D9%88%D9%85%D9%88%D8%B9%D8%AF-%D8%AA%D9%88%D8%B2%D9%8A%D8%B9-%D9%83%D9%88%D8%A8%D9%88%D9%86-%D8%A7%D9%84%D8%AF%D9%84%D8%AA%D8%A7-%D9%84%D9%84%D8%B3%D9%83%D8%B1",
+            "score": 1.0,
+            "matches": [
+              "+\u062a\u0648\u0632\u064a\u0639",
+              "+\u0643\u0648\u0628\u0648\u0646"
+            ]
+          }
+        ],
+        "backend": {
+          "en": "lexicon",
+          "ar": "lexicon"
+        },
+        "method": "Backend per language: {'en': 'lexicon', 'ar': 'lexicon'}. Per-headline score in [-1, +1]. Aggregate is mean over non-zero headlines. Coverage = share of headlines with tonal content. Lexicon is directionally right; transformer (FinBERT EN / CAMeLBERT-DA AR) is headline-accurate at the cost of model load + inference.",
+        "disclaimer": "Tone reading only. Does not predict price. Combine with fundamentals + technicals before acting."
+      }
+    },
+    "MPCO": {
+      "headlines": [
+        {
+          "date": null,
+          "source": "Mubasher",
+          "title": "\u0627\u0644\u0645\u0646\u0635\u0648\u0631\u0629 \u0644\u0644\u062f\u0648\u0627\u062c\u0646 \u062a\u0639\u0644\u0646 \u062f\u0631\u0627\u0633\u0629 \u0627\u0644\u062c\u062f\u0648\u0649 \u0627\u0644\u062e\u0627\u0635\u0629 \u0628\u0632\u064a\u0627\u062f\u0629 \u0631\u0623\u0633\u0645\u0627\u0644 \u0627\u0644\u0634\u0631\u0643\u0629",
+          "url": "https://www.mubasher.info/news/21589226/%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9-%D9%84%D9%84%D8%AF%D9%88%D8%A7%D8%AC%D9%86-%D8%AA%D8%B9%D9%84%D9%86-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%88%D9%89-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%D8%A9-%D8%A8%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%B1%D8%A3%D8%B3%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9",
+          "summary": null,
+          "lang": "ar"
+        },
+        {
+          "date": null,
+          "source": "Mubasher",
+          "title": "8 \u062f\u064a\u0633\u0645\u0628\u0631.. \u0639\u0645\u0648\u0645\u064a\u0629 \u0627\u0644\u0645\u0646\u0635\u0648\u0631\u0629 \u0644\u0644\u062f\u0648\u0627\u062c\u0646 \u062a\u0646\u0627\u0642\u0634 \u0632\u064a\u0627\u062f\u0629 \u0631\u0623\u0633 \u0627\u0644\u0645\u0627\u0644 \u0627\u0644\u0645\u0635\u062f\u0631 \u0648\u0627\u0644\u0645\u0631\u062e\u0635",
+          "url": "https://www.mubasher.info/news/21587472/8-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D8%B9%D9%85%D9%88%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9-%D9%84%D9%84%D8%AF%D9%88%D8%A7%D8%AC%D9%86-%D8%AA%D9%86%D8%A7%D9%82%D8%B4-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%B1%D8%A3%D8%B3-%D8%A7%D9%84%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%B5%D8%AF%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%B1%D8%AE%D8%B5",
+          "summary": null,
+          "lang": "ar"
+        },
+        {
+          "date": null,
+          "source": "Mubasher",
+          "title": "\u0627\u0644\u0645\u0646\u0635\u0648\u0631\u0629 \u0644\u0644\u062f\u0648\u0627\u062c\u0646 \u062a\u062a\u062d\u0648\u0644 \u0644\u0644\u062e\u0633\u0627\u0631\u0629 \u062e\u0644\u0627\u0644 9 \u0623\u0634\u0647\u0631",
+          "url": "https://www.mubasher.info/news/21587177/%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9-%D9%84%D9%84%D8%AF%D9%88%D8%A7%D8%AC%D9%86-%D8%AA%D8%AA%D8%AD%D9%88%D9%84-%D9%84%D9%84%D8%AE%D8%B3%D8%A7%D8%B1%D8%A9-%D8%AE%D9%84%D8%A7%D9%84-9-%D8%A3%D8%B4%D9%87%D8%B1",
+          "summary": null,
+          "lang": "ar"
+        }
+      ],
+      "sentiment": {
+        "ticker": "MPCO",
+        "as_of": "2026-12-08T19:48:29.518134Z",
+        "lang_requested": "both",
+        "headline_count": 3,
+        "scored_count": 1,
+        "coverage_pct": 33.3,
+        "aggregate_score": 1.0,
+        "label": "bullish",
+        "bull_signals": [
+          "8 \u062f\u064a\u0633\u0645\u0628\u0631.. \u0639\u0645\u0648\u0645\u064a\u0629 \u0627\u0644\u0645\u0646\u0635\u0648\u0631\u0629 \u0644\u0644\u062f\u0648\u0627\u062c\u0646 \u062a\u0646\u0627\u0642\u0634 \u0632\u064a\u0627\u062f\u0629 \u0631\u0623\u0633 \u0627\u0644\u0645\u0627\u0644 \u0627\u0644\u0645\u0635\u062f\u0631 \u0648\u0627\u0644\u0645\u0631\u062e\u0635"
+        ],
+        "bear_signals": [],
+        "headlines": [
+          {
+            "lang": "ar",
+            "date": null,
+            "source": "Mubasher",
+            "title": "\u0627\u0644\u0645\u0646\u0635\u0648\u0631\u0629 \u0644\u0644\u062f\u0648\u0627\u062c\u0646 \u062a\u0639\u0644\u0646 \u062f\u0631\u0627\u0633\u0629 \u0627\u0644\u062c\u062f\u0648\u0649 \u0627\u0644\u062e\u0627\u0635\u0629 \u0628\u0632\u064a\u0627\u062f\u0629 \u0631\u0623\u0633\u0645\u0627\u0644 \u0627\u0644\u0634\u0631\u0643\u0629",
+            "url": "https://www.mubasher.info/news/21589226/%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9-%D9%84%D9%84%D8%AF%D9%88%D8%A7%D8%AC%D9%86-%D8%AA%D8%B9%D9%84%D9%86-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%88%D9%89-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%D8%A9-%D8%A8%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%B1%D8%A3%D8%B3%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9",
+            "score": 0.0,
+            "matches": []
+          },
+          {
+            "lang": "ar",
+            "date": null,
+            "source": "Mubasher",
+            "title": "8 \u062f\u064a\u0633\u0645\u0628\u0631.. \u0639\u0645\u0648\u0645\u064a\u0629 \u0627\u0644\u0645\u0646\u0635\u0648\u0631\u0629 \u0644\u0644\u062f\u0648\u0627\u062c\u0646 \u062a\u0646\u0627\u0642\u0634 \u0632\u064a\u0627\u062f\u0629 \u0631\u0623\u0633 \u0627\u0644\u0645\u0627\u0644 \u0627\u0644\u0645\u0635\u062f\u0631 \u0648\u0627\u0644\u0645\u0631\u062e\u0635",
+            "url": "https://www.mubasher.info/news/21587472/8-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D8%B9%D9%85%D9%88%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9-%D9%84%D9%84%D8%AF%D9%88%D8%A7%D8%AC%D9%86-%D8%AA%D9%86%D8%A7%D9%82%D8%B4-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%B1%D8%A3%D8%B3-%D8%A7%D9%84%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%B5%D8%AF%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%B1%D8%AE%D8%B5",
+            "score": 1.0,
+            "matches": [
+              "+\u0632\u064a\u0627\u062f\u0629"
+            ]
+          },
+          {
+            "lang": "ar",
+            "date": null,
+            "source": "Mubasher",
+            "title": "\u0627\u0644\u0645\u0646\u0635\u0648\u0631\u0629 \u0644\u0644\u062f\u0648\u0627\u062c\u0646 \u062a\u062a\u062d\u0648\u0644 \u0644\u0644\u062e\u0633\u0627\u0631\u0629 \u062e\u0644\u0627\u0644 9 \u0623\u0634\u0647\u0631",
+            "url": "https://www.mubasher.info/news/21587177/%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9-%D9%84%D9%84%D8%AF%D9%88%D8%A7%D8%AC%D9%86-%D8%AA%D8%AA%D8%AD%D9%88%D9%84-%D9%84%D9%84%D8%AE%D8%B3%D8%A7%D8%B1%D8%A9-%D8%AE%D9%84%D8%A7%D9%84-9-%D8%A3%D8%B4%D9%87%D8%B1",
+            "score": 0.0,
+            "matches": []
+          }
+        ],
+        "backend": {
+          "en": "lexicon",
+          "ar": "lexicon"
+        },
+        "method": "Backend per language: {'en': 'lexicon', 'ar': 'lexicon'}. Per-headline score in [-1, +1]. Aggregate is mean over non-zero headlines. Coverage = share of headlines with tonal content. Lexicon is directionally right; transformer (FinBERT EN / CAMeLBERT-DA AR) is headline-accurate at the cost of model load + inference.",
+        "disclaimer": "Tone reading only. Does not predict price. Combine with fundamentals + technicals before acting."
+      }
+    },
+    "SCTS": {
+      "headlines": [
+        {
+          "date": null,
+          "source": "Mubasher",
+          "title": "\u0639\u0645\u0648\u0645\u064a\u0629 \u0642\u0646\u0627\u0629 \u0627\u0644\u0633\u0648\u064a\u0633 \u0644\u062a\u0648\u0637\u064a\u0646 \u0627\u0644\u062a\u0643\u0646\u0648\u0644\u0648\u062c\u064a\u0627 \u062a\u0642\u0631 \u062a\u0648\u0632\u064a\u0639 \u0643\u0648\u0628\u0648\u0646 6.3 \u062c\u0646\u064a\u0647 \u0644\u0644\u0633\u0647\u0645",
+          "url": "https://www.mubasher.info/news/21590181/%D8%B9%D9%85%D9%88%D9%85%D9%8A%D8%A9-%D9%82%D9%86%D8%A7%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3-%D9%84%D8%AA%D9%88%D8%B7%D9%8A%D9%86-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%AA%D9%82%D8%B1-%D8%AA%D9%88%D8%B2%D9%8A%D8%B9-%D9%83%D9%88%D8%A8%D9%88%D9%86-6-3-%D8%AC%D9%86%D9%8A%D9%87-%D9%84%D9%84%D8%B3%D9%87%D9%85",
+          "summary": null,
+          "lang": "ar"
+        },
+        {
+          "date": null,
+          "source": "Mubasher",
+          "title": "\u0642\u0646\u0627\u0629 \u0627\u0644\u0633\u0648\u064a\u0633 \u0644\u062a\u0648\u0637\u064a\u0646 \u0627\u0644\u062a\u0643\u0646\u0648\u0644\u0648\u062c\u064a\u0627 \u062a\u0642\u062a\u0631\u062d \u062a\u0648\u0632\u064a\u0639 \u0643\u0648\u0628\u0648\u0646 \u0646\u0642\u062f\u064a",
+          "url": "https://www.mubasher.info/news/21585063/%D9%82%D9%86%D8%A7%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3-%D9%84%D8%AA%D9%88%D8%B7%D9%8A%D9%86-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%AA%D9%82%D8%AA%D8%B1%D8%AD-%D8%AA%D9%88%D8%B2%D9%8A%D8%B9-%D9%83%D9%88%D8%A8%D9%88%D9%86-%D9%86%D9%82%D8%AF%D9%8A",
+          "summary": null,
+          "lang": "ar"
+        },
+        {
+          "date": null,
+          "source": "Mubasher",
+          "title": "\u0623\u0631\u0628\u0627\u062d \"\u0642\u0646\u0627\u0629 \u0627\u0644\u0633\u0648\u064a\u0633 \u0644\u062a\u0648\u0637\u064a\u0646 \u0627\u0644\u062a\u0643\u0646\u0648\u0644\u0648\u062c\u064a\u0627\" \u062a\u0646\u0645\u0648 23% \u0625\u0644\u0649 2.24 \u0645\u0644\u064a\u0627\u0631 \u062c\u0646\u064a\u0647 \u0641\u064a \u0639\u0627\u0645",
+          "url": "https://www.mubasher.info/news/21585038/%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD-%D9%82%D9%86%D8%A7%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3-%D9%84%D8%AA%D9%88%D8%B7%D9%8A%D9%86-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%AA%D9%86%D9%85%D9%88-23-%D8%A5%D9%84%D9%89-2-24-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AC%D9%86%D9%8A%D9%87-%D9%81%D9%8A-%D8%B9%D8%A7%D9%85",
+          "summary": null,
+          "lang": "ar"
+        }
+      ],
+      "sentiment": {
+        "ticker": "SCTS",
+        "as_of": "2026-12-08T19:48:30.074186Z",
+        "lang_requested": "both",
+        "headline_count": 3,
+        "scored_count": 3,
+        "coverage_pct": 100.0,
+        "aggregate_score": 1.0,
+        "label": "bullish",
+        "bull_signals": [
+          "\u0639\u0645\u0648\u0645\u064a\u0629 \u0642\u0646\u0627\u0629 \u0627\u0644\u0633\u0648\u064a\u0633 \u0644\u062a\u0648\u0637\u064a\u0646 \u0627\u0644\u062a\u0643\u0646\u0648\u0644\u0648\u062c\u064a\u0627 \u062a\u0642\u0631 \u062a\u0648\u0632\u064a\u0639 \u0643\u0648\u0628\u0648\u0646 6.3 \u062c\u0646\u064a\u0647 \u0644\u0644\u0633\u0647\u0645",
+          "\u0642\u0646\u0627\u0629 \u0627\u0644\u0633\u0648\u064a\u0633 \u0644\u062a\u0648\u0637\u064a\u0646 \u0627\u0644\u062a\u0643\u0646\u0648\u0644\u0648\u062c\u064a\u0627 \u062a\u0642\u062a\u0631\u062d \u062a\u0648\u0632\u064a\u0639 \u0643\u0648\u0628\u0648\u0646 \u0646\u0642\u062f\u064a",
+          "\u0623\u0631\u0628\u0627\u062d \"\u0642\u0646\u0627\u0629 \u0627\u0644\u0633\u0648\u064a\u0633 \u0644\u062a\u0648\u0637\u064a\u0646 \u0627\u0644\u062a\u0643\u0646\u0648\u0644\u0648\u062c\u064a\u0627\" \u062a\u0646\u0645\u0648 23% \u0625\u0644\u0649 2.24 \u0645\u0644\u064a\u0627\u0631 \u062c\u0646\u064a\u0647 \u0641\u064a \u0639\u0627\u0645"
+        ],
+        "bear_signals": [],
+        "headlines": [
+          {
+            "lang": "ar",
+            "date": null,
+            "source": "Mubasher",
+            "title": "\u0639\u0645\u0648\u0645\u064a\u0629 \u0642\u0646\u0627\u0629 \u0627\u0644\u0633\u0648\u064a\u0633 \u0644\u062a\u0648\u0637\u064a\u0646 \u0627\u0644\u062a\u0643\u0646\u0648\u0644\u0648\u062c\u064a\u0627 \u062a\u0642\u0631 \u062a\u0648\u0632\u064a\u0639 \u0643\u0648\u0628\u0648\u0646 6.3 \u062c\u0646\u064a\u0647 \u0644\u0644\u0633\u0647\u0645",
+            "url": "https://www.mubasher.info/news/21590181/%D8%B9%D9%85%D9%88%D9%85%D9%8A%D8%A9-%D9%82%D9%86%D8%A7%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3-%D9%84%D8%AA%D9%88%D8%B7%D9%8A%D9%86-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%AA%D9%82%D8%B1-%D8%AA%D9%88%D8%B2%D9%8A%D8%B9-%D9%83%D9%88%D8%A8%D9%88%D9%86-6-3-%D8%AC%D9%86%D9%8A%D9%87-%D9%84%D9%84%D8%B3%D9%87%D9%85",
+            "score": 1.0,
+            "matches": [
+              "+\u062a\u0648\u0632\u064a\u0639",
+              "+\u0643\u0648\u0628\u0648\u0646"
+            ]
+          },
+          {
+            "lang": "ar",
+            "date": null,
+            "source": "Mubasher",
+            "title": "\u0642\u0646\u0627\u0629 \u0627\u0644\u0633\u0648\u064a\u0633 \u0644\u062a\u0648\u0637\u064a\u0646 \u0627\u0644\u062a\u0643\u0646\u0648\u0644\u0648\u062c\u064a\u0627 \u062a\u0642\u062a\u0631\u062d \u062a\u0648\u0632\u064a\u0639 \u0643\u0648\u0628\u0648\u0646 \u0646\u0642\u062f\u064a",
+            "url": "https://www.mubasher.info/news/21585063/%D9%82%D9%86%D8%A7%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3-%D9%84%D8%AA%D9%88%D8%B7%D9%8A%D9%86-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%AA%D9%82%D8%AA%D8%B1%D8%AD-%D8%AA%D9%88%D8%B2%D9%8A%D8%B9-%D9%83%D9%88%D8%A8%D9%88%D9%86-%D9%86%D9%82%D8%AF%D9%8A",
+            "score": 1.0,
+            "matches": [
+              "+\u062a\u0648\u0632\u064a\u0639",
+              "+\u0643\u0648\u0628\u0648\u0646"
+            ]
+          },
+          {
+            "lang": "ar",
+            "date": null,
+            "source": "Mubasher",
+            "title": "\u0623\u0631\u0628\u0627\u062d \"\u0642\u0646\u0627\u0629 \u0627\u0644\u0633\u0648\u064a\u0633 \u0644\u062a\u0648\u0637\u064a\u0646 \u0627\u0644\u062a\u0643\u0646\u0648\u0644\u0648\u062c\u064a\u0627\" \u062a\u0646\u0645\u0648 23% \u0625\u0644\u0649 2.24 \u0645\u0644\u064a\u0627\u0631 \u062c\u0646\u064a\u0647 \u0641\u064a \u0639\u0627\u0645",
+            "url": "https://www.mubasher.info/news/21585038/%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD-%D9%82%D9%86%D8%A7%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3-%D9%84%D8%AA%D9%88%D8%B7%D9%8A%D9%86-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%AA%D9%86%D9%85%D9%88-23-%D8%A5%D9%84%D9%89-2-24-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AC%D9%86%D9%8A%D9%87-%D9%81%D9%8A-%D8%B9%D8%A7%D9%85",
+            "score": 1.0,
+            "matches": [
+              "+\u0623\u0631\u0628\u0627\u062d"
+            ]
+          }
+        ],
+        "backend": {
+          "en": "lexicon",
+          "ar": "lexicon"
+        },
+        "method": "Backend per language: {'en': 'lexicon', 'ar': 'lexicon'}. Per-headline score in [-1, +1]. Aggregate is mean over non-zero headlines. Coverage = share of headlines with tonal content. Lexicon is directionally right; transformer (FinBERT EN / CAMeLBERT-DA AR) is headline-accurate at the cost of model load + inference.",
+        "disclaimer": "Tone reading only. Does not predict price. Combine with fundamentals + technicals before acting."
+      }
+    },
+    "TMGH": {
+      "headlines": [
+        {
+          "date": null,
+          "source": "Mubasher",
+          "title": "\u062e\u0637\u0629 \"\u0637\u0644\u0639\u062a \u0645\u0635\u0637\u0641\u0649\" \u062d\u062a\u0649 2031: \u0645\u0636\u0627\u0639\u0641\u0629 \u0627\u0644\u0625\u064a\u0631\u0627\u062f\u0627\u062a 3 \u0645\u0631\u0627\u062a \u0648\u0627\u0644\u0623\u0635\u0648\u0644 4 \u0623\u0636\u0639\u0627\u0641",
+          "url": "https://www.mubasher.info/news/21590896/%D8%AE%D8%B7%D8%A9-%D8%B7%D9%84%D8%B9%D8%AA-%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D8%AD%D8%AA%D9%89-2031-%D9%85%D8%B6%D8%A7%D8%B9%D9%81%D8%A9-%D8%A7%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D8%AF%D8%A7%D8%AA-3-%D9%85%D8%B1%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%A3%D8%B5%D9%88%D9%84-4-%D8%A3%D8%B6%D8%B9%D8%A7%D9%81",
+          "summary": null,
+          "lang": "ar"
+        },
+        {
+          "date": null,
+          "source": "Mubasher",
+          "title": "\u0628\u0634\u0631\u0627\u0643\u0629 \u0645\u0635\u0631 \u0627\u0644\u0633\u064a\u0627\u062f\u064a.. \"\u0637\u0644\u0639\u062a \u0645\u0635\u0637\u0641\u0649\" \u062a\u0636\u062e \u0645\u0644\u064a\u0627\u0631 \u062f\u0648\u0644\u0627\u0631 \u0644\u0625\u0646\u0634\u0627\u0621 3 \u0641\u0646\u0627\u062f\u0642 \u0628\u0645\u064a\u062f\u0627\u0646 \u0627\u0644\u062a\u062d\u0631\u064a\u0631",
+          "url": "https://www.mubasher.info/news/21590819/%D8%A8%D8%B4%D8%B1%D8%A7%D9%83%D8%A9-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AF%D9%8A-%D8%B7%D9%84%D8%B9%D8%AA-%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D8%AA%D8%B6%D8%AE-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%84%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-3-%D9%81%D9%86%D8%A7%D8%AF%D9%82-%D8%A8%D9%85%D9%8A%D8%AF%D8%A7%D9%86-%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1",
+          "summary": null,
+          "lang": "ar"
+        },
+        {
+          "date": null,
+          "source": "Mubasher",
+          "title": "\u0645\u0639 \u0642\u0641\u0632\u0629 \u0627\u0644\u0623\u0631\u0628\u0627\u062d.. \u0643\u064a\u0641 \u062a\u0641\u0627\u0639\u0644 \u0633\u0647\u0645 \u0637\u0644\u0639\u062a \u0645\u0635\u0637\u0641\u0649 \u0645\u0639 \u0625\u0639\u0644\u0627\u0646 \u0646\u062a\u0627\u0626\u062c \u0627\u0644\u0623\u0639\u0645\u0627\u0644\u061f",
+          "url": "https://www.mubasher.info/news/21587143/%D9%85%D8%B9-%D9%82%D9%81%D8%B2%D8%A9-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD-%D9%83%D9%8A%D9%81-%D8%AA%D9%81%D8%A7%D8%B9%D9%84-%D8%B3%D9%87%D9%85-%D8%B7%D9%84%D8%B9%D8%AA-%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D9%85%D8%B9-%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84",
+          "summary": null,
+          "lang": "ar"
+        }
+      ],
+      "sentiment": {
+        "ticker": "TMGH",
+        "as_of": "2026-12-08T19:48:30.585425Z",
+        "lang_requested": "both",
+        "headline_count": 3,
+        "scored_count": 1,
+        "coverage_pct": 33.3,
+        "aggregate_score": 1.0,
+        "label": "bullish",
+        "bull_signals": [
+          "\u0645\u0639 \u0642\u0641\u0632\u0629 \u0627\u0644\u0623\u0631\u0628\u0627\u062d.. \u0643\u064a\u0641 \u062a\u0641\u0627\u0639\u0644 \u0633\u0647\u0645 \u0637\u0644\u0639\u062a \u0645\u0635\u0637\u0641\u0649 \u0645\u0639 \u0625\u0639\u0644\u0627\u0646 \u0646\u062a\u0627\u0626\u062c \u0627\u0644\u0623\u0639\u0645\u0627\u0644\u061f"
+        ],
+        "bear_signals": [],
+        "headlines": [
+          {
+            "lang": "ar",
+            "date": null,
+            "source": "Mubasher",
+            "title": "\u062e\u0637\u0629 \"\u0637\u0644\u0639\u062a \u0645\u0635\u0637\u0641\u0649\" \u062d\u062a\u0649 2031: \u0645\u0636\u0627\u0639\u0641\u0629 \u0627\u0644\u0625\u064a\u0631\u0627\u062f\u0627\u062a 3 \u0645\u0631\u0627\u062a \u0648\u0627\u0644\u0623\u0635\u0648\u0644 4 \u0623\u0636\u0639\u0627\u0641",
+            "url": "https://www.mubasher.info/news/21590896/%D8%AE%D8%B7%D8%A9-%D8%B7%D9%84%D8%B9%D8%AA-%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D8%AD%D8%AA%D9%89-2031-%D9%85%D8%B6%D8%A7%D8%B9%D9%81%D8%A9-%D8%A7%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D8%AF%D8%A7%D8%AA-3-%D9%85%D8%B1%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%A3%D8%B5%D9%88%D9%84-4-%D8%A3%D8%B6%D8%B9%D8%A7%D9%81",
+            "score": 0.0,
+            "matches": []
+          },
+          {
+            "lang": "ar",
+            "date": null,
+            "source": "Mubasher",
+            "title": "\u0628\u0634\u0631\u0627\u0643\u0629 \u0645\u0635\u0631 \u0627\u0644\u0633\u064a\u0627\u062f\u064a.. \"\u0637\u0644\u0639\u062a \u0645\u0635\u0637\u0641\u0649\" \u062a\u0636\u062e \u0645\u0644\u064a\u0627\u0631 \u062f\u0648\u0644\u0627\u0631 \u0644\u0625\u0646\u0634\u0627\u0621 3 \u0641\u0646\u0627\u062f\u0642 \u0628\u0645\u064a\u062f\u0627\u0646 \u0627\u0644\u062a\u062d\u0631\u064a\u0631",
+            "url": "https://www.mubasher.info/news/21590819/%D8%A8%D8%B4%D8%B1%D8%A7%D9%83%D8%A9-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AF%D9%8A-%D8%B7%D9%84%D8%B9%D8%AA-%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D8%AA%D8%B6%D8%AE-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%84%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-3-%D9%81%D9%86%D8%A7%D8%AF%D9%82-%D8%A8%D9%85%D9%8A%D8%AF%D8%A7%D9%86-%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1",
+            "score": 0.0,
+            "matches": []
+          },
+          {
+            "lang": "ar",
+            "date": null,
+            "source": "Mubasher",
+            "title": "\u0645\u0639 \u0642\u0641\u0632\u0629 \u0627\u0644\u0623\u0631\u0628\u0627\u062d.. \u0643\u064a\u0641 \u062a\u0641\u0627\u0639\u0644 \u0633\u0647\u0645 \u0637\u0644\u0639\u062a \u0645\u0635\u0637\u0641\u0649 \u0645\u0639 \u0625\u0639\u0644\u0627\u0646 \u0646\u062a\u0627\u0626\u062c \u0627\u0644\u0623\u0639\u0645\u0627\u0644\u061f",
+            "url": "https://www.mubasher.info/news/21587143/%D9%85%D8%B9-%D9%82%D9%81%D8%B2%D8%A9-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD-%D9%83%D9%8A%D9%81-%D8%AA%D9%81%D8%A7%D8%B9%D9%84-%D8%B3%D9%87%D9%85-%D8%B7%D9%84%D8%B9%D8%AA-%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D9%85%D8%B9-%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84",
+            "score": 1.0,
+            "matches": [
+              "+\u0642\u0641\u0632\u0629"
+            ]
+          }
+        ],
+        "backend": {
+          "en": "lexicon",
+          "ar": "lexicon"
+        },
+        "method": "Backend per language: {'en': 'lexicon', 'ar': 'lexicon'}. Per-headline score in [-1, +1]. Aggregate is mean over non-zero headlines. Coverage = share of headlines with tonal content. Lexicon is directionally right; transformer (FinBERT EN / CAMeLBERT-DA AR) is headline-accurate at the cost of model load + inference.",
+        "disclaimer": "Tone reading only. Does not predict price. Combine with fundamentals + technicals before acting."
+      }
+    }
+  },
+  "market_news": {
+    "headlines": [
+      {
+        "date": null,
+        "source": "Daily News Egypt",
+        "title": "FRA eases conversion rules for real estate developers seeking fund status",
+        "url": "https://dailynewsegypt.com/2026/12/08/fra-eases-conversion-rules-for-real-estate-developers-seeking-fund-status/",
+        "summary": null,
+        "lang": "en",
+        "matched_tickers": [],
+        "matched_sectors": [
+          "Real Estate"
+        ],
+        "impact_level": "sector"
+      }
+    ],
+    "raw_headline_count": 23,
+    "filtered_headline_count": 1,
+    "filter_basis": "watchlist",
+    "filter_target_tickers": [
+      "MBEG",
+      "SUGR",
+      "MPCO",
+      "SCTS",
+      "TMGH"
+    ],
+    "sentiment": {
+      "label": "neutral",
+      "aggregate_score": 0.0,
+      "headline_count": 1,
+      "method": "lexicon scored over portfolio-filtered headlines"
+    },
+    "filter_method": "Direct ticker-name match wins. Sector keyword match falls back to 'sector' impact level. Macro headlines (CBE, EGP, rates) are not included by default \u2014 they affect everyone."
+  },
+  "trade_plan_params": {
+    "portfolio_nav_egp": 500000.0,
+    "risk_pct_per_trade": 1.0,
+    "atr_stop_multiple": 2.0,
+    "expected_hold_days": 5
+  },
+  "catalysts": [],
+  "portfolio": {
+    "error": "Portfolio CSV not found at /home/runner/egx_portfolio.csv.",
+    "hint": "Create a CSV with columns ticker,shares,cost_basis at /home/runner/egx_portfolio.csv, set $EGX_PORTFOLIO_CSV, or pass csv_path explicitly. Example row: CIRA,500,12.50"
+  },
+  "market_ytd_pct": 36.3360201685484,
+  "market_label": "Market YTD (13-name liquid basket EW): +36.34%"
+}

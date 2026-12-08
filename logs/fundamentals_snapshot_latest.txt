@@ -1,13 +1,13 @@
 Rescraping 249 names ...
 TradingView fill: profit_margin_pct+119, debt_to_equity+175, dividend_yield_pct+0
 {
-  "snapshot_date": "2026-12-07",
+  "snapshot_date": "2026-12-08",
   "appended": 1,
   "unchanged": 197,
   "skipped_empty": 55,
   "tickers_with_history": 243,
   "history_starts": "2026-08-15",
-  "history_rows": 13618
+  "history_rows": 13619
 }
 
 Appended 1 changed row(s) -> /home/runner/work/egx-mcp/egx-mcp/logs/fundamentals_history.jsonl
