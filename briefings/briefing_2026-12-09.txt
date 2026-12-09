@@ -1,0 +1,96 @@
+=== EGX PRE-MARKET BRIEFING — Wednesday 2026-12-09 23:54 ===
+
+--- MACRO ---
+  EGX 30:  51,037 pts (—)
+  USD/EGP: 53.96 (+0.20%)
+  Brent:   $88.26 (-0.44%)
+  Gold 24K: 6,710.07 EGP/g  |  21K: 5,871.31  |  18K: 5,032.55
+  Egyptian gold pound: 46,970 EGP (8 g of 21K — local dealer ≈ +5-15%)
+  Regime:  BEAR — Index falling or in 15%+ drawdown — quality and value defensible, fade momentum.
+
+--- MARKET STANCE: DEFENSIVE ---
+  Bear regime — cut gross exposure; T-bills compete hard. Buy-side picks need exceptional justification.
+  Recommended holding horizon: 21 sessions.
+
+--- TODAY'S W1 PICKS (satellite ideas — see stance above, eligible: 88) ---
+  1. MBEG   score=44.92  price=1.36  5d=+30.8% RSI=77  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-MBEG/
+  2. SUGR   score=19.9  price=63.31  5d=+9.7% RSI=64  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-SUGR/
+  3. MPCO   score=15.84  price=1.26  5d=+8.2% RSI=59  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-MPCO/
+  4. ICFC   score=12.39  price=29.47  5d=+5.9% RSI=63  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-ICFC/
+  5. TMGH   score=11.93  price=58.0  5d=+4.2% RSI=69  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-TMGH/
+
+--- TRADE PLANS ---
+  NAV 500,000 EGP | risk 1.0%/trade | hold up to 5d
+  MBEG: ENTRY 1.37 | STOP 0.59 | SCALE-OUT 2.13 (3258 sh) | TARGET 2.51 (3259 sh) | 6517 total (1.77% NAV) | R:R 1:1.5 | time stop 2026-12-16
+  SUGR: ENTRY 63.63 | STOP 59.25 | SCALE-OUT 67.37 (394 sh) | TARGET 69.4 (395 sh) | 789 total (9.99% NAV) | R:R 1:1.5 | time stop 2026-12-16
+  MPCO: ENTRY 1.27 | STOP 1.09 | SCALE-OUT 1.43 (14952 sh) | TARGET 1.51 (14952 sh) | 29904 total (7.54% NAV) | R:R 1:1.5 | time stop 2026-12-16
+  ICFC: ENTRY 29.62 | STOP 25.93 | SCALE-OUT 33.01 (705 sh) | TARGET 34.78 (706 sh) | 1411 total (8.32% NAV) | R:R 1:1.5 | time stop 2026-12-16
+  TMGH: ENTRY 58.29 | STOP 52.44 | SCALE-OUT 63.56 (431 sh) | TARGET 66.34 (431 sh) | 862 total (10.0% NAV) | R:R 1:1.5 | time stop 2026-12-16
+  EXIT RULES: at scale-out → sell half + stop to BE | at target → sell rest OR trail by 1×ATR on new highs
+              stop hit → exit | time stop applies only if scale-out never triggered
+
+--- ACTION RECOMMENDATIONS ---
+  5-day = W1 weekly trading rank. 1-month = Chairman synthesis (news-aware).
+  Actions are position-aware: held -> ADD/HOLD/TRIM/EXIT, unheld -> BUY/WATCH/SKIP.
+
+  MBEG   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: bullish
+  SUGR   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: bullish
+  MPCO   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: bullish
+  ICFC   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: bullish
+  TMGH   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: bullish
+
+  News-driven divergences (V8b vs Chairman, monthly horizon) — INFORMATIONAL:
+  Tracked for forward grading. Does NOT gate W1 trade plans.
+    MBEG: V8b says REDUCE but chairman says HOLD — Bull and bear cases are roughly balanced.
+    SUGR: V8b says REDUCE but chairman says HOLD — Bull and bear cases are roughly balanced.
+
+  Key: ADD/HOLD/TRIM/EXIT for held names, BUY/WATCH/SKIP for unheld.
+  Trade plan executes the 5-day BUY. If 1-month says SKIP/WATCH,
+  treat as short-horizon only — exit by the time stop, don't roll into a long hold.
+
+--- PER-PICK ANALYST READ ---
+  MBEG:
+    Technicals:    RSI 78 — overbought; MACD bullish (+0.195); MA50 > MA200 — golden-cross regime; Riding upper Bollinger — extended; ATR 0.38 (5.8% of px) — sizing input
+    Fundamentals:  P/E 13.6 — fair; P/B 1.53; ROE 11.0% — adequate; D/E 1.73 — highly levered
+    News tone:     bullish (+1.00, 3 hdl)
+      - "إم بي" للهندسة ترفع إيراداتها 71% وأرباح النشاط 67% خلال تسعة أشهر [Mubasher]
+      - إيرادات "إم بي للهندسة" تتجاوز 727 مليون جنيه في 9 أشهر والأرباح تصعد 13% [Mubasher]
+  SUGR:
+    Technicals:    RSI 65 — healthy uptrend; MACD bullish (+0.681); MA50 > MA200 — golden-cross regime; Riding upper Bollinger — extended; ATR 2.03 (3.7% of px) — sizing input
+    Fundamentals:  P/E 27.9 — premium; P/B 4.32; ROE 15.5% — adequate; Margin -8.8%; D/E 1.66 — highly levered
+    News tone:     bullish (+1.00, 3 hdl)
+      - أرباح الدلتا للسكر تتراجع 52% خلال 9 أشهر رغم ارتفاع المبيعات [Mubasher]
+      - اليوم.. نهاية الحق في توزيع كوبون الدلتا للسكر [Mubasher]
+  MPCO:
+    Technicals:    RSI 62 — healthy uptrend; MACD bullish (+0.027); MA50 > MA200 — golden-cross regime; ATR 0.08 (4.0% of px) — sizing input
+    Fundamentals:  P/E 7.4 — cheap; P/B 4.20; ROE 57.4% — strong; D/E 0.38
+    News tone:     bullish (+1.00, 3 hdl)
+      - المنصورة للدواجن تعلن دراسة الجدوى الخاصة بزيادة رأسمال الشركة [Mubasher]
+      - 8 ديسمبر.. عمومية المنصورة للدواجن تناقش زيادة رأس المال المصدر والمرخص [Mubasher]
+  ICFC:
+    Technicals:    RSI 63 — healthy uptrend; MACD bullish (+0.115); MA50 > MA200 — golden-cross regime; ATR 1.77 (6.0% of px) — sizing input
+    Fundamentals:  P/E 11.2 — fair; P/B 2.72; ROE 24.3% — strong; Margin 5.8%
+    News tone:     bullish (+1.00, 3 hdl)
+      - أرباح الدولية للأسمدة ترتفع 55.8% خلال 9 أشهر [Mubasher]
+      - الدولية للأسمدة: نشاطنا الرئيسي الاتجار في الأسمدة ولا نعتمد على الغاز [Mubasher]
+  TMGH:
+    Technicals:    RSI 69 — healthy uptrend; MACD bullish (+1.198); MA50 < MA200 — death-cross regime; Riding upper Bollinger — extended; ATR 2.78 (3.1% of px) — sizing input
+    Fundamentals:  P/E 7.2 — cheap; P/B 1.25; ROE 17.4% — adequate; Margin 21.1%; D/E 0.80; Yield 0.3%
+    News tone:     bullish (+1.00, 3 hdl)
+      - خطة "طلعت مصطفى" حتى 2031: مضاعفة الإيرادات 3 مرات والأصول 4 أضعاف [Mubasher]
+      - بشراكة مصر السيادي.. "طلعت مصطفى" تضخ مليار دولار لإنشاء 3 فنادق بميدان التحرير [Mubasher]
+
+--- MARKET NEWS — WATCHLIST IMPACT (flat portfolio) ---
+  No positions; filtering against W1 candidates: MBEG, SUGR, MPCO, ICFC, TMGH
+  Filtered: kept 3 of 23 headlines.
+  Tone: neutral (score +0.00)
+  [sector:Real Estate] مدينة مصر للإسكان تشتري 900 ألف سهم خزينة — Mubasher
+  [sector:Real Estate] مدينة مصر للإسكان تشتري 900 ألف سهم خزينة — Mubasher
+  [sector:Real Estate] مدينة مصر للإسكان تشتري 900 ألف سهم خزينة — Mubasher
+
+Disclaimer: Research only, not investment advice.
