@@ -94,11 +94,24 @@ class ReliabilityGateTests(unittest.TestCase):
         p = _binom_two_sided_p(1285, 2457)   # n that overflowed in CI
         self.assertTrue(0.0 < p < 0.05)
 
-    def test_learning_loop_refuses_parameter_change_when_gate_is_open(self) -> None:
-        with patch.object(learn.reliability, "status", return_value={"passed": False}):
+    def test_closed_gate_does_not_block_learning(self) -> None:
+        gate = {"passed": False, "failed_checks": ["directional_accuracy"]}
+        with patch.object(learn.reliability, "status", return_value=gate), \
+             patch.object(learn, "_load_v8b", return_value=[]):
             proposal = learn._build_proposal()
-        self.assertEqual(proposal["status"], "blocked_by_reliability")
-        self.assertEqual(proposal["recommendation"], "KEEP_CURRENT")
+        # Learning proceeds to its own sample check instead of stopping at the gate.
+        self.assertEqual(proposal["status"], "insufficient_evidence")
+        self.assertEqual(proposal["reliability_gate"], gate)
+
+    def test_pr_body_flags_a_closed_gate(self) -> None:
+        _, body = learn._pr_text({
+            "message": "m", "threshold_improves": False,
+            "weights_proposal": {"improves": False},
+            "graded_v8b_calls": 100, "in_sample": 60, "out_of_sample": 40,
+            "reliability_gate": {"passed": False, "failed_checks": ["positive_signed_edge"]},
+        })
+        self.assertIn("Reliability gate is still closed", body)
+        self.assertIn("positive_signed_edge", body)
 
 
 if __name__ == "__main__":

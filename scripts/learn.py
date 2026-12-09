@@ -13,7 +13,9 @@ silently. It:
 You review the proposal; only `--apply` writes the new threshold into
 model_params.json, where the decision layer picks it up. Guardrails: needs a
 minimum graded sample, only proposes if OOS-validated, keeps verdict
-thresholds monotone, and refuses to apply without your flag.
+thresholds monotone, and refuses to apply without your flag. The reliability
+gate does NOT block learning (it only keeps buy-side output research-only);
+its status is attached to every proposal and flagged in the PR body.
 
     python -m scripts.learn              # analyze + write proposal (no change)
     python -m scripts.learn --apply       # apply the current proposal (after review)
@@ -213,23 +215,14 @@ def _build_proposal() -> dict:
     cur_buy = current["verdict_thresholds"]["BUY"]
     n = len(rows)
 
+    # The gate governs buy-side OUTPUT (decision.py), not learning: learning is
+    # how an unreliable model becomes reliable, so blocking it here deadlocks.
+    # Its status rides along for the reviewer; merging the PR stays the approval.
     gate = reliability.status()
-    if not gate["passed"]:
-        return {
-            "status": "blocked_by_reliability",
-            "graded_v8b_calls": n,
-            "reliability_gate": gate,
-            "recommendation": "KEEP_CURRENT",
-            "message": (
-                "No learning proposal: the live decision-reliability gate is not passed. "
-                "Accumulate independent, directionally positive, calibrated 21-session "
-                "v8b evidence before changing model parameters."
-            ),
-        }
 
     if n < _MIN_SAMPLE:
         return {"status": "insufficient_evidence", "graded_v8b_calls": n,
-                "need": _MIN_SAMPLE,
+                "need": _MIN_SAMPLE, "reliability_gate": gate,
                 "message": (f"Only {n} graded decide() calls (need {_MIN_SAMPLE}). "
                             "Let the daily grading accumulate — no proposal made.")}
 
@@ -302,6 +295,7 @@ def _build_proposal() -> dict:
         "weights_proposal": weights_prop,
         "conviction_reliability": _conviction_reliability(rows),
         "subscore_signal": _subscore_signal(rows),
+        "reliability_gate": gate,
         "recommendation": "APPLY" if any_change else "KEEP_CURRENT",
         "proposed_params": proposed if any_change else None,
         "change_tag": _change_tag(thr_improves, cand, w_improves,
@@ -334,6 +328,14 @@ def _pr_text(p: dict) -> tuple[str, str]:
     title = "Learning loop: " + (" + ".join(bits) or "update") + " (OOS-validated)"
 
     lines = ["## Learning loop — OOS-validated model update", "", p["message"], ""]
+    gate = p.get("reliability_gate") or {}
+    if not gate.get("passed"):
+        lines += [
+            "> **Reliability gate is still closed** "
+            f"(failed: {', '.join(gate.get('failed_checks') or []) or 'unknown'}). "
+            "Buy-side output stays research-only whether or not this merges; "
+            "this update only changes how the model scores.", "",
+        ]
     if p["threshold_improves"]:
         oc, oa = p["oos_current"], p["oos_candidate"]
         lines += [
