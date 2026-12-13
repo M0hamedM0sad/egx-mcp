@@ -1,245 +1,245 @@
 {
-  "validated_at": 1796569928.9006748,
+  "validated_at": 1797195187.9910576,
   "count": 68,
   "validated": [
     {
       "ticker": "COMI",
       "yahoo_symbol": "COMI.CA",
-      "last_close": 126.0,
+      "last_close": 125.5,
       "bars_6mo": 124
     },
     {
       "ticker": "HDBK",
       "yahoo_symbol": "HDBK.CA",
-      "last_close": 103.02,
+      "last_close": 99.24,
       "bars_6mo": 124
     },
     {
       "ticker": "CIEB",
       "yahoo_symbol": "CIEB.CA",
-      "last_close": 23.92,
+      "last_close": 23.53,
       "bars_6mo": 124
     },
     {
       "ticker": "ADIB",
       "yahoo_symbol": "ADIB.CA",
-      "last_close": 47.6,
+      "last_close": 46.8,
       "bars_6mo": 124
     },
     {
       "ticker": "FAIT",
       "yahoo_symbol": "FAIT.CA",
-      "last_close": 47.6,
+      "last_close": 48.04,
       "bars_6mo": 124
     },
     {
       "ticker": "HRHO",
       "yahoo_symbol": "HRHO.CA",
-      "last_close": 26.7,
+      "last_close": 26.4,
       "bars_6mo": 124
     },
     {
       "ticker": "EFIH",
       "yahoo_symbol": "EFIH.CA",
-      "last_close": 24.0,
+      "last_close": 24.08,
       "bars_6mo": 124
     },
     {
       "ticker": "CIRA",
       "yahoo_symbol": "CIRA.CA",
-      "last_close": 38.55,
+      "last_close": 38.07,
       "bars_6mo": 124
     },
     {
       "ticker": "TMGH",
       "yahoo_symbol": "TMGH.CA",
-      "last_close": 87.5,
+      "last_close": 87.65,
       "bars_6mo": 124
     },
     {
       "ticker": "PHDC",
       "yahoo_symbol": "PHDC.CA",
-      "last_close": 11.14,
+      "last_close": 11.19,
       "bars_6mo": 124
     },
     {
       "ticker": "ORHD",
       "yahoo_symbol": "ORHD.CA",
-      "last_close": 11.06,
+      "last_close": 10.65,
       "bars_6mo": 124
     },
     {
       "ticker": "EMFD",
       "yahoo_symbol": "EMFD.CA",
-      "last_close": 12.8,
+      "last_close": 12.33,
       "bars_6mo": 124
     },
     {
       "ticker": "OCDI",
       "yahoo_symbol": "OCDI.CA",
-      "last_close": 25.81,
+      "last_close": 25.0,
       "bars_6mo": 124
     },
     {
       "ticker": "HELI",
       "yahoo_symbol": "HELI.CA",
-      "last_close": 6.48,
+      "last_close": 6.4,
       "bars_6mo": 124
     },
     {
       "ticker": "SWDY",
       "yahoo_symbol": "SWDY.CA",
-      "last_close": 115.96,
+      "last_close": 114.0,
       "bars_6mo": 124
     },
     {
       "ticker": "ORWE",
       "yahoo_symbol": "ORWE.CA",
-      "last_close": 23.93,
+      "last_close": 23.49,
       "bars_6mo": 124
     },
     {
       "ticker": "ABUK",
       "yahoo_symbol": "ABUK.CA",
-      "last_close": 69.02,
+      "last_close": 68.79,
       "bars_6mo": 124
     },
     {
       "ticker": "MFPC",
       "yahoo_symbol": "MFPC.CA",
-      "last_close": 38.55,
+      "last_close": 37.05,
       "bars_6mo": 124
     },
     {
       "ticker": "EFID",
       "yahoo_symbol": "EFID.CA",
-      "last_close": 21.0,
+      "last_close": 21.3,
       "bars_6mo": 124
     },
     {
       "ticker": "JUFO",
       "yahoo_symbol": "JUFO.CA",
-      "last_close": 22.09,
+      "last_close": 21.98,
       "bars_6mo": 124
     },
     {
       "ticker": "DOMT",
       "yahoo_symbol": "DOMT.CA",
-      "last_close": 24.29,
+      "last_close": 23.86,
       "bars_6mo": 124
     },
     {
       "ticker": "CCAP",
       "yahoo_symbol": "CCAP.CA",
-      "last_close": 5.66,
+      "last_close": 5.31,
       "bars_6mo": 124
     },
     {
       "ticker": "ETEL",
       "yahoo_symbol": "ETEL.CA",
-      "last_close": 130.72,
+      "last_close": 135.02,
       "bars_6mo": 124
     },
     {
       "ticker": "EAST",
       "yahoo_symbol": "EAST.CA",
-      "last_close": 33.77,
+      "last_close": 33.81,
       "bars_6mo": 124
     },
     {
       "ticker": "CLHO",
       "yahoo_symbol": "CLHO.CA",
-      "last_close": 14.29,
+      "last_close": 13.0,
       "bars_6mo": 124
     },
     {
       "ticker": "PHAR",
       "yahoo_symbol": "PHAR.CA",
-      "last_close": 101.12,
+      "last_close": 99.2,
       "bars_6mo": 124
     },
     {
       "ticker": "EGTS",
       "yahoo_symbol": "EGTS.CA",
-      "last_close": 13.02,
+      "last_close": 12.43,
       "bars_6mo": 124
     },
     {
       "ticker": "FWRY",
       "yahoo_symbol": "FWRY.CA",
-      "last_close": 17.9,
+      "last_close": 18.5,
       "bars_6mo": 124
     },
     {
       "ticker": "MTIE",
       "yahoo_symbol": "MTIE.CA",
-      "last_close": 6.63,
+      "last_close": 6.84,
       "bars_6mo": 124
     },
     {
       "ticker": "BTFH",
       "yahoo_symbol": "BTFH.CA",
-      "last_close": 2.16,
+      "last_close": 2.18,
       "bars_6mo": 124
     },
     {
       "ticker": "EGBE",
       "yahoo_symbol": "EGBE.CA",
-      "last_close": 0.493,
+      "last_close": 0.498,
       "bars_6mo": 124
     },
     {
       "ticker": "SAUD",
       "yahoo_symbol": "SAUD.CA",
-      "last_close": 21.9,
+      "last_close": 23.7,
       "bars_6mo": 124
     },
     {
       "ticker": "AMER",
       "yahoo_symbol": "AMER.CA",
-      "last_close": 4.13,
+      "last_close": 3.79,
       "bars_6mo": 124
     },
     {
       "ticker": "OBRI",
       "yahoo_symbol": "OBRI.CA",
-      "last_close": 22.96,
+      "last_close": 21.83,
       "bars_6mo": 124
     },
     {
       "ticker": "UEGC",
       "yahoo_symbol": "UEGC.CA",
-      "last_close": 1.45,
+      "last_close": 1.39,
       "bars_6mo": 124
     },
     {
       "ticker": "RREI",
       "yahoo_symbol": "RREI.CA",
-      "last_close": 2.65,
+      "last_close": 2.7,
       "bars_6mo": 124
     },
     {
       "ticker": "ROTO",
       "yahoo_symbol": "ROTO.CA",
-      "last_close": 31.66,
+      "last_close": 31.63,
       "bars_6mo": 124
     },
     {
       "ticker": "MASR",
       "yahoo_symbol": "MASR.CA",
-      "last_close": 6.54,
+      "last_close": 6.28,
       "bars_6mo": 124
     },
     {
       "ticker": "ZMID",
       "yahoo_symbol": "ZMID.CA",
-      "last_close": 6.81,
+      "last_close": 6.48,
       "bars_6mo": 124
     },
     {
       "ticker": "ARCC",
       "yahoo_symbol": "ARCC.CA",
-      "last_close": 67.09,
+      "last_close": 63.33,
       "bars_6mo": 124
     },
     {
@@ -251,37 +251,37 @@
     {
       "ticker": "SCEM",
       "yahoo_symbol": "SCEM.CA",
-      "last_close": 97.0,
+      "last_close": 93.0,
       "bars_6mo": 124
     },
     {
       "ticker": "MICH",
       "yahoo_symbol": "MICH.CA",
-      "last_close": 45.95,
+      "last_close": 44.0,
       "bars_6mo": 124
     },
     {
       "ticker": "IRON",
       "yahoo_symbol": "IRON.CA",
-      "last_close": 25.56,
+      "last_close": 24.25,
       "bars_6mo": 124
     },
     {
       "ticker": "CERA",
       "yahoo_symbol": "CERA.CA",
-      "last_close": 1.02,
+      "last_close": 0.99,
       "bars_6mo": 124
     },
     {
       "ticker": "LCSW",
       "yahoo_symbol": "LCSW.CA",
-      "last_close": 40.0,
+      "last_close": 37.6,
       "bars_6mo": 124
     },
     {
       "ticker": "OFH",
       "yahoo_symbol": "OFH.CA",
-      "last_close": 0.737,
+      "last_close": 0.731,
       "bars_6mo": 124
     },
     {
@@ -293,121 +293,121 @@
     {
       "ticker": "ELEC",
       "yahoo_symbol": "ELEC.CA",
-      "last_close": 1.59,
+      "last_close": 1.54,
       "bars_6mo": 124
     },
     {
       "ticker": "DSCW",
       "yahoo_symbol": "DSCW.CA",
-      "last_close": 1.45,
+      "last_close": 1.39,
       "bars_6mo": 124
     },
     {
       "ticker": "POUL",
       "yahoo_symbol": "POUL.CA",
-      "last_close": 6.92,
+      "last_close": 6.61,
       "bars_6mo": 124
     },
     {
       "ticker": "GBCO",
       "yahoo_symbol": "GBCO.CA",
-      "last_close": 21.91,
+      "last_close": 20.45,
       "bars_6mo": 124
     },
     {
       "ticker": "RAYA",
       "yahoo_symbol": "RAYA.CA",
-      "last_close": 6.6,
+      "last_close": 6.45,
       "bars_6mo": 124
     },
     {
       "ticker": "AMOC",
       "yahoo_symbol": "AMOC.CA",
-      "last_close": 11.79,
+      "last_close": 11.29,
       "bars_6mo": 124
     },
     {
       "ticker": "SKPC",
       "yahoo_symbol": "SKPC.CA",
-      "last_close": 14.77,
+      "last_close": 14.5,
       "bars_6mo": 124
     },
     {
       "ticker": "EFIC",
       "yahoo_symbol": "EFIC.CA",
-      "last_close": 157.44,
+      "last_close": 152.1,
       "bars_6mo": 124
     },
     {
       "ticker": "OLFI",
       "yahoo_symbol": "OLFI.CA",
-      "last_close": 20.0,
+      "last_close": 19.49,
       "bars_6mo": 124
     },
     {
       "ticker": "ASCM",
       "yahoo_symbol": "ASCM.CA",
-      "last_close": 56.3,
+      "last_close": 53.44,
       "bars_6mo": 124
     },
     {
       "ticker": "MOIL",
       "yahoo_symbol": "MOIL.CA",
-      "last_close": 0.68,
+      "last_close": 0.67,
       "bars_6mo": 124
     },
     {
       "ticker": "SUGR",
       "yahoo_symbol": "SUGR.CA",
-      "last_close": 50.8,
+      "last_close": 55.33,
       "bars_6mo": 124
     },
     {
       "ticker": "EGCH",
       "yahoo_symbol": "EGCH.CA",
-      "last_close": 10.37,
+      "last_close": 9.81,
       "bars_6mo": 124
     },
     {
       "ticker": "BIOC",
       "yahoo_symbol": "BIOC.CA",
-      "last_close": 367.03,
+      "last_close": 337.82,
       "bars_6mo": 124
     },
     {
       "ticker": "ACGC",
       "yahoo_symbol": "ACGC.CA",
-      "last_close": 13.54,
+      "last_close": 13.69,
       "bars_6mo": 124
     },
     {
       "ticker": "ALCN",
       "yahoo_symbol": "ALCN.CA",
-      "last_close": 31.56,
+      "last_close": 30.58,
       "bars_6mo": 124
     },
     {
       "ticker": "CSAG",
       "yahoo_symbol": "CSAG.CA",
-      "last_close": 35.68,
+      "last_close": 37.5,
       "bars_6mo": 124
     },
     {
       "ticker": "BINV",
       "yahoo_symbol": "BINV.CA",
-      "last_close": 52.74,
+      "last_close": 52.01,
       "bars_6mo": 124
     },
     {
       "ticker": "ETRS",
       "yahoo_symbol": "ETRS.CA",
-      "last_close": 11.0,
+      "last_close": 11.61,
       "bars_6mo": 124
     },
     {
       "ticker": "EXPA",
       "yahoo_symbol": "EXPA.CA",
-      "last_close": 13.85,
+      "last_close": 13.39,
       "bars_6mo": 124
     }
   ],
