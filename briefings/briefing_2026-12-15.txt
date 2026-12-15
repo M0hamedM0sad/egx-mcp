@@ -1,0 +1,95 @@
+=== EGX PRE-MARKET BRIEFING — Tuesday 2026-12-15 04:59 ===
+
+--- MACRO ---
+  EGX 30:  50,021 pts (—)
+  USD/EGP: 54.17 (—)
+  Brent:   $84.70 (+0.88%)
+  Gold 24K: 6,471.46 EGP/g  |  21K: 5,662.53  |  18K: 4,853.59
+  Egyptian gold pound: 45,300 EGP (8 g of 21K — local dealer ≈ +5-15%)
+  Regime:  BEAR — Index falling or in 15%+ drawdown — quality and value defensible, fade momentum.
+
+--- MARKET STANCE: DEFENSIVE ---
+  Bear regime — cut gross exposure; T-bills compete hard. Buy-side picks need exceptional justification.
+  Recommended holding horizon: 21 sessions.
+
+--- TODAY'S W1 PICKS (satellite ideas — see stance above, eligible: 85) ---
+  1. MBEG   score=24.48  price=1.36  5d=+15.9% RSI=77  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-MBEG/
+  2. GIHD   score=17.21  price=23.02  5d=+8.6% RSI=64  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-GIHD/
+  3. MPCO   score=15.38  price=1.26  5d=+6.2% RSI=82  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-MPCO/
+  4. ETRS   score=15.24  price=4.15  5d=+6.1% RSI=67  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-ETRS/
+  5. CSAG   score=13.31  price=19.05  5d=+5.8% RSI=58  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-CSAG/
+
+--- TRADE PLANS ---
+  NAV 500,000 EGP | risk 1.0%/trade | hold up to 5d
+  MBEG: ENTRY 1.37 | STOP 0.55 | SCALE-OUT 2.17 (3075 sh) | TARGET 2.58 (3076 sh) | 6151 total (1.67% NAV) | R:R 1:1.5 | time stop 2026-12-22
+  GIHD: ENTRY 23.14 | STOP 17.64 | SCALE-OUT 28.4 (465 sh) | TARGET 31.08 (465 sh) | 930 total (4.28% NAV) | R:R 1:1.5 | time stop 2026-12-22
+  MPCO: ENTRY 1.27 | STOP 1.09 | SCALE-OUT 1.43 (14351 sh) | TARGET 1.52 (14351 sh) | 28702 total (7.23% NAV) | R:R 1:1.5 | time stop 2026-12-22
+  ETRS: ENTRY 4.17 | STOP 3.43 | SCALE-OUT 4.87 (3492 sh) | TARGET 5.22 (3493 sh) | 6985 total (5.8% NAV) | R:R 1:1.5 | time stop 2026-12-22
+  CSAG: ENTRY 19.15 | STOP 16.22 | SCALE-OUT 21.88 (882 sh) | TARGET 23.3 (882 sh) | 1764 total (6.72% NAV) | R:R 1:1.5 | time stop 2026-12-22
+  EXIT RULES: at scale-out → sell half + stop to BE | at target → sell rest OR trail by 1×ATR on new highs
+              stop hit → exit | time stop applies only if scale-out never triggered
+
+--- ACTION RECOMMENDATIONS ---
+  5-day = W1 weekly trading rank. 1-month = Chairman synthesis (news-aware).
+  Actions are position-aware: held -> ADD/HOLD/TRIM/EXIT, unheld -> BUY/WATCH/SKIP.
+
+  MBEG   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: bullish
+  GIHD   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: bullish
+  MPCO   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: bullish
+  ETRS   FRESH  5d: BUY (5d)    1mo: BUY    (ACCUMULATE)  tone: bullish
+  CSAG   FRESH  5d: BUY (5d)    1mo: BUY    (ACCUMULATE)  tone: bullish
+
+  News-driven divergences (V8b vs Chairman, monthly horizon) — INFORMATIONAL:
+  Tracked for forward grading. Does NOT gate W1 trade plans.
+    MBEG: V8b says REDUCE but chairman says HOLD — Bull and bear cases are roughly balanced.
+    ETRS: V8b says HOLD but chairman says ACCUMULATE — Bull case modestly stronger; build position gradually.
+    CSAG: V8b says HOLD but chairman says ACCUMULATE — Bull case modestly stronger; build position gradually.
+
+  Key: ADD/HOLD/TRIM/EXIT for held names, BUY/WATCH/SKIP for unheld.
+  Trade plan executes the 5-day BUY. If 1-month says SKIP/WATCH,
+  treat as short-horizon only — exit by the time stop, don't roll into a long hold.
+
+--- PER-PICK ANALYST READ ---
+  MBEG:
+    Technicals:    RSI 79 — overbought; MACD bullish (+0.170); MA50 > MA200 — golden-cross regime; ATR 0.41 (6.4% of px) — sizing input
+    Fundamentals:  P/E 13.6 — fair; P/B 1.53; ROE 11.0% — adequate; D/E 1.73 — highly levered
+    News tone:     bullish (+1.00, 3 hdl)
+      - "إم بي" للهندسة ترفع إيراداتها 71% وأرباح النشاط 67% خلال تسعة أشهر [Mubasher]
+      - إيرادات "إم بي للهندسة" تتجاوز 727 مليون جنيه في 9 أشهر والأرباح تصعد 13% [Mubasher]
+  GIHD:
+    Technicals:    RSI 64 — healthy uptrend; MACD bullish (+0.653); MA50 > MA200 — golden-cross regime; ATR 2.69 (5.1% of px) — sizing input
+    Fundamentals:  P/E 5.6 — cheap; P/B 2.41; ROE 43.1% — strong; D/E 0.00
+    News tone:     neutral (+0.00, 3 hdl)
+      - مساهم يخفض حصته في الغربية الإسلامية للتنمية العمرانية إلى 3.55% [Mubasher]
+      - مساهم يخفض حصته في أسهم رأسمال "الغربية الإسلامية" إلى 2.35% [Mubasher]
+  MPCO:
+    Technicals:    RSI 85 — overbought; MACD bullish (+0.034); MA50 > MA200 — golden-cross regime; ATR 0.09 (3.9% of px) — sizing input
+    Fundamentals:  P/E 7.4 — cheap; P/B 4.20; ROE 57.4% — strong; D/E 0.38
+    News tone:     bullish (+1.00, 3 hdl)
+      - المنصورة للدواجن تعلن دراسة الجدوى الخاصة بزيادة رأسمال الشركة [Mubasher]
+      - 8 ديسمبر.. عمومية المنصورة للدواجن تناقش زيادة رأس المال المصدر والمرخص [Mubasher]
+  ETRS:
+    Technicals:    RSI 67 — healthy uptrend; MACD bullish (+0.048); MA50 > MA200 — golden-cross regime; Riding upper Bollinger — extended; ATR 0.36 (3.1% of px) — sizing input
+    Fundamentals:  P/E 3.3 — cheap; P/B 0.78; ROE 23.4% — strong; D/E 0.09; Yield 3.3%
+    News tone:     bullish (+1.00, 3 hdl)
+      - أرباح "إيجيترانس" تقفز 60% خلال 9 أشهر [Mubasher]
+      - ​"إيجيترانس" ترجئ عمومية الشطب الاختياري لحين صدور مستجدات عرض الشراء [Mubasher]
+  CSAG:
+    Technicals:    RSI 42 — soft / mean-revert zone; MACD bearish (-0.095); MA50 > MA200 — golden-cross regime; ATR 1.42 (3.9% of px) — sizing input
+    Fundamentals:  P/E 1.6 — cheap; P/B 3.68; ROE 223.4% — strong; D/E 0.00; Yield 8.9%
+    News tone:     bullish (+1.00, 3 hdl)
+      - اليوم.. نهاية الحق في توزيع كوبون القناة للتوكيلات الملاحية [Mubasher]
+      - أرباح القناة للتوكيلات الملاحية ترتفع 394% خلال الربع الأول [Mubasher]
+
+--- MARKET NEWS — WATCHLIST IMPACT (flat portfolio) ---
+  No positions; filtering against W1 candidates: MBEG, GIHD, MPCO, ETRS, CSAG
+  Filtered: kept 0 of 23 headlines.
+  Tone: neutral (score +0.00)
+  (no relevant headlines today)
+
+Disclaimer: Research only, not investment advice.
