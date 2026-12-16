@@ -1,36 +1,36 @@
-=== EGX PRE-MARKET BRIEFING — Wednesday 2026-12-16 04:43 ===
+=== EGX PRE-MARKET BRIEFING — Wednesday 2026-12-16 19:40 ===
 
 --- MACRO ---
-  EGX 30:  49,503 pts (—)
-  USD/EGP: 54.19 (—)
-  Brent:   $82.16 (-3.28%)
-  Gold 24K: 6,439.53 EGP/g  |  21K: 5,634.59  |  18K: 4,829.64
-  Egyptian gold pound: 45,077 EGP (8 g of 21K — local dealer ≈ +5-15%)
+  EGX 30:  49,413 pts (—)
+  USD/EGP: 54.15 (-0.07%)
+  Brent:   $84.49 (+2.55%)
+  Gold 24K: 6,340.24 EGP/g  |  21K: 5,547.71  |  18K: 4,755.18
+  Egyptian gold pound: 44,382 EGP (8 g of 21K — local dealer ≈ +5-15%)
   Regime:  BEAR — Index falling or in 15%+ drawdown — quality and value defensible, fade momentum.
 
 --- MARKET STANCE: DEFENSIVE ---
   Bear regime — cut gross exposure; T-bills compete hard. Buy-side picks need exceptional justification.
   Recommended holding horizon: 21 sessions.
 
---- TODAY'S W1 PICKS (satellite ideas — see stance above, eligible: 119) ---
-  1. AMPI   score=18.51  price=2.53  5d=+10.0% RSI=87  trend=^
+--- TODAY'S W1 PICKS (satellite ideas — see stance above, eligible: 96) ---
+  1. AMPI   score=24.89  price=2.65  5d=+15.2% RSI=88  trend=^
      chart: https://www.tradingview.com/symbols/EGX-AMPI/
-  2. AIFI   score=11.77  price=2.7  5d=+3.9% RSI=76  trend=^
+  2. AIFI   score=16.63  price=2.84  5d=+8.8% RSI=84  trend=^
      chart: https://www.tradingview.com/symbols/EGX-AIFI/
-  3. GIHD   score=10.51  price=50.05  5d=+3.1% RSI=56  trend=^
+  3. GIHD   score=16.53  price=52.4  5d=+10.7% RSI=62  trend=^
      chart: https://www.tradingview.com/symbols/EGX-GIHD/
-  4. MPCO   score=10.24  price=2.22  5d=+4.7% RSI=83  trend=^
-     chart: https://www.tradingview.com/symbols/EGX-MPCO/
-  5. SAUD   score=8.44  price=23.29  5d=+3.2% RSI=60  trend=^
-     chart: https://www.tradingview.com/symbols/EGX-SAUD/
+  4. ARAB   score=5.87  price=0.269  5d=+3.1% RSI=59  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-ARAB/
+  5. FAITA  score=4.49  price=1.02  5d=+1.0% RSI=72  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-FAITA/
 
 --- TRADE PLANS ---
   NAV 500,000 EGP | risk 1.0%/trade | hold up to 5d
   AMPI: trade plan error - Too Many Requests. Rate limited. Try after a while.
   AIFI: trade plan error - Too Many Requests. Rate limited. Try after a while.
   GIHD: trade plan error - Too Many Requests. Rate limited. Try after a while.
-  MPCO: trade plan error - Too Many Requests. Rate limited. Try after a while.
-  SAUD: trade plan error - Too Many Requests. Rate limited. Try after a while.
+  ARAB: trade plan error - Too Many Requests. Rate limited. Try after a while.
+  FAITA: trade plan error - Too Many Requests. Rate limited. Try after a while.
   EXIT RULES: at scale-out → sell half + stop to BE | at target → sell rest OR trail by 1×ATR on new highs
               stop hit → exit | time stop applies only if scale-out never triggered
 
@@ -39,14 +39,14 @@
   Actions are position-aware: held -> ADD/HOLD/TRIM/EXIT, unheld -> BUY/WATCH/SKIP.
 
   AMPI   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: neutral
-  AIFI   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: bullish
+  AIFI   FRESH  5d: BUY (5d)    1mo: BUY    (ACCUMULATE)  tone: bullish
   GIHD   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: bullish
-  MPCO   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: bullish
-  SAUD   FRESH  5d: BUY (5d)    1mo: BUY    (ACCUMULATE)  tone: bullish
+  ARAB   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: neutral
+  FAITA  FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: neutral
 
   News-driven divergences (V8b vs Chairman, monthly horizon) — INFORMATIONAL:
   Tracked for forward grading. Does NOT gate W1 trade plans.
-    SAUD: V8b says ABSTAIN but chairman says ACCUMULATE — Bull case modestly stronger; build position gradually.
+    AIFI: V8b says HOLD but chairman says ACCUMULATE — Bull case modestly stronger; build position gradually.
 
   Key: ADD/HOLD/TRIM/EXIT for held names, BUY/WATCH/SKIP for unheld.
   Trade plan executes the 5-day BUY. If 1-month says SKIP/WATCH,
@@ -71,23 +71,22 @@
     News tone:     neutral (+0.00, 3 hdl)
       - مساهم يخفض حصته في الغربية الإسلامية للتنمية العمرانية إلى 3.55% [Mubasher]
       - مساهم يخفض حصته في أسهم رأسمال "الغربية الإسلامية" إلى 2.35% [Mubasher]
-  MPCO:
+  ARAB:
     Technicals:    unavailable (Too Many Requests. Rate limited. Try after a while.)
-    Fundamentals:  P/E 11.5 — fair; P/B 2.85; ROE 57.4% — strong; D/E 0.38
-    News tone:     bullish (+1.00, 3 hdl)
-      - المنصورة للدواجن تعلن دراسة الجدوى الخاصة بزيادة رأسمال الشركة [Mubasher]
-      - 8 ديسمبر.. عمومية المنصورة للدواجن تناقش زيادة رأس المال المصدر والمرخص [Mubasher]
-  SAUD:
+    Fundamentals:  P/E 6.2 — cheap; P/B 1.05; ROE 14.3% — adequate
+    News tone:     mildly_bullish (+0.33, 3 hdl)
+      - أرباح المطورون العرب ترتفع 60.51% خلال النصف الأول رغم تراجع الإيرادات [Mubasher]
+      - "المطورون العرب" توقّع عقد أرض المرحلة الأولى لمشروع بورتو البحر الميت في الأردن [Mubasher]
+  FAITA:
     Technicals:    unavailable (Too Many Requests. Rate limited. Try after a while.)
-    Fundamentals:  P/E 4.2 — cheap; P/B 1.24; ROE 29.6% — strong; Margin 38.6%; D/E 0.29; Yield 5.2%
-    News tone:     bullish (+1.00, 4 hdl)
-      - Egyptian private lender CIB leads $185,500 syndicated loan for Alexandria coastal protecti [IntelliNews]
-      - أرباح بنك البركة مصر تستقر عند 2.95 مليار جنيه خلال 9 أشهر [Mubasher]
+    Fundamentals:  P/E 2.1 — cheap; P/B 0.26; ROE 11.9% — adequate; D/E 0.30; Yield 4.0%
+    News tone:     neutral (+0.00, 0 hdl)
 
 --- MARKET NEWS — WATCHLIST IMPACT (flat portfolio) ---
-  No positions; filtering against W1 candidates: AMPI, AIFI, GIHD, MPCO, SAUD
-  Filtered: kept 0 of 23 headlines.
+  No positions; filtering against W1 candidates: AMPI, AIFI, GIHD, ARAB, FAITA
+  Filtered: kept 2 of 23 headlines.
   Tone: neutral (score +0.00)
-  (no relevant headlines today)
+  [ARAB] Qatar’s Sahtna plans c. EGP 1 bn pharmaceutical plant in Borg El Arab — Enterprise
+  [ARAB] Arab Bridge Maritime to launch Nefertiti vessel with capacity for 110 trucks, 250 passengers — Daily News Egypt
 
 Disclaimer: Research only, not investment advice.
