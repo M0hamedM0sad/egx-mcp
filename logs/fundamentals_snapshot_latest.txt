@@ -1,14 +1,14 @@
 Rescraping 249 names ...
-TradingView fill: profit_margin_pct+119, debt_to_equity+178, dividend_yield_pct+0
+TradingView fill: profit_margin_pct+119, debt_to_equity+182, dividend_yield_pct+0
 {
-  "snapshot_date": "2026-12-15",
-  "appended": 0,
-  "unchanged": 200,
-  "skipped_empty": 53,
+  "snapshot_date": "2026-12-16",
+  "appended": 12,
+  "unchanged": 192,
+  "skipped_empty": 49,
   "tickers_with_history": 243,
   "history_starts": "2026-08-15",
-  "history_rows": 13633
+  "history_rows": 13645
 }
 
-No fundamentals changed since the last snapshot.
+Appended 12 changed row(s) -> /home/runner/work/egx-mcp/egx-mcp/logs/fundamentals_history.jsonl
 Point-in-time fundamentals available from 2026-08-15 onward; panel rows before that date stay flagged as look-ahead-contaminated.
