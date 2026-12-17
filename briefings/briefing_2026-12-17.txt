@@ -1,0 +1,87 @@
+=== EGX PRE-MARKET BRIEFING — Thursday 2026-12-17 15:53 ===
+
+--- MACRO ---
+  EGX 30:  48,920 pts (—)
+  USD/EGP: 54.0 (-0.28%)
+  Brent:   $86.85 (+0.52%)
+  Gold 24K: 6,420.59 EGP/g  |  21K: 5,618.02  |  18K: 4,815.45
+  Egyptian gold pound: 44,944 EGP (8 g of 21K — local dealer ≈ +5-15%)
+  Regime:  BEAR — Index falling or in 15%+ drawdown — quality and value defensible, fade momentum.
+
+--- MARKET STANCE: DEFENSIVE ---
+  Bear regime — cut gross exposure; T-bills compete hard. Buy-side picks need exceptional justification.
+  Recommended holding horizon: 21 sessions.
+
+--- TODAY'S W1 PICKS (satellite ideas — see stance above, eligible: 85) ---
+  1. AMPI   score=30.39  price=2.67  5d=+18.1% RSI=87  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-AMPI/
+  2. AIFI   score=10.64  price=2.7  5d=+3.5% RSI=65  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-AIFI/
+  3. GIHD   score=9.13  price=50.7  5d=+3.0% RSI=59  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-GIHD/
+  4. ZEOT   score=7.08  price=12.9  5d=+3.0% RSI=52  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-ZEOT/
+  5. FAITA  score=4.49  price=1.02  5d=+1.0% RSI=72  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-FAITA/
+
+--- TRADE PLANS ---
+  NAV 500,000 EGP | risk 1.0%/trade | hold up to 5d
+  AMPI: trade plan error - Too Many Requests. Rate limited. Try after a while.
+  AIFI: trade plan error - Too Many Requests. Rate limited. Try after a while.
+  GIHD: trade plan error - Too Many Requests. Rate limited. Try after a while.
+  ZEOT: trade plan error - Too Many Requests. Rate limited. Try after a while.
+  FAITA: trade plan error - Too Many Requests. Rate limited. Try after a while.
+  EXIT RULES: at scale-out → sell half + stop to BE | at target → sell rest OR trail by 1×ATR on new highs
+              stop hit → exit | time stop applies only if scale-out never triggered
+
+--- ACTION RECOMMENDATIONS ---
+  5-day = W1 weekly trading rank. 1-month = Chairman synthesis (news-aware).
+  Actions are position-aware: held -> ADD/HOLD/TRIM/EXIT, unheld -> BUY/WATCH/SKIP.
+
+  AMPI   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: neutral
+  AIFI   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: bullish
+  GIHD   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: bullish
+  ZEOT   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: bullish
+  FAITA  FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: neutral
+
+  Key: ADD/HOLD/TRIM/EXIT for held names, BUY/WATCH/SKIP for unheld.
+  Trade plan executes the 5-day BUY. If 1-month says SKIP/WATCH,
+  treat as short-horizon only — exit by the time stop, don't roll into a long hold.
+
+--- PER-PICK ANALYST READ ---
+  AMPI:
+    Technicals:    unavailable (Too Many Requests. Rate limited. Try after a while.)
+    Fundamentals:  P/E 5.7 — cheap; P/B 1.69; ROE 29.4% — strong
+    News tone:     neutral (+0.00, 3 hdl)
+      - ​"نوفيدا للاستثمار" تقلص خسائرها إلى 3.88 مليون جنيه خلال 9 أشهر [Mubasher]
+      - بورصة مصر تقر تعديل غرض نوفيدا للاستثمار والتكنولوجيا [Mubasher]
+  AIFI:
+    Technicals:    unavailable (Too Many Requests. Rate limited. Try after a while.)
+    Fundamentals:  P/E 2.6 — cheap; P/B 1.11; ROE 37.1% — strong
+    News tone:     neutral (+0.00, 3 hdl)
+      - شركة تبيع أسهم من رأسمال "أطلس للاستثمار" بـ37.3 مليون جنيه [Mubasher]
+      - أطلس للاستثمار توضح أين أنفقت 50 مليون جنيه؟ [Mubasher]
+  GIHD:
+    Technicals:    unavailable (Too Many Requests. Rate limited. Try after a while.)
+    Fundamentals:  P/E 5.6 — cheap; P/B 2.41; ROE 43.1% — strong; D/E 0.00
+    News tone:     neutral (+0.00, 3 hdl)
+      - مساهم يخفض حصته في الغربية الإسلامية للتنمية العمرانية إلى 3.55% [Mubasher]
+      - مساهم يخفض حصته في أسهم رأسمال "الغربية الإسلامية" إلى 2.35% [Mubasher]
+  ZEOT:
+    Technicals:    unavailable (Too Many Requests. Rate limited. Try after a while.)
+    Fundamentals:  P/E 2.7 — cheap; P/B 1.54; ROE 57.1% — strong
+    News tone:     bullish (+1.00, 3 hdl)
+      - تراجع أرباح "الزيوت المستخلصة" 28% خلال الربع الأول بسبب تكاليف الإنتاج [Mubasher]
+      - مجلس إدارة "الزيوت المستخلصة" يقترح توزيعات نقدية للمساهمين [Mubasher]
+  FAITA:
+    Technicals:    unavailable (Too Many Requests. Rate limited. Try after a while.)
+    Fundamentals:  ROE 11.9% — adequate; D/E 0.30; Yield 4.0%
+    News tone:     neutral (+0.00, 0 hdl)
+
+--- MARKET NEWS — WATCHLIST IMPACT (flat portfolio) ---
+  No positions; filtering against W1 candidates: AMPI, AIFI, GIHD, ZEOT, FAITA
+  Filtered: kept 0 of 23 headlines.
+  Tone: neutral (score +0.00)
+  (no relevant headlines today)
+
+Disclaimer: Research only, not investment advice.
