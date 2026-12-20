@@ -10,15 +10,15 @@ $ARVA.CA: possibly delisted; no timezone found
 $POCO.CA: possibly delisted; no timezone found
 $HDST.CA: possibly delisted; no timezone found
 $GEOS.CA: possibly delisted; no timezone found
-$EGS72XL1C014.CA: possibly delisted; no price data found  (1d 2025-01-01 -> 2026-12-13)
+$EGS72XL1C014.CA: possibly delisted; no price data found  (1d 2025-01-01 -> 2026-12-20)
 $FCMD.CA: possibly delisted; no timezone found
 $UTOP.CA: possibly delisted; no timezone found
 $GGRN.CA: possibly delisted; no timezone found
 $APPC.CA: possibly delisted; no timezone found
-$EGS385S1C012.CA: possibly delisted; no price data found  (1d 2025-01-01 -> 2026-12-13)
+$EGS385S1C012.CA: possibly delisted; no price data found  (1d 2025-01-01 -> 2026-12-20)
 $GPIM.CA: possibly delisted; no timezone found
 $EEP.CA: possibly delisted; no timezone found
-$EGS370O1C013.CA: possibly delisted; no price data found  (1d 2025-01-01 -> 2026-12-13)
+$EGS370O1C013.CA: possibly delisted; no price data found  (1d 2025-01-01 -> 2026-12-20)
 $DGTZ.CA: possibly delisted; no timezone found
 $ACTF.CA: possibly delisted; no timezone found
 $TORA.CA: possibly delisted; no timezone found
@@ -37,6 +37,7 @@ $KNGC.CA: possibly delisted; no timezone found
 $TWSA.CA: possibly delisted; no timezone found
 $HBCO.CA: possibly delisted; no timezone found
 $VALU.CA: possibly delisted; no timezone found
+$GTWL.CA: possibly delisted; no timezone found
 $SINA.CA: possibly delisted; no timezone found
 $QNBE.CA: possibly delisted; no timezone found
 $EFAC.CA: possibly delisted; no timezone found
@@ -46,55 +47,61 @@ $UBEE.CA: possibly delisted; no timezone found
 $GTHE.CA: possibly delisted; no timezone found
 $GTEX.CA: possibly delisted; no timezone found
 $ACAP.CA: possibly delisted; no timezone found
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
 
 ================================================================================
 OUT-OF-SAMPLE WALK-FORWARD
-  Training cutoff: 2026-12-03 (Thu)   — model sees only data ≤ this date
-  Test window:     2026-12-03+1 → 2026-12-10  (last week's 5 EGX sessions)
+  Training cutoff: 2026-12-10 (Thu)   — model sees only data ≤ this date
+  Test window:     2026-12-10+1 → 2026-12-17  (last week's 5 EGX sessions)
 ================================================================================
 
 Loading price history for validated EGX universe...
 Universe size: 249  (quality set ROE>=10%: 175)
 
-Model would have picked these top 5 on 2026-12-03:
+Model would have picked these top 5 on 2026-12-10:
 
 Rank Tic    Score   Forecast    Actual    P(>2%)   In 90% CI
 ------------------------------------------------------------------------
-1    ASCM   40.2      -1.22%     -5.08%  33%      ✓
-2    AMER   28.9      -2.63%     -8.23%  34%      ✓
-3    SCTS   26.5      -2.18%     -3.27%  29%      ✓
-4    TMGH   20.4      -0.92%     +0.17%  26%      ✓
-5    MOED   19.1      -3.04%     -3.32%  27%      ✓
+1    MBEG   26.5      -0.89%    -10.08%  42%      ✓
+2    SUGR   19.0      -0.61%     -7.37%  35%      ✓
+3    MPCO   16.0      -1.69%     -1.36%  33%      ✓
+4    GIHD   15.7      -2.49%     -2.66%  35%      ✓
+5    SAUD   14.9      +0.32%     -1.31%  38%      ✓
 
 ========================================================================
-AGGREGATE RESULTS — week of 2026-12-03 → 2026-12-10
+AGGREGATE RESULTS — week of 2026-12-10 → 2026-12-17
 ========================================================================
-  Top-5 portfolio return:    -3.95%
-  EGX synthetic basket (n=200):  -1.38%
+  Top-5 portfolio return:    -4.56%
+  EGX synthetic basket (n=199):  -4.90%
   EGP T-bill weekly:           +0.444%
-  Active vs basket:            -2.57 pp
-  Active vs T-bills:           -4.39 pp
+  Active vs basket:            +0.35 pp
+  Active vs T-bills:           -5.00 pp
 
-  Picks that beat basket: 1 / 5
-  Picks with positive return: 1 / 5
+  Picks that beat basket: 3 / 5
+  Picks with positive return: 0 / 5
 
-  Bootstrap MC across 200 names:
-    Mean absolute error: 2.80pp (predicted vs actual)
-    Mean error (bias):   +0.11pp
-    Actual within 90% CI: 95% of names
+  Bootstrap MC across 199 names:
+    Mean absolute error: 4.23pp (predicted vs actual)
+    Mean error (bias):   -3.36pp
+    Actual within 90% CI: 94% of names
     (Calibrated would be 80%; below = overconfident, above = underconfident)
 
-Model would have AVOIDED these bottom 5 on 2026-12-03:
+Model would have AVOIDED these bottom 5 on 2026-12-10:
 
 Rank   Tic    Score   Forecast    Actual    
 --------------------------------------------------
-64     EXPA   -9.8      -1.45%     -3.32%
-65     ABUK   -14.0     -2.79%     -0.33%
-66     LUTS   -20.6     -3.31%     -3.38%
-67     FIRE   -26.5     -1.29%     -1.90%
-68     GTWL   -106.3    -6.97%    +18.31%
+77     ARCC   -13.5     -1.48%     -6.46%
+78     ADCI   -15.1     -1.68%     -4.82%
+79     AMER   -15.5     -2.71%     -9.76%
+80     SCFM   -16.3     -2.56%     -8.29%
+81     CLHO   -19.0     -2.03%     -6.15%
 
-  Bottom-5 actual return: +1.88%
-  Long top / short bottom spread: -5.82 pp
+  Bottom-5 actual return: -7.10%
+  Long top / short bottom spread: +2.54 pp
 
 Appended result to /home/runner/work/egx-mcp/egx-mcp/logs/oos_weekly_log.jsonl
