@@ -1,0 +1,91 @@
+=== EGX PRE-MARKET BRIEFING — Sunday 2026-12-20 14:58 ===
+
+--- MACRO ---
+  EGX 30:  50,305 pts (—)
+  USD/EGP: 54.09 (-0.02%)
+  Brent:   $87.80 (+0.40%)
+  Gold 24K: 6,395.99 EGP/g  |  21K: 5,596.49  |  18K: 4,796.99
+  Egyptian gold pound: 44,772 EGP (8 g of 21K — local dealer ≈ +5-15%)
+  Regime:  BEAR — Index falling or in 15%+ drawdown — quality and value defensible, fade momentum.
+
+--- MARKET STANCE: DEFENSIVE ---
+  Bear regime — cut gross exposure; T-bills compete hard. Buy-side picks need exceptional justification.
+  Recommended holding horizon: 21 sessions.
+
+--- TODAY'S W1 PICKS (satellite ideas — see stance above, eligible: 78) ---
+  1. AMPI   score=29.98  price=2.72  5d=+18.3% RSI=88  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-AMPI/
+  2. ARAB   score=13.69  price=0.279  5d=+6.1% RSI=54  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-ARAB/
+  3. ETEL   score=12.87  price=143.0  5d=+5.9% RSI=59  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-ETEL/
+  4. CCAP   score=3.6  price=5.55  5d=+4.5% RSI=49  trend=v
+     chart: https://www.tradingview.com/symbols/EGX-CCAP/
+  5. FAITA  score=3.0  price=1.02  5d=+0.0% RSI=72  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-FAITA/
+
+--- TRADE PLANS ---
+  NAV 500,000 EGP | risk 1.0%/trade | hold up to 5d
+  AMPI: trade plan error - Too Many Requests. Rate limited. Try after a while.
+  ARAB: trade plan error - Too Many Requests. Rate limited. Try after a while.
+  ETEL: trade plan error - Too Many Requests. Rate limited. Try after a while.
+  CCAP: trade plan error - Too Many Requests. Rate limited. Try after a while.
+  FAITA: trade plan error - Too Many Requests. Rate limited. Try after a while.
+  EXIT RULES: at scale-out → sell half + stop to BE | at target → sell rest OR trail by 1×ATR on new highs
+              stop hit → exit | time stop applies only if scale-out never triggered
+
+--- ACTION RECOMMENDATIONS ---
+  5-day = W1 weekly trading rank. 1-month = Chairman synthesis (news-aware).
+  Actions are position-aware: held -> ADD/HOLD/TRIM/EXIT, unheld -> BUY/WATCH/SKIP.
+
+  AMPI   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: neutral
+  ARAB   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: bullish
+  ETEL   FRESH  5d: BUY (5d)    1mo: BUY    (ACCUMULATE)  tone: bullish
+  CCAP   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: bullish
+  FAITA  FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: neutral
+
+  News-driven divergences (V8b vs Chairman, monthly horizon) — INFORMATIONAL:
+  Tracked for forward grading. Does NOT gate W1 trade plans.
+    ETEL: V8b says ABSTAIN but chairman says ACCUMULATE — Bull case modestly stronger; build position gradually.
+
+  Key: ADD/HOLD/TRIM/EXIT for held names, BUY/WATCH/SKIP for unheld.
+  Trade plan executes the 5-day BUY. If 1-month says SKIP/WATCH,
+  treat as short-horizon only — exit by the time stop, don't roll into a long hold.
+
+--- PER-PICK ANALYST READ ---
+  AMPI:
+    Technicals:    unavailable (Too Many Requests. Rate limited. Try after a while.)
+    Fundamentals:  P/E 13.5 — fair; P/B 3.98; ROE 29.4% — strong
+    News tone:     neutral (+0.00, 3 hdl)
+      - ​"نوفيدا للاستثمار" تقلص خسائرها إلى 3.88 مليون جنيه خلال 9 أشهر [Mubasher]
+      - بورصة مصر تقر تعديل غرض نوفيدا للاستثمار والتكنولوجيا [Mubasher]
+  ARAB:
+    Technicals:    unavailable (Too Many Requests. Rate limited. Try after a while.)
+    Fundamentals:  P/E 6.2 — cheap; P/B 1.05; ROE 14.3% — adequate
+    News tone:     bullish (+0.67, 3 hdl)
+      - ​"المطورون العرب" تنفق 712 مليون جنيه من حصيلة زيادة رأس المال [Mubasher]
+      - أرباح المطورون العرب ترتفع 60.51% خلال النصف الأول رغم تراجع الإيرادات [Mubasher]
+  ETEL:
+    Technicals:    unavailable (Too Many Requests. Rate limited. Try after a while.)
+    Fundamentals:  P/E 11.7 — fair; P/B 2.66; ROE 22.8% — strong; Margin 21.0%; D/E 1.18; Yield 1.6%
+    News tone:     bullish (+1.00, 4 hdl)
+      - Telecom Egypt SAE (CAI:ETEL) (Q3 2026) Earnings Call Highlights: Revenue Jumps 23% as Data [GuruFocus.com]
+      - المصرية للاتصالات تعين نائبين للرئيس التنفيذي وتعتمد مراقب حسابات جديداً [Mubasher]
+  CCAP:
+    Technicals:    unavailable (Too Many Requests. Rate limited. Try after a while.)
+    Fundamentals:  P/E 4.4 — cheap; P/B 0.53; ROE 12.1% — adequate
+    News tone:     neutral (+0.00, 3 hdl)
+      - القلعة: Orient Investment Properties تقر رد 58.9 مليون دولار للشركة [Mubasher]
+      - البورصة تقر قيد 773.54 مليون حق اكتتاب لزيادة رأسمال القلعة للاستثمارات المالية [Mubasher]
+  FAITA:
+    Technicals:    unavailable (Too Many Requests. Rate limited. Try after a while.)
+    Fundamentals:  P/E 2.1 — cheap; P/B 0.26; ROE 11.9% — adequate; D/E 0.30; Yield 4.0%
+    News tone:     neutral (+0.00, 0 hdl)
+
+--- MARKET NEWS — WATCHLIST IMPACT (flat portfolio) ---
+  No positions; filtering against W1 candidates: AMPI, ARAB, ETEL, CCAP, FAITA
+  Filtered: kept 0 of 23 headlines.
+  Tone: neutral (score +0.00)
+  (no relevant headlines today)
+
+Disclaimer: Research only, not investment advice.
