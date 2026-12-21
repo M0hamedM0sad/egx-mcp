@@ -1,0 +1,93 @@
+=== EGX PRE-MARKET BRIEFING — Monday 2026-12-21 18:26 ===
+
+--- MACRO ---
+  EGX 30:  50,351 pts (—)
+  USD/EGP: 53.87 (-0.41%)
+  Brent:   $87.96 (-0.50%)
+  Gold 24K: 6,313.69 EGP/g  |  21K: 5,524.48  |  18K: 4,735.27
+  Egyptian gold pound: 44,196 EGP (8 g of 21K — local dealer ≈ +5-15%)
+  Regime:  BEAR — Index falling or in 15%+ drawdown — quality and value defensible, fade momentum.
+
+--- MARKET STANCE: DEFENSIVE ---
+  Bear regime — cut gross exposure; T-bills compete hard. Buy-side picks need exceptional justification.
+  Recommended holding horizon: 21 sessions.
+
+--- TODAY'S W1 PICKS (satellite ideas — see stance above, eligible: 85) ---
+  1. AMPI   score=26.32  price=2.78  5d=+15.3% RSI=90  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-AMPI/
+  2. INFI   score=12.04  price=144.1  5d=+7.0% RSI=58  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-INFI/
+  3. ARAB   score=9.74  price=0.279  5d=+4.5% RSI=44  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-ARAB/
+  4. PRMH   score=8.18  price=2.02  5d=+4.1% RSI=47  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-PRMH/
+  5. UEFM   score=6.17  price=461.28  5d=+3.3% RSI=57  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-UEFM/
+
+--- TRADE PLANS ---
+  NAV 500,000 EGP | risk 1.0%/trade | hold up to 5d
+  AMPI: trade plan error - Too Many Requests. Rate limited. Try after a while.
+  INFI: trade plan error - Too Many Requests. Rate limited. Try after a while.
+  ARAB: trade plan error - Too Many Requests. Rate limited. Try after a while.
+  PRMH: trade plan error - Too Many Requests. Rate limited. Try after a while.
+  UEFM: trade plan error - Too Many Requests. Rate limited. Try after a while.
+  EXIT RULES: at scale-out → sell half + stop to BE | at target → sell rest OR trail by 1×ATR on new highs
+              stop hit → exit | time stop applies only if scale-out never triggered
+
+--- ACTION RECOMMENDATIONS ---
+  5-day = W1 weekly trading rank. 1-month = Chairman synthesis (news-aware).
+  Actions are position-aware: held -> ADD/HOLD/TRIM/EXIT, unheld -> BUY/WATCH/SKIP.
+
+  AMPI   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: neutral
+  INFI   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: bullish
+  ARAB   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: bullish
+  PRMH   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: bullish
+  UEFM   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: bullish
+
+  News-driven divergences (V8b vs Chairman, monthly horizon) — INFORMATIONAL:
+  Tracked for forward grading. Does NOT gate W1 trade plans.
+    PRMH: V8b says REDUCE but chairman says HOLD — Bull and bear cases are roughly balanced.
+
+  Key: ADD/HOLD/TRIM/EXIT for held names, BUY/WATCH/SKIP for unheld.
+  Trade plan executes the 5-day BUY. If 1-month says SKIP/WATCH,
+  treat as short-horizon only — exit by the time stop, don't roll into a long hold.
+
+--- PER-PICK ANALYST READ ---
+  AMPI:
+    Technicals:    unavailable (Too Many Requests. Rate limited. Try after a while.)
+    Fundamentals:  P/E 13.5 — fair; P/B 3.98; ROE 29.4% — strong
+    News tone:     neutral (+0.00, 3 hdl)
+      - ​"نوفيدا للاستثمار" تقلص خسائرها إلى 3.88 مليون جنيه خلال 9 أشهر [Mubasher]
+      - بورصة مصر تقر تعديل غرض نوفيدا للاستثمار والتكنولوجيا [Mubasher]
+  INFI:
+    Technicals:    unavailable (Too Many Requests. Rate limited. Try after a while.)
+    Fundamentals:  P/E 17.3 — premium; P/B 5.16; ROE 28.2% — strong; Margin 17.1%; D/E 0.04; Yield 1.1%
+    News tone:     bullish (+1.00, 3 hdl)
+      - بورصة مصر تعلن نهاية حق وموعد توزيع كوبون ​"فوديكو" [Mubasher]
+      - ​"فوديكو": تأييد حكم لصالح الشركة ببراءة ذمتها من مطالبة مالية [Mubasher]
+  ARAB:
+    Technicals:    unavailable (Too Many Requests. Rate limited. Try after a while.)
+    Fundamentals:  P/E 6.2 — cheap; P/B 1.05; ROE 14.3% — adequate
+    News tone:     bullish (+0.67, 3 hdl)
+      - ​"المطورون العرب" تنفق 712 مليون جنيه من حصيلة زيادة رأس المال [Mubasher]
+      - أرباح المطورون العرب ترتفع 60.51% خلال النصف الأول رغم تراجع الإيرادات [Mubasher]
+  PRMH:
+    Technicals:    unavailable (Too Many Requests. Rate limited. Try after a while.)
+    Fundamentals:  P/E 6.3 — cheap; P/B 1.46; ROE 17.1% — adequate; D/E 0.23
+    News tone:     bullish (+1.00, 3 hdl)
+      - أرباح "برايم القابضة" تهبط خلال 9 أشهر رغم نمو الإيرادات 11% [Mubasher]
+      - "برايم" تكلف العضو المنتدب بدراسة ملاحظات الرقابة المالية بشأن زيادة رأس المال [Mubasher]
+  UEFM:
+    Technicals:    unavailable (Too Many Requests. Rate limited. Try after a while.)
+    Fundamentals:  P/E 16.0 — premium; P/B 4.18; ROE 50.9% — strong; D/E 0.00; Yield 4.2%
+    News tone:     bullish (+1.00, 3 hdl)
+      - أرباح "مطاحن مصر العليا" المجمعة تنمو 18% في الربع الأول [Mubasher]
+      - البورصة تعلن نهاية حق وموعد توزيع كوبون مطاحن مصر العليا [Mubasher]
+
+--- MARKET NEWS — WATCHLIST IMPACT (flat portfolio) ---
+  No positions; filtering against W1 candidates: AMPI, INFI, ARAB, PRMH, UEFM
+  Filtered: kept 0 of 23 headlines.
+  Tone: neutral (score +0.00)
+  (no relevant headlines today)
+
+Disclaimer: Research only, not investment advice.
