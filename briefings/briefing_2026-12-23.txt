@@ -1,0 +1,96 @@
+=== EGX PRE-MARKET BRIEFING — Wednesday 2026-12-23 16:30 ===
+
+--- MACRO ---
+  EGX 30:  50,806 pts (—)
+  USD/EGP: 53.83 (+0.11%)
+  Brent:   $88.53 (-2.35%)
+  Gold 24K: 6,221.78 EGP/g  |  21K: 5,444.05  |  18K: 4,666.33
+  Egyptian gold pound: 43,552 EGP (8 g of 21K — local dealer ≈ +5-15%)
+  Regime:  SIDEWAYS — Range-bound — slight bias to mean-reversion and value.
+
+--- MARKET STANCE: SELECTIVE ---
+  Range-bound — no broad tailwind. Only high-conviction names, tight stops, 21-session holds.
+  Recommended holding horizon: 21 sessions.
+
+--- TODAY'S W1 PICKS (satellite ideas — see stance above, eligible: 77) ---
+  1. COSG   score=28.05  price=0.211  5d=+22.1% RSI=67  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-COSG/
+  2. KABO   score=19.1  price=2.41  5d=+13.3% RSI=53  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-KABO/
+  3. ETEL   score=16.09  price=32.77  5d=+6.8% RSI=73  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-ETEL/
+  4. SUGR   score=15.71  price=63.31  5d=+8.8% RSI=72  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-SUGR/
+  5. EGTS   score=13.99  price=6.05  5d=+9.1% RSI=42  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-EGTS/
+
+--- TRADE PLANS ---
+  NAV 500,000 EGP | risk 1.0%/trade | hold up to 5d
+  COSG: ENTRY 0.21 | STOP 0.09 | SCALE-OUT 0.33 (20358 sh) | TARGET 0.4 (20358 sh) | 40716 total (1.72% NAV) | R:R 1:1.5 | time stop 2026-12-30
+  KABO: ENTRY 2.42 | STOP 1.74 | SCALE-OUT 3.08 (3739 sh) | TARGET 3.41 (3739 sh) | 7478 total (3.6% NAV) | R:R 1:1.5 | time stop 2026-12-30
+  ETEL: ENTRY 32.93 | STOP 25.36 | SCALE-OUT 40.18 (337 sh) | TARGET 43.89 (337 sh) | 674 total (4.42% NAV) | R:R 1:1.5 | time stop 2026-12-30
+  SUGR: ENTRY 63.63 | STOP 58.31 | SCALE-OUT 68.31 (394 sh) | TARGET 70.81 (395 sh) | 789 total (9.99% NAV) | R:R 1:1.5 | time stop 2026-12-30
+  EGTS: ENTRY 6.08 | STOP 4.64 | SCALE-OUT 7.46 (1773 sh) | TARGET 8.16 (1773 sh) | 3546 total (4.29% NAV) | R:R 1:1.5 | time stop 2026-12-30
+  EXIT RULES: at scale-out → sell half + stop to BE | at target → sell rest OR trail by 1×ATR on new highs
+              stop hit → exit | time stop applies only if scale-out never triggered
+
+--- ACTION RECOMMENDATIONS ---
+  5-day = W1 weekly trading rank. 1-month = Chairman synthesis (news-aware).
+  Actions are position-aware: held -> ADD/HOLD/TRIM/EXIT, unheld -> BUY/WATCH/SKIP.
+
+  COSG   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: neutral
+  KABO   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: bullish
+  ETEL   FRESH  5d: BUY (5d)    1mo: BUY    (ACCUMULATE)  tone: bullish
+  SUGR   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: bullish
+  EGTS   FRESH  5d: BUY (5d)    1mo: SKIP   (AVOID)  tone: mildly_bullish
+
+  News-driven divergences (V8b vs Chairman, monthly horizon) — INFORMATIONAL:
+  Tracked for forward grading. Does NOT gate W1 trade plans.
+    COSG: V8b says REDUCE but chairman says HOLD — Bull and bear cases are roughly balanced.
+    ETEL: V8b says ABSTAIN but chairman says ACCUMULATE — Bull case modestly stronger; build position gradually.
+    SUGR: V8b says REDUCE but chairman says HOLD — Bull and bear cases are roughly balanced.
+    EGTS: V8b says REDUCE but chairman says AVOID — Bear case dominates on monthly view — informational only. Does not override W1 short-horizon entries
+
+  Key: ADD/HOLD/TRIM/EXIT for held names, BUY/WATCH/SKIP for unheld.
+  Trade plan executes the 5-day BUY. If 1-month says SKIP/WATCH,
+  treat as short-horizon only — exit by the time stop, don't roll into a long hold.
+
+--- PER-PICK ANALYST READ ---
+  COSG:
+    Technicals:    RSI 67 — healthy uptrend; MACD bullish (+0.018); MA50 < MA200 — death-cross regime; Riding upper Bollinger — extended; ATR 0.06 (4.0% of px) — sizing input
+    Fundamentals:  P/E 5.3 — cheap; P/B 1.32; ROE 23.2% — strong; D/E 0.48
+    News tone:     neutral (+0.00, 3 hdl)
+      - مساهم يرفع حصته في القاهرة للزيوت والصابون إلى 3.61% [Mubasher]
+      - خسائر "القاهرة للزيوت والصابون" تهبط 70% خلال 9 أشهر [Mubasher]
+  KABO:
+    Technicals:    RSI 53 — healthy uptrend; MACD bullish (+0.044); MA50 > MA200 — golden-cross regime; ATR 0.33 (4.2% of px) — sizing input
+    Fundamentals:  P/E 7.1 — cheap; P/B 2.01; ROE 28.4% — strong
+    News tone:     bullish (+1.00, 3 hdl)
+      - ​"كابو" توضح أسباب قفزة أرباحها 341% في 9 أشهر [Mubasher]
+      - مجلس إدارة "كابو" يوافق مبدئياً على تأسيس شركة في الإمارات [Mubasher]
+  ETEL:
+    Technicals:    RSI 73 — overbought; MACD bullish (+1.301); MA50 > MA200 — golden-cross regime; Riding upper Bollinger — extended; ATR 3.71 (2.5% of px) — sizing input
+    Fundamentals:  P/E 3.9 — cheap; P/B 0.89; ROE 22.8% — strong; Margin 21.0%; D/E 1.18; Yield 1.6%
+    News tone:     bullish (+1.00, 4 hdl)
+      - Telecom Egypt SAE (CAI:ETEL) (Q3 2026) Earnings Call Highlights: Revenue Jumps 23% as Data [GuruFocus.com]
+      - المصرية للاتصالات تعين نائبين للرئيس التنفيذي وتعتمد مراقب حسابات جديداً [Mubasher]
+  SUGR:
+    Technicals:    RSI 72 — overbought; MACD bullish (+0.202); MA50 > MA200 — golden-cross regime; Riding upper Bollinger — extended; ATR 2.50 (4.4% of px) — sizing input
+    Fundamentals:  P/E 27.9 — premium; P/B 4.32; ROE 15.5% — adequate; Margin -8.8%; D/E 1.66 — highly levered
+    News tone:     bullish (+1.00, 3 hdl)
+      - أرباح الدلتا للسكر تتراجع 52% خلال 9 أشهر رغم ارتفاع المبيعات [Mubasher]
+      - اليوم.. نهاية الحق في توزيع كوبون الدلتا للسكر [Mubasher]
+  EGTS:
+    Technicals:    RSI 42 — soft / mean-revert zone; MACD bullish (+0.032); MA50 < MA200 — death-cross regime; ATR 0.70 (5.6% of px) — sizing input
+    Fundamentals:  P/E 1.7 — cheap; P/B 10.43; ROE 611.0% — strong; Margin -11.4%; D/E 0.00
+    News tone:     neutral (+0.00, 3 hdl)
+      - أرباح المصرية للمنتجعات السياحية تتراجع 57.36% خلال 6 أشهر رغم نمو الإيرادات [Mubasher]
+      - ​الرقابة المالية ترفض طلب وقف قرارات عمومية "المصرية للمنتجعات السياحية" [Mubasher]
+
+--- MARKET NEWS — WATCHLIST IMPACT (flat portfolio) ---
+  No positions; filtering against W1 candidates: COSG, KABO, ETEL, SUGR, EGTS
+  Filtered: kept 0 of 23 headlines.
+  Tone: neutral (score +0.00)
+  (no relevant headlines today)
+
+Disclaimer: Research only, not investment advice.
