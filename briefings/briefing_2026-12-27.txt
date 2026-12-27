@@ -1,0 +1,94 @@
+=== EGX PRE-MARKET BRIEFING — Sunday 2026-12-27 16:07 ===
+
+--- MACRO ---
+  EGX 30:  50,761 pts (—)
+  USD/EGP: 53.83 (—)
+  Brent:   $87.94 (+0.17%)
+  Gold 24K: 6,319.56 EGP/g  |  21K: 5,529.61  |  18K: 4,739.67
+  Egyptian gold pound: 44,237 EGP (8 g of 21K — local dealer ≈ +5-15%)
+  Regime:  SIDEWAYS — Range-bound — slight bias to mean-reversion and value.
+
+--- MARKET STANCE: SELECTIVE ---
+  Range-bound — no broad tailwind. Only high-conviction names, tight stops, 21-session holds.
+  Recommended holding horizon: 21 sessions.
+
+--- TODAY'S W1 PICKS (satellite ideas — see stance above, eligible: 77) ---
+  1. COSG   score=40.59  price=0.211  5d=+28.6% RSI=80  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-COSG/
+  2. KABO   score=36.72  price=2.41  5d=+24.4% RSI=68  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-KABO/
+  3. SUGR   score=24.21  price=63.31  5d=+14.2% RSI=66  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-SUGR/
+  4. EGTS   score=19.07  price=6.05  5d=+11.5% RSI=47  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-EGTS/
+  5. MEPA   score=17.85  price=1.3  5d=+10.8% RSI=53  trend=^
+     chart: https://www.tradingview.com/symbols/EGX-MEPA/
+
+--- TRADE PLANS ---
+  NAV 500,000 EGP | risk 1.0%/trade | hold up to 5d
+  COSG: ENTRY 0.21 | STOP 0.05 | SCALE-OUT 0.37 (15903 sh) | TARGET 0.45 (15903 sh) | 31806 total (1.34% NAV) | R:R 1:1.5 | time stop 2027-01-03
+  KABO: ENTRY 2.42 | STOP 1.7 | SCALE-OUT 3.12 (3535 sh) | TARGET 3.47 (3535 sh) | 7070 total (3.41% NAV) | R:R 1:1.5 | time stop 2027-01-03
+  SUGR: ENTRY 63.63 | STOP 58.34 | SCALE-OUT 68.28 (394 sh) | TARGET 70.76 (395 sh) | 789 total (9.99% NAV) | R:R 1:1.5 | time stop 2027-01-03
+  EGTS: ENTRY 6.08 | STOP 4.65 | SCALE-OUT 7.45 (1787 sh) | TARGET 8.15 (1788 sh) | 3575 total (4.33% NAV) | R:R 1:1.5 | time stop 2027-01-03
+  MEPA: ENTRY 1.31 | STOP 1.22 | SCALE-OUT 1.38 (19230 sh) | TARGET 1.42 (19231 sh) | 38461 total (10.0% NAV) | R:R 1:1.5 | time stop 2027-01-03
+  EXIT RULES: at scale-out → sell half + stop to BE | at target → sell rest OR trail by 1×ATR on new highs
+              stop hit → exit | time stop applies only if scale-out never triggered
+
+--- ACTION RECOMMENDATIONS ---
+  5-day = W1 weekly trading rank. 1-month = Chairman synthesis (news-aware).
+  Actions are position-aware: held -> ADD/HOLD/TRIM/EXIT, unheld -> BUY/WATCH/SKIP.
+
+  COSG   FRESH  5d: BUY (5d)    1mo: SKIP   (REDUCE)  tone: neutral
+  KABO   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: neutral
+  SUGR   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: bullish
+  EGTS   FRESH  5d: BUY (5d)    1mo: SKIP   (AVOID)  tone: mildly_bullish
+  MEPA   FRESH  5d: BUY (5d)    1mo: WATCH  (HOLD)  tone: bullish
+
+  News-driven divergences (V8b vs Chairman, monthly horizon) — INFORMATIONAL:
+  Tracked for forward grading. Does NOT gate W1 trade plans.
+    EGTS: V8b says REDUCE but chairman says AVOID — Bear case dominates on monthly view — informational only. Does not override W1 short-horizon entries
+    MEPA: V8b says REDUCE but chairman says HOLD — Bull and bear cases are roughly balanced.
+
+  Key: ADD/HOLD/TRIM/EXIT for held names, BUY/WATCH/SKIP for unheld.
+  Trade plan executes the 5-day BUY. If 1-month says SKIP/WATCH,
+  treat as short-horizon only — exit by the time stop, don't roll into a long hold.
+
+--- PER-PICK ANALYST READ ---
+  COSG:
+    Technicals:    RSI 80 — overbought; MACD bullish (+0.039); MA50 < MA200 — death-cross regime; Riding upper Bollinger — extended; ATR 0.08 (4.9% of px) — sizing input
+    Fundamentals:  P/E 5.3 — cheap; P/B 1.32; ROE 23.2% — strong; D/E 0.48
+    News tone:     bearish (-1.00, 3 hdl)
+      - مساهم يرفع حصته في القاهرة للزيوت والصابون إلى 4.96% [Mubasher]
+      - مساهم يرفع حصته في القاهرة للزيوت والصابون إلى 3.61% [Mubasher]
+  KABO:
+    Technicals:    RSI 68 — healthy uptrend; MACD bullish (+0.140); MA50 > MA200 — golden-cross regime; Riding upper Bollinger — extended; ATR 0.35 (4.1% of px) — sizing input
+    Fundamentals:  P/E 7.1 — cheap; P/B 2.01; ROE 28.4% — strong
+    News tone:     bullish (+1.00, 3 hdl)
+      - ​"كابو" توضح أسباب قفزة أرباحها 341% في 9 أشهر [Mubasher]
+      - مجلس إدارة "كابو" يوافق مبدئياً على تأسيس شركة في الإمارات [Mubasher]
+  SUGR:
+    Technicals:    RSI 66 — healthy uptrend; MACD bullish (+0.516); MA50 > MA200 — golden-cross regime; Riding upper Bollinger — extended; ATR 2.48 (4.2% of px) — sizing input
+    Fundamentals:  P/E 27.9 — premium; P/B 4.32; ROE 15.5% — adequate; Margin -8.8%; D/E 1.66 — highly levered
+    News tone:     bullish (+1.00, 3 hdl)
+      - أرباح الدلتا للسكر تتراجع 52% خلال 9 أشهر رغم ارتفاع المبيعات [Mubasher]
+      - اليوم.. نهاية الحق في توزيع كوبون الدلتا للسكر [Mubasher]
+  EGTS:
+    Technicals:    RSI 47 — soft / mean-revert zone; MACD bullish (+0.109); MA50 < MA200 — death-cross regime; ATR 0.70 (5.5% of px) — sizing input
+    Fundamentals:  P/E 1.7 — cheap; P/B 10.43; ROE 611.0% — strong; Margin -11.4%; D/E 0.00
+    News tone:     neutral (+0.00, 3 hdl)
+      - أرباح المصرية للمنتجعات السياحية تتراجع 57.36% خلال 6 أشهر رغم نمو الإيرادات [Mubasher]
+      - ​الرقابة المالية ترفض طلب وقف قرارات عمومية "المصرية للمنتجعات السياحية" [Mubasher]
+  MEPA:
+    Technicals:    RSI 53 — healthy uptrend; MACD bullish (+0.011); MA50 < MA200 — death-cross regime; ATR 0.04 (3.1% of px) — sizing input
+    Fundamentals:  P/E 8.7 — fair; P/B 3.82; ROE 44.1% — strong; D/E 0.11
+    News tone:     neutral (+0.00, 3 hdl)
+      - تراجع أرباح "العبوات الطبية" 69% خلال 9 أشهر [Mubasher]
+      - العبوات الطبية تستهدف 130 مليون جنيه مبيعات خلال 2026 [Mubasher]
+
+--- MARKET NEWS — WATCHLIST IMPACT (flat portfolio) ---
+  No positions; filtering against W1 candidates: COSG, KABO, SUGR, EGTS, MEPA
+  Filtered: kept 0 of 23 headlines.
+  Tone: neutral (score +0.00)
+  (no relevant headlines today)
+
+Disclaimer: Research only, not investment advice.
